@@ -1,0 +1,470 @@
+{
+  "objects": [
+    {
+      "id": "wasp-39-b",
+      "name": "WASP-39 b",
+      "en": "WASP-39 b",
+      "aliases": [
+        "와스프 39 b",
+        "WASP-39b",
+        "WASP 39 b"
+      ],
+      "category": "exoplanet",
+      "intro": "폭신하게 부푼 큰 가스 행성이에요. 망원경으로 행성을 둘러싼 공기를 살펴봤어요.",
+      "prompt": "행성을 둘러싼 공기는 어떤 망원경으로 살펴봤을까요?",
+      "facts": [
+        {
+          "label": "별을 한 바퀴 도는 시간",
+          "value": "약 4.1일",
+          "source": "n28-wasp-39-b"
+        },
+        {
+          "label": "어떤 행성일까요?",
+          "value": "목성처럼 가스로 이루어진 거대 행성이에요.",
+          "source": "n28-wasp-39-b"
+        },
+        {
+          "label": "발견을 알린 해",
+          "value": "2011년",
+          "source": "n28-wasp-39-b",
+          "detail": true
+        },
+        {
+          "label": "살펴본 망원경",
+          "value": "제임스 웹 우주 망원경이 대기를 연구했어요.",
+          "source": "n28-w39-atmosphere",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "n28-wasp-39-b",
+        "n28-w39-atmosphere"
+      ]
+    },
+    {
+      "id": "wasp-18-b",
+      "name": "WASP-18 b",
+      "en": "WASP-18 b",
+      "aliases": [
+        "와스프 18 b",
+        "WASP-18b",
+        "WASP 18 b"
+      ],
+      "category": "exoplanet",
+      "intro": "별 바로 곁을 빠르게 도는 뜨거운 행성이에요. 별을 한 바퀴 도는 데 지구의 하루도 안 걸려요.",
+      "prompt": "별을 한 바퀴 도는 데 지구의 하루보다 오래 걸릴까요?",
+      "facts": [
+        {
+          "label": "별을 한 바퀴 도는 시간",
+          "value": "약 23시간",
+          "source": "n28-w18-webb"
+        },
+        {
+          "label": "어떤 행성일까요?",
+          "value": "목성처럼 가스로 이루어진 거대 행성이에요.",
+          "source": "n28-wasp-18-b"
+        },
+        {
+          "label": "발견을 알린 해",
+          "value": "2009년",
+          "source": "n28-wasp-18-b",
+          "detail": true
+        },
+        {
+          "label": "별을 향하는 쪽",
+          "value": "늘 같은 쪽이 별을 향해 뜨거운 빛을 받아요.",
+          "source": "n28-w18-webb",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "n28-wasp-18-b",
+        "n28-w18-webb"
+      ]
+    },
+    {
+      "id": "wasp-43-b",
+      "name": "WASP-43 b",
+      "en": "WASP-43 b",
+      "aliases": [
+        "와스프 43 b",
+        "WASP-43b",
+        "WASP 43 b"
+      ],
+      "category": "exoplanet",
+      "intro": "낮과 밤의 따뜻함이 크게 다른 행성이에요. 망원경으로 두 쪽의 빛을 비교했어요.",
+      "prompt": "계속 별을 바라보는 쪽은 낮일까요, 밤일까요?",
+      "facts": [
+        {
+          "label": "별을 한 바퀴 도는 시간",
+          "value": "약 19.5시간",
+          "source": "n28-w43-weather"
+        },
+        {
+          "label": "어떤 행성일까요?",
+          "value": "목성처럼 가스로 이루어진 거대 행성이에요.",
+          "source": "n28-wasp-43-b"
+        },
+        {
+          "label": "발견을 알린 해",
+          "value": "2011년",
+          "source": "n28-wasp-43-b",
+          "detail": true
+        },
+        {
+          "label": "낮과 밤",
+          "value": "같은 쪽이 별을 향하는 것으로 생각해요. 낮 쪽이 밤 쪽보다 뜨거워요.",
+          "source": "n28-w43-weather",
+          "detail": true,
+          "estimated": true
+        }
+      ],
+      "sources": [
+        "n28-wasp-43-b",
+        "n28-w43-weather"
+      ]
+    },
+    {
+      "id": "wasp-76-b",
+      "name": "WASP-76 b",
+      "en": "WASP-76 b",
+      "aliases": [
+        "와스프 76 b",
+        "WASP-76b",
+        "WASP 76 b"
+      ],
+      "category": "exoplanet",
+      "intro": "낮 쪽이 아주 뜨거운 큰 행성이에요. 철로 된 비가 내릴 수 있다고 과학자들이 생각해요.",
+      "prompt": "지구의 비와 이 행성에서 생각하는 비는 무엇이 다를까요?",
+      "facts": [
+        {
+          "label": "별을 한 바퀴 도는 시간",
+          "value": "약 1.8일",
+          "source": "n28-wasp-76-b"
+        },
+        {
+          "label": "어떤 행성일까요?",
+          "value": "목성처럼 가스로 이루어진 거대 행성이에요.",
+          "source": "n28-wasp-76-b"
+        },
+        {
+          "label": "발견을 알린 해",
+          "value": "2016년",
+          "source": "n28-wasp-76-b",
+          "detail": true
+        },
+        {
+          "label": "철비에 관한 생각",
+          "value": "낮에 기체가 된 철이 더 차가운 밤 쪽에서 방울로 변할 수 있어요.",
+          "source": "n28-w76-iron",
+          "detail": true,
+          "estimated": true
+        }
+      ],
+      "sources": [
+        "n28-wasp-76-b",
+        "n28-w76-iron"
+      ]
+    },
+    {
+      "id": "wasp-121-b",
+      "name": "WASP-121 b",
+      "en": "WASP-121 b",
+      "aliases": [
+        "와스프 121 b",
+        "WASP-121b",
+        "WASP 121 b",
+        "틸로스",
+        "Tylos"
+      ],
+      "category": "exoplanet",
+      "intro": "별 가까이에서 빙빙 도는 뜨거운 행성이에요. 별의 힘이 행성을 세게 끌어당겨요.",
+      "prompt": "별에서 멀리 돌까요, 아주 가까이 돌까요?",
+      "facts": [
+        {
+          "label": "별을 한 바퀴 도는 시간",
+          "value": "약 1.3일",
+          "source": "n28-wasp-121-b"
+        },
+        {
+          "label": "어떤 행성일까요?",
+          "value": "목성처럼 가스로 이루어진 거대 행성이에요.",
+          "source": "n28-wasp-121-b"
+        },
+        {
+          "label": "발견을 알린 해",
+          "value": "2016년",
+          "source": "n28-wasp-121-b",
+          "detail": true
+        },
+        {
+          "label": "또 다른 이름",
+          "value": "틸로스(Tylos)라고도 불러요.",
+          "source": "n28-w121-hubble",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "n28-wasp-121-b",
+        "n28-w121-hubble"
+      ]
+    },
+    {
+      "id": "k2-18-b",
+      "name": "K2-18 b",
+      "en": "K2-18 b",
+      "aliases": [
+        "케이투 18 b",
+        "K2-18b",
+        "K2 18 b"
+      ],
+      "category": "exoplanet",
+      "intro": "지구보다 큰 행성이 작은 붉은 별을 돌아요. 별빛을 살펴보며 행성의 공기에 무엇이 있는지 알아봐요.",
+      "prompt": "행성의 공기를 알아볼 때 어떤 빛을 살펴볼까요?",
+      "facts": [
+        {
+          "label": "별을 한 바퀴 도는 시간",
+          "value": "약 32.9일",
+          "source": "n28-k2-18-b"
+        },
+        {
+          "label": "어떤 행성일까요?",
+          "value": "지구보다 큰 슈퍼지구로 분류해요.",
+          "source": "n28-k2-18-b"
+        },
+        {
+          "label": "발견을 알린 해",
+          "value": "2015년",
+          "source": "n28-k2-18-b",
+          "detail": true
+        },
+        {
+          "label": "대기에서 찾은 것",
+          "value": "웹 관측에서 메탄과 이산화탄소의 흔적을 찾았어요.",
+          "source": "n28-k218-webb",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "n28-k2-18-b",
+        "n28-k218-webb",
+        "n28-k218-hubble"
+      ]
+    },
+    {
+      "id": "gj-1214-b",
+      "name": "GJ 1214 b",
+      "en": "GJ 1214 b",
+      "aliases": [
+        "글리제 1214 b",
+        "GJ 1214b",
+        "GJ 1214 b",
+        "Gliese 1214 b"
+      ],
+      "category": "exoplanet",
+      "intro": "지구보다 큰 행성이 작은 별을 돌아요. 두꺼운 구름이나 안개가 대기를 가릴 수 있어요.",
+      "prompt": "구름이나 안개가 두꺼우면 안쪽을 알아보기 쉬울까요?",
+      "facts": [
+        {
+          "label": "별을 한 바퀴 도는 시간",
+          "value": "약 1.6일",
+          "source": "n28-gj-1214-b"
+        },
+        {
+          "label": "어떤 행성일까요?",
+          "value": "해왕성처럼 큰 대기를 가진 행성으로 분류해요.",
+          "source": "n28-gj-1214-b"
+        },
+        {
+          "label": "발견을 알린 해",
+          "value": "2009년",
+          "source": "n28-gj-1214-b",
+          "detail": true
+        },
+        {
+          "label": "대기를 알아보는 방법",
+          "value": "별빛이 행성의 대기를 지나며 어떻게 달라지는지 살펴봐요.",
+          "source": "n28-gj1214-haze",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "n28-gj-1214-b",
+        "n28-gj1214-haze",
+        "n28-gj1214-hubble"
+      ]
+    },
+    {
+      "id": "gj-436-b",
+      "name": "GJ 436 b",
+      "en": "GJ 436 b",
+      "aliases": [
+        "글리제 436 b",
+        "GJ 436b",
+        "GJ 436 b",
+        "Gliese 436 b"
+      ],
+      "category": "exoplanet",
+      "intro": "가스가 뒤로 길게 늘어지는 행성이에요. 그 모습이 긴 꼬리를 가진 혜성처럼 보일 수 있어요.",
+      "prompt": "행성에서 나온 가스는 어떤 천체의 꼬리처럼 보일까요?",
+      "facts": [
+        {
+          "label": "별을 한 바퀴 도는 시간",
+          "value": "약 2.6일",
+          "source": "n28-gj-436-b"
+        },
+        {
+          "label": "어떤 행성일까요?",
+          "value": "해왕성처럼 큰 대기를 가진 행성으로 분류해요.",
+          "source": "n28-gj-436-b"
+        },
+        {
+          "label": "발견을 알린 해",
+          "value": "2004년",
+          "source": "n28-gj-436-b",
+          "detail": true
+        },
+        {
+          "label": "길게 늘어진 것",
+          "value": "별의 강한 빛 때문에 행성에서 빠져나온 수소 가스예요.",
+          "source": "n28-gj436-tail",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "n28-gj-436-b",
+        "n28-gj436-tail"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "james-webb",
+      "to": "wasp-39-b",
+      "forward": "대기를 살펴본 외계행성이에요.",
+      "reverse": "이 행성의 대기를 살펴본 우주 망원경이에요."
+    },
+    {
+      "from": "james-webb",
+      "to": "wasp-18-b",
+      "forward": "대기를 살펴본 외계행성이에요.",
+      "reverse": "이 행성의 대기를 살펴본 우주 망원경이에요."
+    },
+    {
+      "from": "james-webb",
+      "to": "wasp-43-b",
+      "forward": "대기를 살펴본 외계행성이에요.",
+      "reverse": "이 행성의 대기를 살펴본 우주 망원경이에요."
+    },
+    {
+      "from": "hubble",
+      "to": "wasp-43-b",
+      "forward": "대기를 살펴본 외계행성이에요.",
+      "reverse": "이 행성의 대기를 살펴본 우주 망원경이에요."
+    },
+    {
+      "from": "hubble",
+      "to": "wasp-121-b",
+      "forward": "대기를 살펴본 외계행성이에요.",
+      "reverse": "이 행성의 대기를 살펴본 우주 망원경이에요."
+    },
+    {
+      "from": "james-webb",
+      "to": "k2-18-b",
+      "forward": "대기를 살펴본 외계행성이에요.",
+      "reverse": "이 행성의 대기를 살펴본 우주 망원경이에요."
+    },
+    {
+      "from": "hubble",
+      "to": "k2-18-b",
+      "forward": "대기를 살펴본 외계행성이에요.",
+      "reverse": "이 행성의 대기를 살펴본 우주 망원경이에요."
+    },
+    {
+      "from": "hubble",
+      "to": "gj-1214-b",
+      "forward": "대기를 살펴본 외계행성이에요.",
+      "reverse": "이 행성의 대기를 살펴본 우주 망원경이에요."
+    },
+    {
+      "from": "hubble",
+      "to": "gj-436-b",
+      "forward": "대기를 살펴본 외계행성이에요.",
+      "reverse": "이 행성의 대기를 살펴본 우주 망원경이에요."
+    }
+  ],
+  "sources": {
+    "n28-w39-atmosphere": {
+      "name": "ESA/Webb · WASP-39 b의 대기 관측",
+      "url": "https://esawebb.org/images/weic2221a/"
+    },
+    "n28-w18-webb": {
+      "name": "NASA · 웹이 살펴본 WASP-18 b",
+      "url": "https://science.nasa.gov/resource/wasp-18-b-illustration/"
+    },
+    "n28-w43-weather": {
+      "name": "ESA/Webb · WASP-43 b의 날씨 관측",
+      "url": "https://esawebb.org/images/WASP43b-1/"
+    },
+    "n28-w76-iron": {
+      "name": "ESO · WASP-76 b의 낮과 밤에 관한 연구",
+      "url": "https://www.eso.org/public/images/eso2005a/"
+    },
+    "n28-w121-hubble": {
+      "name": "ESA/Hubble · WASP-121 b의 대기 관측",
+      "url": "https://esahubble.org/images/heic2401a/"
+    },
+    "n28-k218-webb": {
+      "name": "ESA/Webb · K2-18 b의 대기 관측",
+      "url": "https://esawebb.org/images/weic2321a/"
+    },
+    "n28-k218-hubble": {
+      "name": "ESA/Hubble · K2-18 b의 별빛 관측",
+      "url": "https://esahubble.org/images/heic1916a/"
+    },
+    "n28-gj1214-haze": {
+      "name": "ESO · GJ 1214 b의 구름과 연무 연구",
+      "url": "https://www.eso.org/public/images/eso1047a/"
+    },
+    "n28-gj1214-hubble": {
+      "name": "ESA/Hubble · GJ 1214 b의 대기 관측",
+      "url": "https://esahubble.org/images/heic1204a/"
+    },
+    "n28-gj436-tail": {
+      "name": "ESA/Hubble · GJ 436 b의 수소 구름",
+      "url": "https://esahubble.org/images/heic1515a/"
+    },
+    "n28-wasp-39-b": {
+      "name": "NASA 외계행성 도감 · WASP-39-B",
+      "url": "https://science.nasa.gov/exoplanet-catalog/wasp-39-b/"
+    },
+    "n28-wasp-18-b": {
+      "name": "NASA 외계행성 도감 · WASP-18-B",
+      "url": "https://science.nasa.gov/exoplanet-catalog/wasp-18-b/"
+    },
+    "n28-wasp-43-b": {
+      "name": "NASA 외계행성 도감 · WASP-43-B",
+      "url": "https://science.nasa.gov/exoplanet-catalog/wasp-43-b/"
+    },
+    "n28-wasp-76-b": {
+      "name": "NASA 외계행성 도감 · WASP-76-B",
+      "url": "https://science.nasa.gov/exoplanet-catalog/wasp-76-b/"
+    },
+    "n28-wasp-121-b": {
+      "name": "NASA 외계행성 도감 · WASP-121-B",
+      "url": "https://science.nasa.gov/exoplanet-catalog/wasp-121-b/"
+    },
+    "n28-k2-18-b": {
+      "name": "NASA 외계행성 도감 · K2-18-B",
+      "url": "https://science.nasa.gov/exoplanet-catalog/k2-18-b/"
+    },
+    "n28-gj-1214-b": {
+      "name": "NASA 외계행성 도감 · GJ-1214-B",
+      "url": "https://science.nasa.gov/exoplanet-catalog/gj-1214-b/"
+    },
+    "n28-gj-436-b": {
+      "name": "NASA 외계행성 도감 · GJ-436-B",
+      "url": "https://science.nasa.gov/exoplanet-catalog/gj-436-b/"
+    }
+  }
+}

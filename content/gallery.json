@@ -1,29 +1,29 @@
 {
   "sun": [
     {
-      "file": "https://svs.gsfc.nasa.gov/vis/a010000/a010800/a010801/304_1k_Sun_Still.jpg",
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a010800/a010801/304_1k_Sun_Still.jpg?w=1024&fit=clip",
       "kind": "processed",
       "caption": "태양 활동 관측 위성이 본 거대한 분출 · 극자외선을 색으로 표현했어요",
       "credit": "NASA/Goddard Space Flight Center",
       "sourceUrl": "https://svs.gsfc.nasa.gov/10801",
-      "originalUrl": "https://svs.gsfc.nasa.gov/vis/a010000/a010800/a010801/304_4k_Sun_Still.jpg",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a010800/a010801/304_1k_Sun_Still.jpg?w=1024&fit=clip",
       "license": "NASA 미디어 이용 지침 적용",
       "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-      "changes": "NASA가 제공한 1024px 파일 사용",
-      "checkedAt": "2026-11-15",
+      "changes": "NASA가 제공한 긴 변 최대 1024px 웹용 JPEG 사용. 원본 비율 유지.",
+      "checkedAt": "2026-11-28",
       "alt": "태양 표면에서 큰 고리처럼 솟아오르는 분출"
     },
     {
-      "file": "https://svs.gsfc.nasa.gov/vis/a010000/a012600/a012688/SDO_Eclipse_Transit_Still.jpg",
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a012600/a012688/SDO_Eclipse_Transit_Still.jpg?w=1024&fit=clip",
       "kind": "processed",
       "caption": "태양 관측 위성이 본 일식 · 달이 태양 앞을 지나고 있어요",
       "credit": "NASA/SDO",
       "sourceUrl": "https://svs.gsfc.nasa.gov/12688",
-      "originalUrl": "https://svs.gsfc.nasa.gov/vis/a010000/a012600/a012688/SDO_Eclipse_Transit_Still.jpg",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a012600/a012688/SDO_Eclipse_Transit_Still.jpg?w=1024&fit=clip",
       "license": "NASA 미디어 이용 지침 적용",
       "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-      "changes": "기관 공개 파일 사용 · 앱에서 추가 편집 없음",
-      "checkedAt": "2026-11-16",
+      "changes": "NASA가 제공한 긴 변 최대 1024px 웹용 JPEG 사용. 원본 비율 유지.",
+      "checkedAt": "2026-11-28",
       "alt": "밝은 태양 한쪽을 커다랗고 까만 달이 가린 모습"
     }
   ],
@@ -85,16 +85,16 @@
   ],
   "earth": [
     {
-      "file": "https://svs.gsfc.nasa.gov/vis/a030000/a030800/a030876/BlackMarble_2016_global_7km_print.jpg",
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a030000/a030800/a030876/BlackMarble_2016_global_7km_print.jpg?w=1024&fit=clip",
       "kind": "processed",
       "caption": "수오미 NPP가 관측한 지구의 밤 · 야간 불빛을 모아 만든 지도",
       "credit": "NASA’s Goddard Space Flight Center",
       "sourceUrl": "https://svs.gsfc.nasa.gov/30876",
-      "originalUrl": "https://svs.gsfc.nasa.gov/vis/a030000/a030800/a030876/BlackMarble_2016_global_7km.png",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a030000/a030800/a030876/BlackMarble_2016_global_7km_print.jpg?w=1024&fit=clip",
       "license": "NASA 미디어 이용 지침 적용",
       "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-      "changes": "NASA가 제공한 1024px JPEG 사용",
-      "checkedAt": "2026-11-15",
+      "changes": "NASA가 제공한 긴 변 최대 1024px 웹용 JPEG 사용. 원본 비율 유지.",
+      "checkedAt": "2026-11-28",
       "alt": "어두운 대륙과 해안 곳곳에 반짝이는 도시 불빛"
     },
     {
@@ -653,16 +653,16 @@
       "alt": "베누 표면에 빼곡히 놓인 바위들과 그 너머의 검은 우주"
     },
     {
-      "file": "https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004771/Bennu_sites_nightingale_09_4k.8350_print.jpg",
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a004700/a004771/Bennu_sites_nightingale_09_4k.8350_print.jpg?w=1024&fit=clip",
       "kind": "processed",
       "caption": "오시리스-렉스 관측으로 재구성한 베누의 나이팅게일 표본 채취 지역",
       "credit": "NASA’s Scientific Visualization Studio · NASA/University of Arizona/CSA/York University/MDA",
       "sourceUrl": "https://svs.gsfc.nasa.gov/4771/",
-      "originalUrl": "https://svs.gsfc.nasa.gov/vis/a000000/a004700/a004771/Bennu_sites_nightingale_09_4k.8350_print.jpg",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a000000/a004700/a004771/Bennu_sites_nightingale_09_4k.8350_print.jpg?w=1024&fit=clip",
       "license": "NASA 미디어 이용 지침 적용",
       "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-      "changes": "기관 공개 파일 사용 · 앱에서 추가 편집 없음",
-      "checkedAt": "2026-11-16",
+      "changes": "NASA가 제공한 긴 변 최대 1024px 웹용 JPEG 사용. 원본 비율 유지.",
+      "checkedAt": "2026-11-28",
       "alt": "높은 곳에서 내려다본 베누의 둥근 충돌구 속 바위밭"
     }
   ],
@@ -1016,16 +1016,16 @@
       "alt": "검은 그림자를 감싼 밝은 고리 위로 굽은 선"
     },
     {
-      "file": "https://svs.gsfc.nasa.gov/vis/a010000/a014100/a014146/BH_accretion_disk_viz_desktop_print.jpg",
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014100/a014146/BH_accretion_disk_viz_desktop_print.jpg?w=1024&fit=clip",
       "kind": "illustration",
       "caption": "NASA의 블랙홀 시뮬레이션이에요. 강한 중력이 빛의 길을 휘게 해서, 뒤쪽의 뜨거운 가스 원반도 위아래로 보일 수 있어요. 원리를 보여 주는 일반 모형이에요.",
       "credit": "NASA's Goddard Space Flight Center/Jeremy Schnittman",
       "sourceUrl": "https://svs.gsfc.nasa.gov/14146/",
-      "originalUrl": "https://svs.gsfc.nasa.gov/vis/a010000/a014100/a014146/BH_accretion_disk_viz_desktop.png",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014100/a014146/BH_accretion_disk_viz_desktop_print.jpg?w=1024&fit=clip",
       "license": "NASA 미디어 이용 지침 적용",
       "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-      "changes": "NASA가 제공하는 1024×576 JPEG 사용",
-      "checkedAt": "2026-11-15",
+      "changes": "NASA가 제공한 긴 변 최대 1024px 웹용 JPEG 사용. 원본 비율 유지.",
+      "checkedAt": "2026-11-28",
       "alt": "검은 그림자 위아래로 휘어 보이는 주황빛 가스 원반의 시뮬레이션"
     }
   ],
@@ -2205,16 +2205,16 @@
       "alt": "바다로 덮였다고 가정한 TOI-700 d의 상상도"
     },
     {
-      "file": "https://svs.gsfc.nasa.gov/vis/a010000/a014200/a014264/TOI_700_System_Still_E.jpg",
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014200/a014264/TOI_700_System_Still_E.jpg?w=1024&fit=clip",
       "kind": "illustration",
       "caption": "별 주위를 도는 네 행성의 궤도를 그린 그림이에요. 초록색 띠 안에서 TOI-700 d를 찾아봐요. 띠는 조건이 맞으면 액체 물이 있을 수 있는 거리를 뜻해요.",
       "credit": "NASA’s Goddard Space Flight Center",
       "sourceUrl": "https://svs.gsfc.nasa.gov/14264/",
-      "originalUrl": "https://svs.gsfc.nasa.gov/vis/a010000/a014200/a014264/TOI_700_System_Still_E.jpg",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a010000/a014200/a014264/TOI_700_System_Still_E.jpg?w=1024&fit=clip",
       "license": "NASA 미디어 이용 지침 적용",
       "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-      "changes": "기관 제공 JPEG 사용",
-      "checkedAt": "2026-11-16",
+      "changes": "NASA가 제공한 긴 변 최대 1024px 웹용 JPEG 사용. 원본 비율 유지.",
+      "checkedAt": "2026-11-28",
       "alt": "별 주변의 초록색과 노란색 띠, 그리고 TOI-700 d를 포함한 네 행성의 궤도"
     }
   ],
@@ -2541,16 +2541,16 @@
       "alt": "수많은 흰 별과 푸른 별이 가운데로 빽빽하게 모인 성단"
     },
     {
-      "file": "https://upload.wikimedia.org/wikipedia/commons/2/2d/M13_(noao-m13bash2).jpg",
+      "file": "https://noirlab.edu/public/media/archives/images/screen/noao-m13bash2.jpg",
       "kind": "processed",
       "caption": "땅 위의 망원경으로 넓게 찍은 메시에 13이에요. 별들이 공처럼 모인 전체 모습을 볼 수 있어요.",
       "credit": "KPNO/NOIRLab/NSF/AURA/Tom Bash and John Fox/ Adam Block",
       "sourceUrl": "https://commons.wikimedia.org/wiki/File:M13_(noao-m13bash2).jpg",
-      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/M13_(noao-m13bash2).jpg",
+      "originalUrl": "https://noirlab.edu/public/media/archives/images/screen/noao-m13bash2.jpg",
       "license": "CC BY 4.0 — NOIRLab 공개 이미지 이용 조건",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
-      "changes": "기관 제공 지상 관측 색상 합성본을 원본 비율로 사용",
-      "checkedAt": "2026-11-22",
+      "changes": "NOIRLab에서 제공한 화면용 JPEG 사용. 원본 비율 유지.",
+      "checkedAt": "2026-11-28",
       "alt": "주변 별들 사이에서 가운데로 모여 빛나는 둥근 성단"
     }
   ],
@@ -2892,16 +2892,16 @@
   ],
   "deimos": [
     {
-      "file": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA26556.jpg",
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26556/PIA26556.jpg?w=1024&fit=clip",
       "kind": "processed",
       "caption": "퍼서비어런스가 화성의 새벽 하늘에서 데이모스를 찍었어요. 여러 장을 합친 사진이라 작은 흰 점 대부분은 촬영 잡음이에요.",
       "credit": "NASA/JPL-Caltech",
-      "sourceUrl": "https://www.jpl.nasa.gov/images/pia26556-perseverance-views-deimos-before-sunrise/",
-      "originalUrl": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA26556.jpg",
+      "sourceUrl": "https://science.nasa.gov/photojournal/perseverance-views-deimos-before-sunrise/",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26/pia26556/PIA26556.jpg?w=1024&fit=clip",
       "license": "NASA/JPL 이미지 이용 지침 적용. 크레딧 표시.",
       "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
-      "changes": "기관 제공 16회 노출 합성본 사용",
-      "checkedAt": "2026-11-22",
+      "changes": "NASA가 제공한 긴 변 최대 1024px 웹용 JPEG 사용. 원본 비율 유지.",
+      "checkedAt": "2026-11-28",
       "alt": "화성의 어두운 지평선 위에 작은 점으로 보이는 데이모스"
     },
     {
@@ -3060,57 +3060,57 @@
   ],
   "lucy": [
     {
-      "file": "https://svs.gsfc.nasa.gov/vis/a020000/a020300/a020301/Lucy_Flyby_main_seq_00315_print.jpg",
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a020000/a020300/a020301/Lucy_Flyby_main_seq_00315_print.jpg?w=1024&fit=clip",
       "kind": "illustration",
       "caption": "루시가 소행성을 지나며 살펴보는 모습을 그린 기관 상상도예요.",
       "credit": "NASA's Goddard Space Flight Center Conceptual Image Lab",
       "sourceUrl": "https://svs.gsfc.nasa.gov/20301/",
-      "originalUrl": "https://svs.gsfc.nasa.gov/vis/a020000/a020300/a020301/Lucy_Flyby_main_seq_00315_print.jpg",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a020000/a020300/a020301/Lucy_Flyby_main_seq_00315_print.jpg?w=1024&fit=clip",
       "license": "기관 이미지 이용 지침 적용. 크레딧 표시.",
       "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-      "changes": "기관 제공 탐사 장면 상상도 JPEG 사용",
-      "checkedAt": "2026-11-22",
+      "changes": "기관 제공 탐사 장면 상상도 JPEG 사용 · NASA Science의 동일 원본 1024px JPEG 배포본 사용",
+      "checkedAt": "2026-11-28",
       "alt": "태양 전지판을 펼친 루시가 소행성을 지나가는 상상도"
     },
     {
-      "file": "https://svs.gsfc.nasa.gov/vis/a020000/a020300/a020372/Lucy_EGA_Shot6_00494_print.jpg",
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a020000/a020300/a020372/Lucy_EGA_Shot6_00494_print.jpg?w=1024&fit=clip",
       "kind": "illustration",
       "caption": "루시가 지구 가까이 지나가는 모습을 그린 기관 상상도예요. 지구의 힘을 빌려 먼 길을 가요.",
       "credit": "NASA's Goddard Space Flight Center Conceptual Image Lab",
       "sourceUrl": "https://svs.gsfc.nasa.gov/20372/",
-      "originalUrl": "https://svs.gsfc.nasa.gov/vis/a020000/a020300/a020372/Lucy_EGA_Shot6_00494_print.jpg",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a020000/a020300/a020372/Lucy_EGA_Shot6_00494_print.jpg?w=1024&fit=clip",
       "license": "기관 이미지 이용 지침 적용. 크레딧 표시.",
       "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-      "changes": "기관 제공 지구 접근 장면 상상도 JPEG 사용",
-      "checkedAt": "2026-11-22",
+      "changes": "기관 제공 지구 접근 장면 상상도 JPEG 사용 · NASA Science의 동일 원본 1024px JPEG 배포본 사용",
+      "checkedAt": "2026-11-28",
       "alt": "지구 가까이 지나가는 루시 탐사선의 기관 상상도"
     }
   ],
   "tess": [
     {
-      "file": "https://svs.gsfc.nasa.gov/vis/a020000/a020200/a020272/TESS_B_three_00780_print.jpg",
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a020000/a020200/a020272/TESS_B_three_00780_print.jpg?w=1024&fit=clip",
       "kind": "illustration",
       "caption": "테스 우주 망원경을 다른 쪽에서 본 모습을 그린 기관 상상도예요.",
       "credit": "NASA's Goddard Space Flight Center Conceptual Image Lab",
       "sourceUrl": "https://svs.gsfc.nasa.gov/20272/",
-      "originalUrl": "https://svs.gsfc.nasa.gov/vis/a020000/a020200/a020272/TESS_B_three_00780_print.jpg",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a020000/a020200/a020272/TESS_B_three_00780_print.jpg?w=1024&fit=clip",
       "license": "기관 이미지 이용 지침 적용. 크레딧 표시.",
       "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-      "changes": "기관 제공 우주 망원경 상상도 JPEG 사용",
-      "checkedAt": "2026-11-22",
+      "changes": "기관 제공 우주 망원경 상상도 JPEG 사용 · NASA Science의 동일 원본 1024px JPEG 배포본 사용",
+      "checkedAt": "2026-11-28",
       "alt": "펼쳐진 태양 전지판과 네 대의 카메라를 실은 테스 망원경의 상상도"
     },
     {
-      "file": "https://svs.gsfc.nasa.gov/vis/a020000/a020200/a020272/Tess_Loop_00844_print.jpg",
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a020000/a020200/a020272/Tess_Loop_00844_print.jpg?w=1024&fit=clip",
       "kind": "illustration",
       "caption": "테스의 다른 방향을 보여 주는 기관 상상도예요. 태양 전지판과 망원경 몸체를 살펴봐요.",
       "credit": "NASA's Goddard Space Flight Center Conceptual Image Lab",
       "sourceUrl": "https://svs.gsfc.nasa.gov/20272/",
-      "originalUrl": "https://svs.gsfc.nasa.gov/vis/a020000/a020200/a020272/Tess_Loop_00844_print.jpg",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a020000/a020200/a020272/Tess_Loop_00844_print.jpg?w=1024&fit=clip",
       "license": "NASA 이미지 교육·정보용 이용 지침 적용",
       "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-      "changes": "기관 제공 우주 망원경 상상도 JPEG 사용",
-      "checkedAt": "2026-11-22",
+      "changes": "기관 제공 우주 망원경 상상도 JPEG 사용 · NASA Science의 동일 원본 1024px JPEG 배포본 사용",
+      "checkedAt": "2026-11-28",
       "alt": "태양 전지판을 펼친 테스 우주 망원경의 다른 방향 상상도"
     }
   ],
@@ -3228,29 +3228,29 @@
   ],
   "dart": [
     {
-      "file": "https://svs.gsfc.nasa.gov/vis/a030000/a031100/a031194/DART_infographic_v4_print.jpg",
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a030000/a031100/a031194/DART_infographic_v4_print.jpg?w=1024&fit=clip",
       "kind": "illustration",
       "caption": "다트가 작은 소행성에 부딪쳐 궤도를 바꾼 방법을 설명하는 기관 그림이에요.",
       "credit": "NASA/Johns Hopkins APL",
       "sourceUrl": "https://svs.gsfc.nasa.gov/31194",
-      "originalUrl": "https://svs.gsfc.nasa.gov/vis/a030000/a031100/a031194/DART_infographic_v4_print.jpg",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a030000/a031100/a031194/DART_infographic_v4_print.jpg?w=1024&fit=clip",
       "license": "기관 이미지 이용 지침 적용. 크레딧 표시.",
       "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-      "changes": "기관 제공 궤도 변경 설명 그림 JPEG 사용",
-      "checkedAt": "2026-11-22",
+      "changes": "기관 제공 궤도 변경 설명 그림 JPEG 사용 · NASA Science의 동일 원본 1024px JPEG 배포본 사용",
+      "checkedAt": "2026-11-28",
       "alt": "큰 소행성과 작은 소행성, 다트 탐사선의 길을 표시한 설명 그림"
     },
     {
-      "file": "https://svs.gsfc.nasa.gov/vis/a030000/a031100/a031194/STScI-01GE2ZRKCXR9BPP6FWX0Z9S84C_print.jpg",
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a030000/a031100/a031194/STScI-01GE2ZRKCXR9BPP6FWX0Z9S84C_print.jpg?w=1024&fit=clip",
       "kind": "processed",
       "caption": "허블이 본 다트 충돌 뒤의 모습이에요. 소행성에서 나온 먼지가 길게 퍼져 있어요.",
       "credit": "Science: NASA, ESA, Jian-Yang Li (PSI); image processing: Alyssa Pagan (STScI)",
       "sourceUrl": "https://svs.gsfc.nasa.gov/31194",
-      "originalUrl": "https://svs.gsfc.nasa.gov/vis/a030000/a031100/a031194/STScI-01GE2ZRKCXR9BPP6FWX0Z9S84C_print.jpg",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/cds/svs/a030000/a031100/a031194/STScI-01GE2ZRKCXR9BPP6FWX0Z9S84C_print.jpg?w=1024&fit=clip",
       "license": "기관 이미지 이용 지침 적용. 크레딧 표시.",
       "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-      "changes": "기관 제공 허블 관측 색상 처리 및 시기 비교본 사용",
-      "checkedAt": "2026-11-22",
+      "changes": "기관 제공 허블 관측 색상 처리 및 시기 비교본 사용 · NASA Science의 동일 원본 1024px JPEG 배포본 사용",
+      "checkedAt": "2026-11-28",
       "alt": "충돌 뒤 소행성 주변에 먼지가 퍼진 모습을 여러 시기에 찍은 관측 사진"
     }
   ],
@@ -3364,6 +3364,706 @@
       "changes": "기관 제공 흑백 관측에 화성의 대표색 및 태양 전지판 밝기 보강을 적용한 합성본 사용",
       "checkedAt": "2026-11-22",
       "alt": "로제타의 태양 전지판 너머로 화성이 보이는 탐사선 자기 모습"
+    }
+  ],
+  "trappist-1-b": [
+    {
+      "file": "https://cdn.eso.org/images/screen/eso1706o.jpg",
+      "kind": "illustration",
+      "caption": "왼쪽에서 첫 번째가 트라피스트-1 b예요. 2017년에 그린 크기 비교 상상도로, 표면과 물의 모습은 상상이에요.",
+      "credit": "NASA/R. Hurt/T. Pyle",
+      "sourceUrl": "https://www.eso.org/public/images/eso1706o/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso1706o.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://www.eso.org/public/copyright/",
+      "changes": "기관 제공 JPEG 상상도 또는 설명 그림 사용",
+      "checkedAt": "2026-11-28",
+      "alt": "일곱 행성을 나란히 그린 그림에서 왼쪽 첫 번째인 트라피스트-1 b"
+    },
+    {
+      "file": "https://cdn.eso.org/images/screen/eso1706f.jpg",
+      "kind": "illustration",
+      "caption": "b라고 적힌 길이 트라피스트-1 b의 궤도예요. 2017년 당시의 설명 그림이며 h의 길과 초록 띠에는 당시 추정이 들어 있어요.",
+      "credit": "ESO/M. Gillon et al.",
+      "sourceUrl": "https://www.eso.org/public/images/eso1706f/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso1706f.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://www.eso.org/public/copyright/",
+      "changes": "기관 제공 JPEG 상상도 또는 설명 그림 사용",
+      "checkedAt": "2026-11-28",
+      "alt": "붉은 별 둘레에 그려진 일곱 궤도 중 b라고 적힌 길"
+    }
+  ],
+  "trappist-1-c": [
+    {
+      "file": "https://cdn.eso.org/images/screen/eso1706o.jpg",
+      "kind": "illustration",
+      "caption": "왼쪽에서 두 번째가 트라피스트-1 c예요. 2017년에 그린 크기 비교 상상도로, 표면과 물의 모습은 상상이에요.",
+      "credit": "NASA/R. Hurt/T. Pyle",
+      "sourceUrl": "https://www.eso.org/public/images/eso1706o/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso1706o.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://www.eso.org/public/copyright/",
+      "changes": "기관 제공 JPEG 상상도 또는 설명 그림 사용",
+      "checkedAt": "2026-11-28",
+      "alt": "일곱 행성을 나란히 그린 그림에서 왼쪽 두 번째인 트라피스트-1 c"
+    },
+    {
+      "file": "https://cdn.eso.org/images/screen/eso1706f.jpg",
+      "kind": "illustration",
+      "caption": "c라고 적힌 길이 트라피스트-1 c의 궤도예요. 2017년 당시의 설명 그림이며 h의 길과 초록 띠에는 당시 추정이 들어 있어요.",
+      "credit": "ESO/M. Gillon et al.",
+      "sourceUrl": "https://www.eso.org/public/images/eso1706f/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso1706f.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://www.eso.org/public/copyright/",
+      "changes": "기관 제공 JPEG 상상도 또는 설명 그림 사용",
+      "checkedAt": "2026-11-28",
+      "alt": "붉은 별 둘레에 그려진 일곱 궤도 중 c라고 적힌 길"
+    }
+  ],
+  "trappist-1-d": [
+    {
+      "file": "https://cdn.eso.org/images/screen/eso1706o.jpg",
+      "kind": "illustration",
+      "caption": "왼쪽에서 세 번째가 트라피스트-1 d예요. 2017년에 그린 크기 비교 상상도로, 표면과 물의 모습은 상상이에요.",
+      "credit": "NASA/R. Hurt/T. Pyle",
+      "sourceUrl": "https://www.eso.org/public/images/eso1706o/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso1706o.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://www.eso.org/public/copyright/",
+      "changes": "기관 제공 JPEG 상상도 또는 설명 그림 사용",
+      "checkedAt": "2026-11-28",
+      "alt": "일곱 행성을 나란히 그린 그림에서 왼쪽 세 번째인 트라피스트-1 d"
+    },
+    {
+      "file": "https://cdn.eso.org/images/screen/eso1706f.jpg",
+      "kind": "illustration",
+      "caption": "d라고 적힌 길이 트라피스트-1 d의 궤도예요. 2017년 당시의 설명 그림이며 h의 길과 초록 띠에는 당시 추정이 들어 있어요.",
+      "credit": "ESO/M. Gillon et al.",
+      "sourceUrl": "https://www.eso.org/public/images/eso1706f/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso1706f.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://www.eso.org/public/copyright/",
+      "changes": "기관 제공 JPEG 상상도 또는 설명 그림 사용",
+      "checkedAt": "2026-11-28",
+      "alt": "붉은 별 둘레에 그려진 일곱 궤도 중 d라고 적힌 길"
+    }
+  ],
+  "trappist-1-f": [
+    {
+      "file": "https://cdn.eso.org/images/screen/eso1706o.jpg",
+      "kind": "illustration",
+      "caption": "왼쪽에서 다섯 번째가 트라피스트-1 f예요. 2017년에 그린 크기 비교 상상도로, 표면과 물의 모습은 상상이에요.",
+      "credit": "NASA/R. Hurt/T. Pyle",
+      "sourceUrl": "https://www.eso.org/public/images/eso1706o/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso1706o.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://www.eso.org/public/copyright/",
+      "changes": "기관 제공 JPEG 상상도 또는 설명 그림 사용",
+      "checkedAt": "2026-11-28",
+      "alt": "일곱 행성을 나란히 그린 그림에서 왼쪽 다섯 번째인 트라피스트-1 f"
+    },
+    {
+      "file": "https://cdn.eso.org/images/screen/eso1706f.jpg",
+      "kind": "illustration",
+      "caption": "f라고 적힌 길이 트라피스트-1 f의 궤도예요. 2017년 당시의 설명 그림이며 h의 길과 초록 띠에는 당시 추정이 들어 있어요.",
+      "credit": "ESO/M. Gillon et al.",
+      "sourceUrl": "https://www.eso.org/public/images/eso1706f/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso1706f.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://www.eso.org/public/copyright/",
+      "changes": "기관 제공 JPEG 상상도 또는 설명 그림 사용",
+      "checkedAt": "2026-11-28",
+      "alt": "붉은 별 둘레에 그려진 일곱 궤도 중 f라고 적힌 길"
+    }
+  ],
+  "trappist-1-g": [
+    {
+      "file": "https://cdn.eso.org/images/screen/eso1706o.jpg",
+      "kind": "illustration",
+      "caption": "왼쪽에서 여섯 번째가 트라피스트-1 g예요. 2017년에 그린 크기 비교 상상도로, 표면과 물의 모습은 상상이에요.",
+      "credit": "NASA/R. Hurt/T. Pyle",
+      "sourceUrl": "https://www.eso.org/public/images/eso1706o/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso1706o.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://www.eso.org/public/copyright/",
+      "changes": "기관 제공 JPEG 상상도 또는 설명 그림 사용",
+      "checkedAt": "2026-11-28",
+      "alt": "일곱 행성을 나란히 그린 그림에서 왼쪽 여섯 번째인 트라피스트-1 g"
+    },
+    {
+      "file": "https://cdn.eso.org/images/screen/eso1706f.jpg",
+      "kind": "illustration",
+      "caption": "g라고 적힌 길이 트라피스트-1 g의 궤도예요. 2017년 당시의 설명 그림이며 h의 길과 초록 띠에는 당시 추정이 들어 있어요.",
+      "credit": "ESO/M. Gillon et al.",
+      "sourceUrl": "https://www.eso.org/public/images/eso1706f/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso1706f.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://www.eso.org/public/copyright/",
+      "changes": "기관 제공 JPEG 상상도 또는 설명 그림 사용",
+      "checkedAt": "2026-11-28",
+      "alt": "붉은 별 둘레에 그려진 일곱 궤도 중 g라고 적힌 길"
+    }
+  ],
+  "trappist-1-h": [
+    {
+      "file": "https://cdn.eso.org/images/screen/eso1706o.jpg",
+      "kind": "illustration",
+      "caption": "왼쪽에서 일곱 번째가 트라피스트-1 h예요. 2017년에 그린 크기 비교 상상도로, 표면과 물의 모습은 상상이에요.",
+      "credit": "NASA/R. Hurt/T. Pyle",
+      "sourceUrl": "https://www.eso.org/public/images/eso1706o/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso1706o.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://www.eso.org/public/copyright/",
+      "changes": "기관 제공 JPEG 상상도 또는 설명 그림 사용",
+      "checkedAt": "2026-11-28",
+      "alt": "일곱 행성을 나란히 그린 그림에서 왼쪽 일곱 번째인 트라피스트-1 h"
+    },
+    {
+      "file": "https://cdn.eso.org/images/screen/eso1706f.jpg",
+      "kind": "illustration",
+      "caption": "h라고 적힌 길이 트라피스트-1 h의 궤도예요. 2017년 당시의 설명 그림이며 h의 길과 초록 띠에는 당시 추정이 들어 있어요.",
+      "credit": "ESO/M. Gillon et al.",
+      "sourceUrl": "https://www.eso.org/public/images/eso1706f/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso1706f.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://www.eso.org/public/copyright/",
+      "changes": "기관 제공 JPEG 상상도 또는 설명 그림 사용",
+      "checkedAt": "2026-11-28",
+      "alt": "붉은 별 둘레에 그려진 일곱 궤도 중 h라고 적힌 길"
+    }
+  ],
+  "kepler-16-b": [
+    {
+      "file": "https://supernova.eso.org/static/archives/exhibitionimages/screen/0504_F_circumbinary-orbit-CCfinal.jpg",
+      "kind": "illustration",
+      "caption": "케플러-16 b가 두 별을 함께 도는 길을 보여 주는 설명 그림이에요. 지구가 태양을 도는 길과 비교해 봐요.",
+      "credit": "NASA/Ames/JPL-Caltech",
+      "sourceUrl": "https://supernova.eso.org/exhibition/images/0504_F_circumbinary-orbit-CCfinal/",
+      "originalUrl": "https://supernova.eso.org/static/archives/exhibitionimages/screen/0504_F_circumbinary-orbit-CCfinal.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://www.eso.org/public/copyright/",
+      "changes": "기관 제공 JPEG 상상도 또는 설명 그림 사용",
+      "checkedAt": "2026-11-28",
+      "alt": "서로 가까운 두 별과 두 별 바깥을 도는 케플러-16 b의 길"
+    },
+    {
+      "file": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/kepler16b.jpg",
+      "kind": "illustration",
+      "caption": "두 별이 뜨는 하늘을 상상해 그린 NASA 여행 포스터예요. 사람이 서 있는 땅은 여행을 상상한 그림이며 실제 확인한 표면은 아니에요.",
+      "credit": "NASA/JPL",
+      "sourceUrl": "https://www.jpl.nasa.gov/images/kepler-16b-jpl-travel-poster/",
+      "originalUrl": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/kepler16b.jpg",
+      "license": "기관 이미지 이용 지침에 따른 교육용 사용. 크레딧 표시.",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관 제공 JPEG 상상도 또는 설명 그림 사용",
+      "checkedAt": "2026-11-28",
+      "alt": "두 개의 해 아래 사람이 서 있는 풍경을 상상한 케플러-16 b 여행 포스터"
+    }
+  ],
+  "kepler-22-b": [
+    {
+      "file": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA14882.jpg",
+      "kind": "illustration",
+      "caption": "케플러-22 b와 지구가 각각 별을 도는 길을 비교한 2011년 그림이에요. 초록 띠는 물이 액체로 있을 수 있는 거리의 추정 범위예요.",
+      "credit": "NASA/JPL-Caltech/Ames",
+      "sourceUrl": "https://www.jpl.nasa.gov/images/pia14882-kepler-22b-comfortably-circling-within-the-habitable-zone/",
+      "originalUrl": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA14882.jpg",
+      "license": "기관 이미지 이용 지침에 따른 교육용 사용. 크레딧 표시.",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관 제공 JPEG 상상도 또는 설명 그림 사용",
+      "checkedAt": "2026-11-28",
+      "alt": "태양계와 케플러-22의 궤도를 나란히 그려 비교한 설명 그림"
+    },
+    {
+      "file": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA19830.jpg",
+      "kind": "illustration",
+      "caption": "맨 왼쪽이 케플러-22 b예요. 2015년 당시의 추정으로 여러 행성의 크기를 비교한 상상도이며 실제 겉모습은 알 수 없어요.",
+      "credit": "NASA/Ames/JPL-Caltech",
+      "sourceUrl": "https://www.jpl.nasa.gov/images/pia19830-pantheon-of-planets-similar-to-earth-artists-concept/",
+      "originalUrl": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA19830.jpg",
+      "license": "기관 이미지 이용 지침에 따른 교육용 사용. 크레딧 표시.",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관 제공 JPEG 상상도 또는 설명 그림 사용",
+      "checkedAt": "2026-11-28",
+      "alt": "여러 외계행성과 지구 중 맨 왼쪽에 그려진 케플러-22 b"
+    }
+  ],
+  "kepler-452-b": [
+    {
+      "file": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA19825.jpg",
+      "kind": "illustration",
+      "caption": "왼쪽의 지구와 오른쪽의 케플러-452 b를 비교한 기관 상상도예요. 외계행성의 바다나 대륙은 실제 관측한 모습이 아니에요.",
+      "credit": "NASA/Ames/JPL-Caltech",
+      "sourceUrl": "https://www.jpl.nasa.gov/images/pia19825-earths-bigger-older-cousin-artists-concept/",
+      "originalUrl": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA19825.jpg",
+      "license": "기관 이미지 이용 지침에 따른 교육용 사용. 크레딧 표시.",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관 제공 JPEG 상상도 또는 설명 그림 사용",
+      "checkedAt": "2026-11-28",
+      "alt": "작은 지구와 그보다 크게 그린 케플러-452 b의 크기 비교 상상도"
+    },
+    {
+      "file": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA19830.jpg",
+      "kind": "illustration",
+      "caption": "왼쪽에서 세 번째가 케플러-452 b예요. 여러 행성을 나란히 비교한 2015년 상상도이며 표면 모습은 상상이 들어 있어요.",
+      "credit": "NASA/Ames/JPL-Caltech",
+      "sourceUrl": "https://www.jpl.nasa.gov/images/pia19830-pantheon-of-planets-similar-to-earth-artists-concept/",
+      "originalUrl": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA19830.jpg",
+      "license": "기관 이미지 이용 지침에 따른 교육용 사용. 크레딧 표시.",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관 제공 JPEG 상상도 또는 설명 그림 사용",
+      "checkedAt": "2026-11-28",
+      "alt": "나란히 그린 행성 중 왼쪽에서 세 번째인 케플러-452 b"
+    }
+  ],
+  "kepler-62-e": [
+    {
+      "file": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA17002.jpg",
+      "kind": "illustration",
+      "caption": "앞의 큰 행성은 케플러-62 f, 오른쪽 멀리 작은 빛은 케플러-62 e를 뜻해요. 둘이 함께 보이는 모습을 상상했어요.",
+      "credit": "NASA/Ames/JPL-Caltech",
+      "sourceUrl": "https://www.jpl.nasa.gov/images/pia17002-morning-star-artist-concept/",
+      "originalUrl": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA17002.jpg",
+      "license": "NASA/JPL 이미지 이용 지침에 따른 교육용 사용. 크레딧 표시.",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관 제공 상상도·설명 그림 사용. 별도 편집 없음.",
+      "checkedAt": "2026-11-28",
+      "alt": "앞쪽의 케플러-62 f와 멀리 빛나는 케플러-62 e를 함께 그린 상상도"
+    },
+    {
+      "file": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA16889.jpg",
+      "kind": "illustration",
+      "caption": "태양계와 케플러-62 행성계의 도는 길을 비교한 설명 그림이에요. 이름표에서 Kepler-62e를 찾아봐요. 행성의 표면 무늬는 상상도예요.",
+      "credit": "NASA/Ames/JPL-Caltech",
+      "sourceUrl": "https://www.jpl.nasa.gov/images/pia16889-kepler-62-and-the-solar-system/",
+      "originalUrl": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA16889.jpg",
+      "license": "NASA/JPL 이미지 이용 지침에 따른 교육용 사용. 크레딧 표시.",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관 제공 상상도·설명 그림 사용. 별도 편집 없음.",
+      "checkedAt": "2026-11-28",
+      "alt": "위아래에 그린 태양계와 케플러-62의 행성 궤도 비교 그림"
+    }
+  ],
+  "kepler-62-f": [
+    {
+      "file": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA17002.jpg",
+      "kind": "illustration",
+      "caption": "앞에 크게 그린 행성이 케플러-62 f예요. 멀리 작은 빛으로 그린 이웃 e와 별도 함께 있는 상상도예요.",
+      "credit": "NASA/Ames/JPL-Caltech",
+      "sourceUrl": "https://www.jpl.nasa.gov/images/pia17002-morning-star-artist-concept/",
+      "originalUrl": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA17002.jpg",
+      "license": "NASA/JPL 이미지 이용 지침에 따른 교육용 사용. 크레딧 표시.",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관 제공 상상도·설명 그림 사용. 별도 편집 없음.",
+      "checkedAt": "2026-11-28",
+      "alt": "앞쪽의 케플러-62 f와 멀리 빛나는 케플러-62 e를 함께 그린 상상도"
+    },
+    {
+      "file": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA16889.jpg",
+      "kind": "illustration",
+      "caption": "태양계와 케플러-62 행성계의 도는 길을 비교한 설명 그림이에요. 이름표에서 Kepler-62f를 찾아봐요. 행성의 표면 무늬는 상상도예요.",
+      "credit": "NASA/Ames/JPL-Caltech",
+      "sourceUrl": "https://www.jpl.nasa.gov/images/pia16889-kepler-62-and-the-solar-system/",
+      "originalUrl": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA16889.jpg",
+      "license": "NASA/JPL 이미지 이용 지침에 따른 교육용 사용. 크레딧 표시.",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관 제공 상상도·설명 그림 사용. 별도 편집 없음.",
+      "checkedAt": "2026-11-28",
+      "alt": "위아래에 그린 태양계와 케플러-62의 행성 궤도 비교 그림"
+    }
+  ],
+  "kepler-1649-c": [
+    {
+      "file": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA23690.jpg",
+      "kind": "illustration",
+      "caption": "케플러-1649 c의 땅 위에서 하늘을 본다면 어떨지 상상했어요. 실제 땅과 물의 모습은 아직 몰라요.",
+      "credit": "NASA/Ames Research Center/Daniel Rutter",
+      "sourceUrl": "https://www.jpl.nasa.gov/images/pia23690-kepler-planet-1649c-surface-view-artists-concept/",
+      "originalUrl": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA23690.jpg",
+      "license": "NASA/JPL 이미지 이용 지침에 따른 교육용 사용. 크레딧 표시.",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관 제공 상상도·설명 그림 사용. 별도 편집 없음.",
+      "checkedAt": "2026-11-28",
+      "alt": "상상한 케플러-1649 c의 땅과 하늘, 붉은 별"
+    },
+    {
+      "file": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA23774.jpg",
+      "kind": "illustration",
+      "caption": "지구와 케플러-1649 c의 크기를 나란히 비교했어요. 케플러-1649 c의 구름과 땅 무늬는 상상도예요.",
+      "credit": "NASA/Ames Research Center/Daniel Rutter",
+      "sourceUrl": "https://www.jpl.nasa.gov/images/pia23774-comparing-the-size-of-exoplanet-kepler-1649c-and-earth-illustration/",
+      "originalUrl": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA23774.jpg",
+      "license": "NASA/JPL 이미지 이용 지침에 따른 교육용 사용. 크레딧 표시.",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관 제공 상상도·설명 그림 사용. 별도 편집 없음.",
+      "checkedAt": "2026-11-28",
+      "alt": "지구와 케플러-1649 c를 나란히 놓은 크기 비교 그림"
+    }
+  ],
+  "kepler-10-b": [
+    {
+      "file": "https://upload.wikimedia.org/wikipedia/commons/c/c1/View_from_Planet_Kepler-10b.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+      "kind": "illustration",
+      "caption": "케플러-10 b의 뜨거운 땅과 가까운 별을 상상한 그림이에요. 실제로 내려가서 찍은 사진은 아니에요.",
+      "credit": "NASA/Kepler Mission/Dana Berry",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_from_Planet_Kepler-10b.jpg",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/View_from_Planet_Kepler-10b.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+      "license": "NASA 교육·정보 목적 미디어 이용 지침 적용. 크레딧 표시.",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "changes": "NASA 원작을 보존한 Commons의 JPEG 사용. 별도 편집 없음.",
+      "checkedAt": "2026-11-28",
+      "alt": "뜨겁고 울퉁불퉁한 땅에서 밝은 별을 바라보는 케플러-10 b의 상상도"
+    },
+    {
+      "file": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA11733.jpg",
+      "kind": "photo",
+      "caption": "케플러-10 b를 찾아낸 케플러 망원경의 실제 모습이에요. 행성의 사진과 망원경의 사진을 구별해 봐요.",
+      "credit": "NASA/JPL-Caltech/Ball",
+      "sourceUrl": "https://www.jpl.nasa.gov/images/pia11733-the-kepler-spacecraft/",
+      "originalUrl": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA11733.jpg",
+      "license": "NASA/JPL 이미지 이용 지침에 따른 교육용 사용. 크레딧 표시.",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관 제공 실제 촬영본 사용. 별도 편집 없음.",
+      "checkedAt": "2026-11-28",
+      "alt": "발사 전에 지상에서 준비 중인 케플러 우주 망원경"
+    }
+  ],
+  "kepler-7-b": [
+    {
+      "file": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA11733.jpg",
+      "kind": "photo",
+      "caption": "케플러-7 b의 구름 연구에 쓰인 케플러 망원경의 실제 사진이에요. 별빛이 얼마나 밝은지 살펴 행성의 구름을 연구했어요.",
+      "credit": "NASA/JPL-Caltech/Ball",
+      "sourceUrl": "https://www.jpl.nasa.gov/images/pia11733-the-kepler-spacecraft/",
+      "originalUrl": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA11733.jpg",
+      "license": "NASA/JPL 이미지 이용 지침에 따른 교육용 사용. 크레딧 표시.",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관 제공 실제 촬영본 사용. 별도 편집 없음.",
+      "checkedAt": "2026-11-28",
+      "alt": "발사 전에 지상에서 준비 중인 케플러 우주 망원경"
+    },
+    {
+      "file": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA23644.jpg",
+      "kind": "photo",
+      "caption": "케플러-7 b의 구름을 함께 연구한 스피처 망원경이에요. 적외선을 모아 행성이 얼마나 뜨거운지 살펴봤어요.",
+      "credit": "NASA",
+      "sourceUrl": "https://www.jpl.nasa.gov/images/pia23644-spitzer-space-telescope-ready-for-launch/",
+      "originalUrl": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA23644.jpg",
+      "license": "NASA/JPL 이미지 이용 지침에 따른 교육용 사용. 크레딧 표시.",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관 제공 실제 촬영본 사용. 별도 편집 없음.",
+      "checkedAt": "2026-11-28",
+      "alt": "발사 전 지상에서 준비 중인 스피처 우주 망원경"
+    }
+  ],
+  "55-cancri-e": [
+    {
+      "file": "https://cdn.esawebb.org/archives/images/screen/weic2412c.jpg",
+      "kind": "processed",
+      "caption": "웹이 게자리 55 e에서 모은 적외선을 점과 선으로 나타냈어요. 점은 관측한 빛, 굽은 선은 여러 대기 모습을 가정한 계산이에요.",
+      "credit": "NASA, ESA, CSA, J. Olmsted (STScI), R. Hu (JPL), A. Bello-Arufe (JPL), M. Zhang (University of Chicago), M. Zilinskas (SRON Netherlands Institute for Space Research)",
+      "sourceUrl": "https://esawebb.org/images/weic2412c/",
+      "originalUrl": "https://cdn.esawebb.org/archives/images/screen/weic2412c.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://esawebb.org/copyright/",
+      "changes": "기관 제공 관측·분석 자료의 웹용 파일 사용.",
+      "checkedAt": "2026-11-28",
+      "alt": "행성에서 모은 적외선의 점들과 두 대기 모형의 선을 비교한 그래프"
+    },
+    {
+      "file": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA20068.jpg",
+      "kind": "illustration",
+      "caption": "2016년 스피처 관측을 바탕으로 용암이 있을 가능성을 그린 상상도예요. 실제 표면을 촬영한 모습이 아니에요.",
+      "credit": "NASA/JPL-Caltech",
+      "sourceUrl": "https://www.jpl.nasa.gov/images/pia20068-hot-lava-world-illustration/",
+      "originalUrl": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA20068.jpg",
+      "license": "NASA/JPL 이미지 이용 지침에 따른 교육용 사용. 크레딧 표시.",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관 제공 상상도·설명 그림 사용. 별도 편집 없음.",
+      "checkedAt": "2026-11-28",
+      "alt": "밝고 뜨거운 쪽과 어두운 쪽이 함께 보이는 게자리 55 e의 용암 가능성 상상도"
+    }
+  ],
+  "hd-189733-b": [
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/heic0807a.jpg",
+      "kind": "illustration",
+      "caption": "별빛이 HD 189733 b의 대기를 지나가는 모습을 그렸어요. 과학자들은 그 빛에서 대기 물질의 단서를 찾아요.",
+      "credit": "ESA, NASA, G. Tinetti (University College London, UK & ESA) and M. Kornmesser (ESA/Hubble)",
+      "sourceUrl": "https://esahubble.org/images/heic0807a/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/heic0807a.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://esahubble.org/copyright/",
+      "changes": "기관 제공 상상도·설명 그림 사용. 별도 편집 없음.",
+      "checkedAt": "2026-11-28",
+      "alt": "별 앞을 지나는 가스 행성과 별빛을 그린 상상도"
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/heic0720d.jpg",
+      "kind": "processed",
+      "caption": "가운데의 별이 HD 189733 b가 도는 별이에요. 이 넓은 하늘 사진에서는 작은 행성을 따로 볼 수 없어요. 오른쪽 구름은 다른 천체인 아령 성운이에요.",
+      "credit": "NASA, ESA, and the Digitized Sky Survey 2. Acknowledgment: Davide De Martin (ESA/Hubble)",
+      "sourceUrl": "https://esahubble.org/images/heic0720d/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/heic0720d.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://esahubble.org/copyright/",
+      "changes": "기관 제공 관측·분석 자료의 웹용 파일 사용.",
+      "checkedAt": "2026-11-28",
+      "alt": "많은 별 사이 가운데에 모항성이 있고 오른쪽에 아령 성운이 있는 넓은 하늘 관측 사진"
+    }
+  ],
+  "hd-209458-b": [
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/heic0303b.jpg",
+      "kind": "illustration",
+      "caption": "HD 209458 b가 별 앞을 지날 때를 그린 상상도예요. 파란 가스는 우주로 빠져나가는 바깥 대기를 뜻해요.",
+      "credit": "European Space Agency, Alfred Vidal-Madjar (Institut d'Astrophysique de Paris, CNRS, France) and NASA",
+      "sourceUrl": "https://esahubble.org/images/heic0303b/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/heic0303b.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://esahubble.org/copyright/",
+      "changes": "기관 제공 상상도·설명 그림 사용. 별도 편집 없음.",
+      "checkedAt": "2026-11-28",
+      "alt": "별 앞의 행성과 그 둘레에서 빠져나가는 파란 가스의 상상도"
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/opo1021a.jpg",
+      "kind": "illustration",
+      "caption": "가스가 꼬리처럼 늘어선 HD 209458 b를 상상했어요. 앞쪽의 땅은 실제로 발견한 달이 아니라 상상한 관찰 장소예요.",
+      "credit": "Artwork Credit: NASA, ESA, and G. Bacon (STScI). Science Credit: J. Linsky (University of Colorado, Boulder, Colo., USA)",
+      "sourceUrl": "https://esahubble.org/images/opo1021a/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/opo1021a.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://esahubble.org/copyright/",
+      "changes": "기관 제공 상상도·설명 그림 사용. 별도 편집 없음.",
+      "checkedAt": "2026-11-28",
+      "alt": "상상한 가까운 천체의 땅 위에서 바라본 꼬리 달린 거대 행성"
+    }
+  ],
+  "wasp-39-b": [
+    {
+      "file": "https://cdn.esawebb.org/archives/images/screen/weic2221a.jpg",
+      "kind": "illustration",
+      "caption": "별 가까이 부푼 WASP-39 b를 그린 다른 상상도예요. 행성의 겉모습과 색은 관측을 참고해 상상해서 그렸어요.",
+      "credit": "NASA, ESA, CSA, J. Olmsted (STScI)",
+      "sourceUrl": "https://esawebb.org/images/weic2221a/",
+      "originalUrl": "https://cdn.esawebb.org/archives/images/screen/weic2221a.jpg",
+      "license": "CC BY 4.0 — 출처와 크레딧 표시",
+      "licenseUrl": "https://esawebb.org/copyright/",
+      "changes": "기관이 공개한 화면용 JPEG 상상도 사용. 색과 겉모습은 관측을 참고해 그린이의 상상으로 표현",
+      "checkedAt": "2026-11-28",
+      "alt": "노란 별 곁에서 왼쪽 가장자리만 밝게 빛나는 커다란 가스 행성의 상상도"
+    },
+    {
+      "file": "https://cdn.esawebb.org/archives/images/screen/weic2213b.jpg",
+      "kind": "processed",
+      "caption": "별빛이 WASP-39 b의 공기를 지날 때 줄어드는 양을 그린 그래프예요. 솟아오른 부분에서 이산화탄소의 단서를 찾았어요. 배경 행성은 상상도예요.",
+      "credit": "NASA, ESA, CSA, and L. Hustak (STScI). Science: The JWST Transiting Exoplanet Community Early Release Science Team",
+      "sourceUrl": "https://esawebb.org/images/weic2213b/",
+      "originalUrl": "https://cdn.esawebb.org/archives/images/screen/weic2213b.jpg",
+      "license": "CC BY 4.0 — 출처와 크레딧 표시",
+      "licenseUrl": "https://esawebb.org/copyright/",
+      "changes": "기관이 공개한 관측 자료 그래프 JPEG 사용. 함께 그린 행성은 상상도",
+      "checkedAt": "2026-11-28",
+      "alt": "하얀 관측 점과 빨간 모형 선이 언덕처럼 솟은 대기 관측 그래프"
+    }
+  ],
+  "wasp-18-b": [
+    {
+      "file": "https://upload.wikimedia.org/wikipedia/commons/2/22/WASP18b_Spectrum_screens.jpg",
+      "kind": "processed",
+      "caption": "웹이 WASP-18 b에서 온 빛을 나누어 살펴본 그래프예요. 물이 기체로 된 수증기의 흔적을 알아냈어요.",
+      "credit": "NASA/JPL-Caltech (R. Hurt/IPAC)",
+      "sourceUrl": "https://science.nasa.gov/resource/wasp-18-b-atmospheric-spectrum-from-james-webb-space-telescope/",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/WASP18b_Spectrum_screens.jpg",
+      "license": "NASA/JPL 이미지 이용 지침에 따른 교육용 사용. 크레딧 표시.",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "NASA 공개 원본을 보존한 Wikimedia Commons JPEG 사용. 기관 상상도와 관측 자료 해설 그래프 사용",
+      "checkedAt": "2026-11-28",
+      "alt": "관측 점과 굽이치는 선으로 행성 대기의 빛을 표시한 그래프"
+    },
+    {
+      "file": "https://upload.wikimedia.org/wikipedia/commons/0/07/WASP-18_b_Eclipse.jpg",
+      "kind": "processed",
+      "caption": "WASP-18 b가 별 앞이나 뒤를 지날 때 빛이 어떻게 바뀌는지 설명해요. 아래의 색 지도는 관측에서 알아낸 따뜻함을 나타내요.",
+      "credit": "NASA/JPL-Caltech (R. Hurt/IPAC)",
+      "sourceUrl": "https://science.nasa.gov/resource/exoplanet-eclipses-and-transits-for-wasp-18-b/",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/WASP-18_b_Eclipse.jpg",
+      "license": "NASA/JPL 이미지 이용 지침에 따른 교육용 사용. 크레딧 표시.",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "NASA 공개 원본을 보존한 Wikimedia Commons JPEG 사용. 기관 상상도와 관측 자료 해설 그래프 사용",
+      "checkedAt": "2026-11-28",
+      "alt": "별과 행성의 앞뒤 위치, 밝기 변화와 행성의 따뜻함 지도를 세로로 담은 설명 그림"
+    }
+  ],
+  "wasp-43-b": [
+    {
+      "file": "https://cdn.esawebb.org/archives/images/screen/WASP43b-2.jpg",
+      "kind": "processed",
+      "caption": "WASP-43 b가 돌며 보이는 빛과 따뜻함의 변화를 그렸어요. 색 지도는 관측 자료를 바탕으로 만들었어요.",
+      "credit": "NASA, ESA, CSA, R. Crawford (STScI), T. Bell (BAERI), J. Barstow (The Open University), M. Roman (University of Leicester)",
+      "sourceUrl": "https://esawebb.org/images/WASP43b-2/",
+      "originalUrl": "https://cdn.esawebb.org/archives/images/screen/WASP43b-2.jpg",
+      "license": "CC BY 4.0 — 출처와 크레딧 표시",
+      "licenseUrl": "https://esawebb.org/copyright/",
+      "changes": "기관이 공개한 관측 자료 그래프 JPEG 사용. 함께 그린 행성은 상상도",
+      "checkedAt": "2026-11-28",
+      "alt": "위에는 빛의 변화를 표시한 점과 곡선, 아래에는 네 가지 위치의 행성 온도 지도가 있는 그래프"
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/heic1422a.jpg",
+      "kind": "illustration",
+      "caption": "별 아주 가까이를 도는 WASP-43 b를 설명한 허블의 상상도예요. 행성 위의 색은 따뜻함을 나타내며 눈으로 본 색은 아니에요.",
+      "credit": "NASA, ESA, and Z. Levay (STScI)",
+      "sourceUrl": "https://esahubble.org/images/heic1422a/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/heic1422a.jpg",
+      "license": "CC BY 4.0 — 출처와 크레딧 표시",
+      "licenseUrl": "https://esahubble.org/copyright/",
+      "changes": "기관이 공개한 화면용 JPEG 상상도 사용. 색과 겉모습은 관측을 참고해 그린이의 상상으로 표현",
+      "checkedAt": "2026-11-28",
+      "alt": "커다란 별 곁의 가스 행성에 파랑과 빨강의 온도 무늬를 덧붙인 설명 상상도"
+    }
+  ],
+  "wasp-76-b": [
+    {
+      "file": "https://cdn.eso.org/images/screen/eso2005b.jpg",
+      "kind": "illustration",
+      "caption": "WASP-76 b의 낮과 밤 사이에서 철 구름이 생기는 모습을 만화처럼 그린 상상도예요. 그림은 철 구름에 관한 연구를 참고했어요.",
+      "credit": "Frederik Peeters (https://frederikpeeters.tumblr.com/)",
+      "sourceUrl": "https://www.eso.org/public/images/eso2005b/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso2005b.jpg",
+      "license": "CC BY 4.0 — 출처와 크레딧 표시",
+      "licenseUrl": "https://www.eso.org/public/copyright/",
+      "changes": "기관이 공개한 화면용 JPEG 상상도 사용. 색과 겉모습은 관측을 참고해 그린이의 상상으로 표현",
+      "checkedAt": "2026-11-28",
+      "alt": "높은 구름과 밝은 하늘, 어두운 하늘이 이어지는 세로 만화풍 상상도"
+    },
+    {
+      "file": "https://cdn.eso.org/images/screen/eso2213a.jpg",
+      "kind": "illustration",
+      "caption": "WASP-76 b와 WASP-121 b 같은 뜨거운 행성의 공기를 살펴보는 방법을 그렸어요. 별빛이 행성의 공기를 지나는 모습을 설명하는 상상도예요.",
+      "credit": "ESO/M. Kornmesser",
+      "sourceUrl": "https://www.eso.org/public/images/eso2213a/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso2213a.jpg",
+      "license": "CC BY 4.0 — 출처와 크레딧 표시",
+      "licenseUrl": "https://www.eso.org/public/copyright/",
+      "changes": "기관이 공개한 화면용 JPEG 상상도 사용. 색과 겉모습은 관측을 참고해 그린이의 상상으로 표현",
+      "checkedAt": "2026-11-28",
+      "alt": "커다란 밝은 별 앞으로 어두운 행성이 지나가며 가장자리가 빛나는 상상도"
+    }
+  ],
+  "wasp-121-b": [
+    {
+      "file": "https://cdn.eso.org/images/screen/eso2504b.jpg",
+      "kind": "illustration",
+      "caption": "WASP-121 b의 공기가 층마다 다르게 움직이는 모습을 설명한 그림이에요. 화살표와 색은 연구 내용을 보여 주기 위한 표시예요.",
+      "credit": "ESO/M. Kornmesser",
+      "sourceUrl": "https://www.eso.org/public/images/eso2504b/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso2504b.jpg",
+      "license": "CC BY 4.0 — 출처와 크레딧 표시",
+      "licenseUrl": "https://www.eso.org/public/copyright/",
+      "changes": "기관이 공개한 화면용 JPEG 상상도 사용. 색과 겉모습은 관측을 참고해 그린이의 상상으로 표현",
+      "checkedAt": "2026-11-28",
+      "alt": "행성을 둘러싼 여러 색의 공기 층과 바람 방향 화살표를 그린 설명 상상도"
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/opo1919a.jpg",
+      "kind": "illustration",
+      "caption": "WASP-121 b의 공기가 우주로 흘러나가는 모습을 그린 다른 상상도예요. 행성의 겉모습은 관측을 참고해 상상해서 그렸어요.",
+      "credit": "NASA, ESA, and J. Olmsted (STScI)",
+      "sourceUrl": "https://esahubble.org/images/opo1919a/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/opo1919a.jpg",
+      "license": "CC BY 4.0 — 출처와 크레딧 표시",
+      "licenseUrl": "https://esahubble.org/copyright/",
+      "changes": "기관이 공개한 화면용 JPEG 상상도 사용. 색과 겉모습은 관측을 참고해 그린이의 상상으로 표현",
+      "checkedAt": "2026-11-28",
+      "alt": "커다란 별 가까이의 뜨거운 행성에서 가스가 흘러나가는 상상도"
+    }
+  ],
+  "k2-18-b": [
+    {
+      "file": "https://cdn.esawebb.org/archives/images/screen/weic2321b.jpg",
+      "kind": "processed",
+      "caption": "웹이 별빛을 나누어 K2-18 b의 공기를 살펴본 그래프예요. 메탄과 이산화탄소의 단서를 보여 줘요. 배경은 상상도이고 다른 물질의 해석은 연구 중이에요.",
+      "credit": "NASA, CSA, ESA, J. Olmstead (STScI), N. Madhusudhan (Cambridge University)",
+      "sourceUrl": "https://esawebb.org/images/weic2321b/",
+      "originalUrl": "https://cdn.esawebb.org/archives/images/screen/weic2321b.jpg",
+      "license": "CC BY 4.0 — 출처와 크레딧 표시",
+      "licenseUrl": "https://esawebb.org/copyright/",
+      "changes": "기관이 공개한 관측 자료 그래프 JPEG 사용. 함께 그린 행성은 상상도",
+      "checkedAt": "2026-11-28",
+      "alt": "색 띠와 관측 점으로 행성 대기가 가린 빛을 나타낸 그래프"
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/heic1916a.jpg",
+      "kind": "illustration",
+      "caption": "2019년에 그린 K2-18 행성계의 기관 상상도예요. 오른쪽의 큰 행성이 K2-18 b이며, 별과 행성의 크기와 거리는 설명을 위해 표현했어요.",
+      "credit": "ESA/Hubble, M. Kornmesser",
+      "sourceUrl": "https://esahubble.org/images/heic1916a/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/heic1916a.jpg",
+      "license": "CC BY 4.0 — 출처와 크레딧 표시",
+      "licenseUrl": "https://esahubble.org/copyright/",
+      "changes": "기관이 공개한 화면용 JPEG 상상도 사용. 색과 겉모습은 관측을 참고해 그린이의 상상으로 표현",
+      "checkedAt": "2026-11-28",
+      "alt": "왼쪽의 붉은 별과 가운데 작은 행성, 오른쪽 앞의 큰 행성을 그린 상상도"
+    }
+  ],
+  "gj-1214-b": [
+    {
+      "file": "https://cdn.eso.org/images/screen/eso1047a.jpg",
+      "kind": "illustration",
+      "caption": "2010년에 GJ 1214 b와 그 별을 그린 다른 기관 상상도예요. 행성의 구름과 색은 그린이의 상상이에요.",
+      "credit": "ESO/L. Calçada",
+      "sourceUrl": "https://www.eso.org/public/images/eso1047a/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso1047a.jpg",
+      "license": "CC BY 4.0 — 출처와 크레딧 표시",
+      "licenseUrl": "https://www.eso.org/public/copyright/",
+      "changes": "기관이 공개한 화면용 JPEG 상상도 사용. 색과 겉모습은 관측을 참고해 그린이의 상상으로 표현",
+      "checkedAt": "2026-11-28",
+      "alt": "앞쪽 큰 행성이 초승달처럼 밝고 뒤에는 작은 붉은 별이 보이는 상상도"
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/opo1401b.jpg",
+      "kind": "illustration",
+      "caption": "지구·해왕성과 GJ 1214 b 등을 크기로 비교한 상상도예요. 행성의 색과 구름 모양은 관측을 참고해 상상해서 그렸어요.",
+      "credit": "NASA, ESA, and A. Feild and G. Bacon (STScI)",
+      "sourceUrl": "https://esahubble.org/images/opo1401b/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/opo1401b.jpg",
+      "license": "CC BY 4.0 — 출처와 크레딧 표시",
+      "licenseUrl": "https://esahubble.org/copyright/",
+      "changes": "기관이 공개한 화면용 JPEG 상상도 사용. 색과 겉모습은 관측을 참고해 그린이의 상상으로 표현",
+      "checkedAt": "2026-11-28",
+      "alt": "이름표가 붙은 지구와 해왕성, GJ 436 b와 GJ 1214 b의 크기를 나란히 비교한 상상도"
+    }
+  ],
+  "gj-436-b": [
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/heic1515b.jpg",
+      "kind": "illustration",
+      "caption": "GJ 436 b가 별 둘레를 도는 길과 가스 꼬리를 위에서 보는 것처럼 그렸어요. 관측 결과를 설명하는 모식도예요.",
+      "credit": "NASA, ESA",
+      "sourceUrl": "https://esahubble.org/images/heic1515b/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/heic1515b.jpg",
+      "license": "CC BY 4.0 — 출처와 크레딧 표시",
+      "licenseUrl": "https://esahubble.org/copyright/",
+      "changes": "기관이 공개한 화면용 JPEG 상상도 사용. 색과 겉모습은 관측을 참고해 그린이의 상상으로 표현",
+      "checkedAt": "2026-11-28",
+      "alt": "붉은 별을 중심으로 이어진 궤도와 행성의 긴 꼬리를 위에서 본 모식도"
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/opo1401b.jpg",
+      "kind": "illustration",
+      "caption": "지구·해왕성과 GJ 436 b 등을 크기로 비교한 상상도예요. 행성의 색과 구름 모양은 관측을 참고해 상상해서 그렸어요.",
+      "credit": "NASA, ESA, and A. Feild and G. Bacon (STScI)",
+      "sourceUrl": "https://esahubble.org/images/opo1401b/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/opo1401b.jpg",
+      "license": "CC BY 4.0 — 출처와 크레딧 표시",
+      "licenseUrl": "https://esahubble.org/copyright/",
+      "changes": "기관이 공개한 화면용 JPEG 상상도 사용. 색과 겉모습은 관측을 참고해 그린이의 상상으로 표현",
+      "checkedAt": "2026-11-28",
+      "alt": "이름표가 붙은 지구와 해왕성, GJ 436 b와 GJ 1214 b의 크기를 나란히 비교한 상상도"
     }
   ]
 }

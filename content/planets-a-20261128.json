@@ -1,0 +1,533 @@
+{
+  "objects": [
+    {
+      "id": "trappist-1-b",
+      "name": "트라피스트-1 b",
+      "en": "TRAPPIST-1 b",
+      "aliases": [
+        "TRAPPIST-1b",
+        "트라피스트 1 b"
+      ],
+      "category": "exoplanet",
+      "intro": "트라피스트-1의 일곱 행성 중 별에 가장 가까워요. 별 둘레를 아주 빠르게 돌아요.",
+      "prompt": "이 행성은 별을 한 바퀴 도는 데 이틀보다 오래 걸릴까요?",
+      "facts": [
+        {
+          "label": "별을 한 바퀴",
+          "value": "지구 시간으로 약 1.5일",
+          "source": "nov28-a-trappist-1-b"
+        },
+        {
+          "label": "별에서 몇 번째일까요?",
+          "value": "트라피스트-1의 알려진 일곱 행성 중 첫 번째예요.",
+          "source": "nov28-a-trappist-lineup"
+        },
+        {
+          "label": "지구와 반지름 비교",
+          "value": "지구 반지름의 약 1.116배",
+          "source": "nov28-a-trappist-1-b",
+          "detail": true,
+          "estimated": true
+        },
+        {
+          "label": "발견을 알린 해",
+          "value": "2016년",
+          "source": "nov28-a-trappist-1-b",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "nov28-a-trappist-1-b",
+        "nov28-a-trappist-lineup",
+        "nov28-a-trappist-orbits",
+        "nov28-a-trappist-1-b-webb"
+      ]
+    },
+    {
+      "id": "trappist-1-c",
+      "name": "트라피스트-1 c",
+      "en": "TRAPPIST-1 c",
+      "aliases": [
+        "TRAPPIST-1c",
+        "트라피스트 1 c"
+      ],
+      "category": "exoplanet",
+      "intro": "트라피스트-1의 두 번째 행성이에요. 지구와 크기가 비슷하지만 별 가까이에서 훨씬 빠르게 돌아요.",
+      "prompt": "지구의 일 년과 이 행성의 한 해 중 어느 쪽이 짧을까요?",
+      "facts": [
+        {
+          "label": "별을 한 바퀴",
+          "value": "지구 시간으로 약 2.4일",
+          "source": "nov28-a-trappist-1-c"
+        },
+        {
+          "label": "별에서 몇 번째일까요?",
+          "value": "트라피스트-1의 알려진 일곱 행성 중 두 번째예요.",
+          "source": "nov28-a-trappist-lineup"
+        },
+        {
+          "label": "지구와 반지름 비교",
+          "value": "지구 반지름의 약 1.097배",
+          "source": "nov28-a-trappist-1-c",
+          "detail": true,
+          "estimated": true
+        },
+        {
+          "label": "발견을 알린 해",
+          "value": "2016년",
+          "source": "nov28-a-trappist-1-c",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "nov28-a-trappist-1-c",
+        "nov28-a-trappist-lineup",
+        "nov28-a-trappist-orbits",
+        "nov28-a-trappist-revised",
+        "nov28-a-trappist-1-c-webb"
+      ]
+    },
+    {
+      "id": "trappist-1-d",
+      "name": "트라피스트-1 d",
+      "en": "TRAPPIST-1 d",
+      "aliases": [
+        "TRAPPIST-1d",
+        "트라피스트 1 d"
+      ],
+      "category": "exoplanet",
+      "intro": "지구보다 작은 바위 행성이에요. 작은 붉은 별 둘레를 나흘쯤에 한 바퀴 돌아요.",
+      "prompt": "지구와 이 행성 중 어느 쪽의 반지름이 더 작을까요?",
+      "facts": [
+        {
+          "label": "별을 한 바퀴",
+          "value": "지구 시간으로 약 4일",
+          "source": "nov28-a-trappist-1-d"
+        },
+        {
+          "label": "별에서 몇 번째일까요?",
+          "value": "트라피스트-1의 알려진 일곱 행성 중 세 번째예요.",
+          "source": "nov28-a-trappist-lineup"
+        },
+        {
+          "label": "지구와 반지름 비교",
+          "value": "지구 반지름의 약 0.788배",
+          "source": "nov28-a-trappist-1-d",
+          "detail": true,
+          "estimated": true
+        },
+        {
+          "label": "발견을 알린 해",
+          "value": "2016년",
+          "source": "nov28-a-trappist-1-d",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "nov28-a-trappist-1-d",
+        "nov28-a-trappist-lineup",
+        "nov28-a-trappist-orbits",
+        "nov28-a-trappist-1-d-webb"
+      ]
+    },
+    {
+      "id": "trappist-1-f",
+      "name": "트라피스트-1 f",
+      "en": "TRAPPIST-1 f",
+      "aliases": [
+        "TRAPPIST-1f",
+        "트라피스트 1 f"
+      ],
+      "category": "exoplanet",
+      "intro": "지구와 크기가 비슷한 먼 행성이에요. 이곳의 한 해는 지구 시간으로 열흘보다 조금 짧아요.",
+      "prompt": "열흘 동안 이 행성은 별을 한 바퀴 돌 수 있을까요?",
+      "facts": [
+        {
+          "label": "별을 한 바퀴",
+          "value": "지구 시간으로 약 9.2일",
+          "source": "nov28-a-trappist-1-f"
+        },
+        {
+          "label": "별에서 몇 번째일까요?",
+          "value": "트라피스트-1의 알려진 일곱 행성 중 다섯 번째예요.",
+          "source": "nov28-a-trappist-lineup"
+        },
+        {
+          "label": "지구와 반지름 비교",
+          "value": "지구 반지름의 약 1.045배",
+          "source": "nov28-a-trappist-1-f",
+          "detail": true,
+          "estimated": true
+        },
+        {
+          "label": "발견을 알린 해",
+          "value": "2017년",
+          "source": "nov28-a-trappist-1-f",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "nov28-a-trappist-1-f",
+        "nov28-a-trappist-lineup",
+        "nov28-a-trappist-orbits"
+      ]
+    },
+    {
+      "id": "trappist-1-g",
+      "name": "트라피스트-1 g",
+      "en": "TRAPPIST-1 g",
+      "aliases": [
+        "TRAPPIST-1g",
+        "트라피스트 1 g"
+      ],
+      "category": "exoplanet",
+      "intro": "트라피스트-1을 도는 일곱 행성 중 여섯 번째예요. 지구보다 조금 크고, 별 둘레를 약 열이틀에 돌아요.",
+      "prompt": "행성들을 별에서 가까운 순서로 세면 g는 몇 번째일까요?",
+      "facts": [
+        {
+          "label": "별을 한 바퀴",
+          "value": "지구 시간으로 약 12.4일",
+          "source": "nov28-a-trappist-1-g"
+        },
+        {
+          "label": "별에서 몇 번째일까요?",
+          "value": "트라피스트-1의 알려진 일곱 행성 중 여섯 번째예요.",
+          "source": "nov28-a-trappist-lineup"
+        },
+        {
+          "label": "지구와 반지름 비교",
+          "value": "지구 반지름의 약 1.129배",
+          "source": "nov28-a-trappist-1-g",
+          "detail": true,
+          "estimated": true
+        },
+        {
+          "label": "발견을 알린 해",
+          "value": "2017년",
+          "source": "nov28-a-trappist-1-g",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "nov28-a-trappist-1-g",
+        "nov28-a-trappist-lineup",
+        "nov28-a-trappist-orbits",
+        "nov28-a-trappist-revised"
+      ]
+    },
+    {
+      "id": "trappist-1-h",
+      "name": "트라피스트-1 h",
+      "en": "TRAPPIST-1 h",
+      "aliases": [
+        "TRAPPIST-1h",
+        "트라피스트 1 h"
+      ],
+      "category": "exoplanet",
+      "intro": "트라피스트-1의 알려진 일곱 행성 중 가장 바깥쪽에 있어요. 지구보다 작은 바위 행성이에요.",
+      "prompt": "일곱 행성 중 별에서 가장 멀리 도는 행성을 찾아볼까요?",
+      "facts": [
+        {
+          "label": "별을 한 바퀴",
+          "value": "지구 시간으로 약 18.8일",
+          "source": "nov28-a-trappist-1-h"
+        },
+        {
+          "label": "별에서 몇 번째일까요?",
+          "value": "트라피스트-1의 알려진 일곱 행성 중 일곱 번째예요.",
+          "source": "nov28-a-trappist-lineup"
+        },
+        {
+          "label": "지구와 반지름 비교",
+          "value": "지구 반지름의 약 0.755배",
+          "source": "nov28-a-trappist-1-h",
+          "detail": true,
+          "estimated": true
+        },
+        {
+          "label": "발견을 알린 해",
+          "value": "2017년",
+          "source": "nov28-a-trappist-1-h",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "nov28-a-trappist-1-h",
+        "nov28-a-trappist-lineup",
+        "nov28-a-trappist-orbits",
+        "nov28-a-trappist-revised"
+      ]
+    },
+    {
+      "id": "kepler-16-b",
+      "name": "케플러-16 b",
+      "en": "Kepler-16 b",
+      "aliases": [
+        "Kepler-16b",
+        "케플러 16 b"
+      ],
+      "category": "exoplanet",
+      "intro": "두 개의 별을 함께 도는 행성이에요. 가스가 많은 커다란 행성이에요.",
+      "prompt": "이 행성은 별 하나를 돌까요, 별 두 개를 함께 돌까요?",
+      "facts": [
+        {
+          "label": "별을 한 바퀴",
+          "value": "지구 시간으로 약 228.8일",
+          "source": "nov28-a-kepler-16-b"
+        },
+        {
+          "label": "발견을 알린 해",
+          "value": "2011년",
+          "source": "nov28-a-kepler-16-b"
+        },
+        {
+          "label": "반지름 비교",
+          "value": "목성 반지름의 약 0.754배",
+          "source": "nov28-a-kepler-16-b",
+          "detail": true,
+          "estimated": true
+        },
+        {
+          "label": "도는 별은 몇 개일까요?",
+          "value": "서로 가까이 도는 두 별 둘레를 함께 돌아요.",
+          "source": "nov28-a-kepler-16-b-discovery",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "nov28-a-kepler-16-b",
+        "nov28-a-kepler-16-b-discovery"
+      ]
+    },
+    {
+      "id": "kepler-22-b",
+      "name": "케플러-22 b",
+      "en": "Kepler-22 b",
+      "aliases": [
+        "Kepler-22b",
+        "케플러 22 b"
+      ],
+      "category": "exoplanet",
+      "intro": "태양을 닮은 별을 도는 먼 행성이에요. 지구보다 크고, 별을 한 바퀴 도는 데 약 열 달이 걸려요.",
+      "prompt": "별 둘레를 도는 데 지구의 일 년보다 오래 걸릴까요, 짧게 걸릴까요?",
+      "facts": [
+        {
+          "label": "별을 한 바퀴",
+          "value": "지구 시간으로 약 289.9일",
+          "source": "nov28-a-kepler-22-b"
+        },
+        {
+          "label": "발견을 알린 해",
+          "value": "2011년",
+          "source": "nov28-a-kepler-22-b"
+        },
+        {
+          "label": "반지름 비교",
+          "value": "지구 반지름의 약 2.1배",
+          "source": "nov28-a-kepler-22-b",
+          "detail": true,
+          "estimated": true
+        },
+        {
+          "label": "가까이서 본 사진일까요?",
+          "value": "행성의 겉모습은 아직 가까이 찍지 못해 상상도로 보여 줘요.",
+          "source": "nov28-a-kepler-22-b-discovery",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "nov28-a-kepler-22-b",
+        "nov28-a-kepler-22-b-discovery"
+      ]
+    },
+    {
+      "id": "kepler-452-b",
+      "name": "케플러-452 b",
+      "en": "Kepler-452 b",
+      "aliases": [
+        "Kepler-452b",
+        "케플러 452 b"
+      ],
+      "category": "exoplanet",
+      "intro": "태양을 닮은 별 둘레를 도는 큰 행성이에요. 한 해의 길이는 지구의 일 년보다 조금 길어요.",
+      "prompt": "이 행성과 지구 중 한 해가 조금 더 긴 곳은 어디일까요?",
+      "facts": [
+        {
+          "label": "별을 한 바퀴",
+          "value": "지구 시간으로 약 384.8일",
+          "source": "nov28-a-kepler-452-b"
+        },
+        {
+          "label": "발견을 알린 해",
+          "value": "2015년",
+          "source": "nov28-a-kepler-452-b"
+        },
+        {
+          "label": "반지름 비교",
+          "value": "지구 반지름의 약 1.63배",
+          "source": "nov28-a-kepler-452-b",
+          "detail": true,
+          "estimated": true
+        },
+        {
+          "label": "가까이서 본 사진일까요?",
+          "value": "행성의 겉모습은 아직 가까이 찍지 못해 상상도로 보여 줘요.",
+          "source": "nov28-a-kepler-452-b-discovery",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "nov28-a-kepler-452-b",
+        "nov28-a-kepler-452-b-discovery"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "trappist-1",
+      "to": "trappist-1-b",
+      "forward": "이 별을 도는 행성 b예요.",
+      "reverse": "이 행성이 도는 붉은 별이에요."
+    },
+    {
+      "from": "james-webb",
+      "to": "trappist-1-b",
+      "forward": "이 행성의 빛을 관측해 대기를 연구했어요.",
+      "reverse": "이 행성의 빛을 관측한 우주 망원경이에요."
+    },
+    {
+      "from": "trappist-1",
+      "to": "trappist-1-c",
+      "forward": "이 별을 도는 행성 c예요.",
+      "reverse": "이 행성이 도는 붉은 별이에요."
+    },
+    {
+      "from": "trappist-1",
+      "to": "trappist-1-d",
+      "forward": "이 별을 도는 행성 d예요.",
+      "reverse": "이 행성이 도는 붉은 별이에요."
+    },
+    {
+      "from": "james-webb",
+      "to": "trappist-1-d",
+      "forward": "이 행성의 빛을 관측해 대기를 연구했어요.",
+      "reverse": "이 행성의 빛을 관측한 우주 망원경이에요."
+    },
+    {
+      "from": "trappist-1",
+      "to": "trappist-1-f",
+      "forward": "이 별을 도는 행성 f예요.",
+      "reverse": "이 행성이 도는 붉은 별이에요."
+    },
+    {
+      "from": "trappist-1",
+      "to": "trappist-1-g",
+      "forward": "이 별을 도는 행성 g예요.",
+      "reverse": "이 행성이 도는 붉은 별이에요."
+    },
+    {
+      "from": "trappist-1",
+      "to": "trappist-1-h",
+      "forward": "이 별을 도는 행성 h예요.",
+      "reverse": "이 행성이 도는 붉은 별이에요."
+    },
+    {
+      "from": "kepler",
+      "to": "kepler-16-b",
+      "forward": "케플러 관측으로 발견한 행성이에요.",
+      "reverse": "이 행성을 발견한 우주 망원경이에요."
+    },
+    {
+      "from": "kepler",
+      "to": "kepler-22-b",
+      "forward": "케플러 관측으로 발견한 행성이에요.",
+      "reverse": "이 행성을 발견한 우주 망원경이에요."
+    },
+    {
+      "from": "kepler",
+      "to": "kepler-452-b",
+      "forward": "케플러 관측으로 발견한 행성이에요.",
+      "reverse": "이 행성을 발견한 우주 망원경이에요."
+    },
+    {
+      "from": "james-webb",
+      "to": "trappist-1-c",
+      "forward": "이 행성에서 나온 빛으로 대기를 살펴봤어요.",
+      "reverse": "이 행성의 빛을 관측한 우주 망원경이에요."
+    }
+  ],
+  "sources": {
+    "nov28-a-trappist-lineup": {
+      "name": "ESO · 트라피스트-1 행성의 크기 비교 상상도",
+      "url": "https://www.eso.org/public/images/eso1706o/"
+    },
+    "nov28-a-trappist-revised": {
+      "name": "ESO · 2018년 트라피스트-1 행성과 지구 크기 비교",
+      "url": "https://www.eso.org/public/images/eso1805b/"
+    },
+    "nov28-a-trappist-orbits": {
+      "name": "ESO · 2017년 트라피스트-1 궤도 비교 그림",
+      "url": "https://www.eso.org/public/images/eso1706f/"
+    },
+    "nov28-a-trappist-1-b": {
+      "name": "NASA 외계행성 도감 · TRAPPIST-1 b",
+      "url": "https://science.nasa.gov/exoplanet-catalog/trappist-1-b/"
+    },
+    "nov28-a-trappist-1-b-webb": {
+      "name": "ESA/Webb · TRAPPIST-1 b 관측과 상상도",
+      "url": "https://esawebb.org/images/weic2309a/"
+    },
+    "nov28-a-trappist-1-c": {
+      "name": "NASA 외계행성 도감 · TRAPPIST-1 c",
+      "url": "https://science.nasa.gov/exoplanet-catalog/trappist-1-c/"
+    },
+    "nov28-a-trappist-1-d": {
+      "name": "NASA 외계행성 도감 · TRAPPIST-1 d",
+      "url": "https://science.nasa.gov/exoplanet-catalog/trappist-1-d/"
+    },
+    "nov28-a-trappist-1-d-webb": {
+      "name": "ESA/Webb · TRAPPIST-1 d 관측과 상상도",
+      "url": "https://esawebb.org/images/weic2516a/"
+    },
+    "nov28-a-trappist-1-f": {
+      "name": "NASA 외계행성 도감 · TRAPPIST-1 f",
+      "url": "https://science.nasa.gov/exoplanet-catalog/trappist-1-f/"
+    },
+    "nov28-a-trappist-1-g": {
+      "name": "NASA 외계행성 도감 · TRAPPIST-1 g",
+      "url": "https://science.nasa.gov/exoplanet-catalog/trappist-1-g/"
+    },
+    "nov28-a-trappist-1-h": {
+      "name": "NASA 외계행성 도감 · TRAPPIST-1 h",
+      "url": "https://science.nasa.gov/exoplanet-catalog/trappist-1-h/"
+    },
+    "nov28-a-kepler-16-b": {
+      "name": "NASA 외계행성 도감 · Kepler-16 b",
+      "url": "https://science.nasa.gov/exoplanet-catalog/kepler-16b/"
+    },
+    "nov28-a-kepler-16-b-discovery": {
+      "name": "NASA/JPL · Kepler-16 b 발견과 상상도",
+      "url": "https://www.jpl.nasa.gov/images/pia14724-where-the-sun-sets-twice-artist-concept/"
+    },
+    "nov28-a-kepler-22-b": {
+      "name": "NASA 외계행성 도감 · Kepler-22 b",
+      "url": "https://science.nasa.gov/exoplanet-catalog/kepler-22b/"
+    },
+    "nov28-a-kepler-22-b-discovery": {
+      "name": "NASA/JPL · Kepler-22 b 발견과 상상도",
+      "url": "https://www.jpl.nasa.gov/images/pia14883-closer-to-finding-an-earth-artists-concept/"
+    },
+    "nov28-a-kepler-452-b": {
+      "name": "NASA 외계행성 도감 · Kepler-452 b",
+      "url": "https://science.nasa.gov/exoplanet-catalog/kepler-452-b/"
+    },
+    "nov28-a-kepler-452-b-discovery": {
+      "name": "NASA/JPL · Kepler-452 b 발견과 상상도",
+      "url": "https://www.jpl.nasa.gov/images/pia19824-soaking-up-the-rays-of-a-sun-like-star-artists-concept/"
+    },
+    "nov28-a-trappist-1-c-webb": {
+      "name": "NASA 웹 · 트라피스트-1 c의 빛과 대기 연구",
+      "url": "https://science.nasa.gov/asset/webb/rocky-exoplanet-trappist-1-c-artist-concept/"
+    }
+  }
+}

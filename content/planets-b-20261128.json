@@ -1,0 +1,463 @@
+{
+  "objects": [
+    {
+      "id": "kepler-62-e",
+      "name": "케플러-62 e",
+      "en": "Kepler-62 e",
+      "aliases": [
+        "Kepler-62e",
+        "케플러 62 e"
+      ],
+      "category": "exoplanet",
+      "intro": "케플러-62라는 별을 도는 행성이에요. 같은 별을 도는 이웃 f보다 별 가까이에 있어요.",
+      "prompt": "같은 별을 도는 이웃 행성 f를 찾아볼까요?",
+      "facts": [
+        {
+          "label": "별을 한 바퀴",
+          "value": "지구 시간으로 약 122.4일",
+          "source": "n28-kepler-62-e"
+        },
+        {
+          "label": "지구와 크기 비교",
+          "value": "반지름이 지구의 약 1.61배예요.",
+          "source": "n28-kepler-62-e",
+          "estimated": true
+        },
+        {
+          "label": "발견을 알린 해",
+          "value": "2013년",
+          "source": "n28-kepler-62-e",
+          "detail": true
+        },
+        {
+          "label": "행성의 겉모습",
+          "value": "그림은 상상도예요. 실제 표면과 바다가 있는지는 아직 몰라요.",
+          "source": "n28-kepler62-system",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "n28-kepler-62-e",
+        "n28-kepler62-system"
+      ]
+    },
+    {
+      "id": "kepler-62-f",
+      "name": "케플러-62 f",
+      "en": "Kepler-62 f",
+      "aliases": [
+        "Kepler-62f",
+        "케플러 62 f"
+      ],
+      "category": "exoplanet",
+      "intro": "케플러-62라는 별을 도는 작은 행성이에요. 이웃 e보다 별에서 멀리 돌아요.",
+      "prompt": "별을 한 바퀴 도는 데 e와 f 중 누가 더 오래 걸릴까요?",
+      "facts": [
+        {
+          "label": "별을 한 바퀴",
+          "value": "지구 시간으로 약 267.3일",
+          "source": "n28-kepler-62-f"
+        },
+        {
+          "label": "지구와 크기 비교",
+          "value": "반지름이 지구의 약 1.41배예요.",
+          "source": "n28-kepler-62-f",
+          "estimated": true
+        },
+        {
+          "label": "발견을 알린 해",
+          "value": "2013년",
+          "source": "n28-kepler-62-f",
+          "detail": true
+        },
+        {
+          "label": "아직 알아보는 것",
+          "value": "무엇으로 이루어졌고 표면이 어떤지 계속 연구하고 있어요.",
+          "source": "n28-kepler62-system",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "n28-kepler-62-f",
+        "n28-kepler62-system"
+      ]
+    },
+    {
+      "id": "kepler-1649-c",
+      "name": "케플러-1649 c",
+      "en": "Kepler-1649 c",
+      "aliases": [
+        "Kepler-1649c",
+        "케플러 1649 c"
+      ],
+      "category": "exoplanet",
+      "intro": "지구와 크기가 비슷한 작은 행성이에요. 과학자들이 예전에 모은 별빛 자료를 다시 살펴보다 찾아냈어요.",
+      "prompt": "상상도 옆의 크기 비교에서 지구와 얼마나 비슷한지 볼까요?",
+      "facts": [
+        {
+          "label": "별을 한 바퀴",
+          "value": "지구 시간으로 약 19.5일",
+          "source": "n28-kepler-1649-c"
+        },
+        {
+          "label": "지구와 크기 비교",
+          "value": "반지름이 지구의 약 1.06배예요.",
+          "source": "n28-kepler-1649-c",
+          "estimated": true
+        },
+        {
+          "label": "발견을 알린 해",
+          "value": "2020년",
+          "source": "n28-kepler-1649-c",
+          "detail": true
+        },
+        {
+          "label": "찾은 방법",
+          "value": "케플러 망원경의 옛 관측 자료를 사람이 다시 확인했어요.",
+          "source": "n28-kepler1649-report",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "n28-kepler-1649-c",
+        "n28-kepler1649-report"
+      ]
+    },
+    {
+      "id": "kepler-10-b",
+      "name": "케플러-10 b",
+      "en": "Kepler-10 b",
+      "aliases": [
+        "Kepler-10b",
+        "케플러 10 b"
+      ],
+      "category": "exoplanet",
+      "intro": "별 아주 가까이에서 도는 뜨거운 암석 행성이에요. 지구의 하루가 지나기 전에 별을 한 바퀴 돌아요.",
+      "prompt": "이 행성의 한 해는 지구의 하루보다 짧을까요?",
+      "facts": [
+        {
+          "label": "별을 한 바퀴",
+          "value": "지구 시간으로 약 0.8일",
+          "source": "n28-kepler-10-b"
+        },
+        {
+          "label": "어떤 행성인가요?",
+          "value": "암석으로 된 행성이에요.",
+          "source": "n28-kepler10-report"
+        },
+        {
+          "label": "지구와 크기 비교",
+          "value": "반지름이 지구의 약 1.47배예요.",
+          "source": "n28-kepler-10-b",
+          "detail": true,
+          "estimated": true
+        },
+        {
+          "label": "발견을 알린 해",
+          "value": "2011년",
+          "source": "n28-kepler-10-b",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "n28-kepler-10-b",
+        "n28-kepler10-report"
+      ]
+    },
+    {
+      "id": "kepler-7-b",
+      "name": "케플러-7 b",
+      "en": "Kepler-7 b",
+      "aliases": [
+        "Kepler-7b",
+        "케플러 7 b"
+      ],
+      "category": "exoplanet",
+      "intro": "목성보다 몸집이 큰 가스 행성이에요. 망원경 두 대가 빛을 살펴 구름이 많은 쪽을 알아냈어요.",
+      "prompt": "이 행성의 구름을 살펴본 망원경 두 대를 찾아볼까요?",
+      "facts": [
+        {
+          "label": "목성과 크기 비교",
+          "value": "반지름이 목성의 약 1.5배예요.",
+          "source": "n28-kepler7-clouds",
+          "estimated": true
+        },
+        {
+          "label": "구름을 살펴본 망원경",
+          "value": "케플러와 스피처",
+          "source": "n28-kepler7-clouds"
+        },
+        {
+          "label": "구름의 모습",
+          "value": "관측 자료에서는 서쪽에 구름이 더 많은 것으로 나타났어요.",
+          "source": "n28-kepler7-clouds",
+          "detail": true
+        },
+        {
+          "label": "구름 그림의 뜻",
+          "value": "구름을 가까이 찍은 사진이 아니라 관측을 바탕으로 그린 상상도예요.",
+          "source": "n28-kepler7-clouds",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "n28-kepler7-clouds"
+      ]
+    },
+    {
+      "id": "55-cancri-e",
+      "name": "게자리 55 e",
+      "en": "55 Cancri e",
+      "aliases": [
+        "55 Cnc e",
+        "55 Cancri e",
+        "게자리 55e",
+        "55 캔크리 e",
+        "얀센",
+        "Janssen"
+      ],
+      "category": "exoplanet",
+      "intro": "별에 바짝 붙어 도는 뜨거운 암석 행성이에요. 웹 망원경이 이 행성 둘레에 공기가 있을 단서를 찾았어요.",
+      "prompt": "지구의 하루 동안 이 행성은 별을 한 바퀴 돌 수 있을까요?",
+      "facts": [
+        {
+          "label": "별을 한 바퀴",
+          "value": "지구 시간으로 약 0.7일",
+          "source": "n28-55-cancri-e"
+        },
+        {
+          "label": "지구와 크기 비교",
+          "value": "반지름이 지구의 약 1.88배예요.",
+          "source": "n28-55-cancri-e",
+          "estimated": true
+        },
+        {
+          "label": "발견을 알린 해",
+          "value": "2004년",
+          "source": "n28-55-cancri-e",
+          "detail": true
+        },
+        {
+          "label": "대기의 단서",
+          "value": "웹의 적외선 관측이 이산화탄소나 일산화탄소가 섞인 대기의 가능성을 보여 줘요.",
+          "source": "n28-cancri-webb",
+          "detail": true,
+          "estimated": true
+        }
+      ],
+      "sources": [
+        "n28-55-cancri-e",
+        "n28-cancri-webb"
+      ]
+    },
+    {
+      "id": "hd-189733-b",
+      "name": "HD 189733 b",
+      "en": "HD 189733 b",
+      "aliases": [
+        "HD 189733b",
+        "에이치디 189733 b",
+        "HD189733b"
+      ],
+      "category": "exoplanet",
+      "intro": "멀리서 푸르게 보이는 뜨거운 가스 행성이에요. 별 가까이에서 아주 빠르게 돌아요.",
+      "prompt": "지구처럼 푸르게 보여도 바다가 있다는 뜻일까요?",
+      "facts": [
+        {
+          "label": "별을 한 바퀴",
+          "value": "지구 시간으로 약 2.2일",
+          "source": "n28-hd-189733-b"
+        },
+        {
+          "label": "어떤 행성인가요?",
+          "value": "목성처럼 큰 가스 행성이에요.",
+          "source": "n28-hd-189733-b"
+        },
+        {
+          "label": "푸른빛을 알아낸 방법",
+          "value": "별 뒤로 행성이 숨기 전과 후의 빛을 비교했어요.",
+          "source": "n28-hd189733-blue",
+          "detail": true
+        },
+        {
+          "label": "발견을 알린 해",
+          "value": "2005년",
+          "source": "n28-hd-189733-b",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "n28-hd-189733-b",
+        "n28-hd189733-blue",
+        "n28-hd189733-hubble"
+      ]
+    },
+    {
+      "id": "hd-209458-b",
+      "name": "HD 209458 b",
+      "en": "HD 209458 b",
+      "aliases": [
+        "HD 209458b",
+        "에이치디 209458 b",
+        "HD209458b",
+        "오시리스",
+        "Osiris"
+      ],
+      "category": "exoplanet",
+      "intro": "별 가까이에서 뜨겁게 달아오른 가스 행성이에요. 바깥 공기 일부가 우주로 빠져나가요.",
+      "prompt": "상상도에서 행성 뒤로 길게 이어진 가스를 찾아볼까요?",
+      "facts": [
+        {
+          "label": "별을 한 바퀴",
+          "value": "지구 시간으로 약 3.5일",
+          "source": "n28-hd-209458-b"
+        },
+        {
+          "label": "어떤 행성인가요?",
+          "value": "별 가까이에서 도는 뜨거운 가스 행성이에요.",
+          "source": "n28-hd-209458-b"
+        },
+        {
+          "label": "발견을 알린 해",
+          "value": "1999년",
+          "source": "n28-hd-209458-b",
+          "detail": true
+        },
+        {
+          "label": "살펴본 망원경",
+          "value": "허블이 우주로 빠져나가는 대기를 관측했어요.",
+          "source": "n28-hd209458-escape",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "n28-hd-209458-b",
+        "n28-hd209458-escape"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "kepler",
+      "to": "kepler-62-e",
+      "forward": "케플러 관측 자료로 찾아낸 행성이에요.",
+      "reverse": "이 행성을 찾는 자료를 모은 우주 망원경이에요."
+    },
+    {
+      "from": "kepler",
+      "to": "kepler-62-f",
+      "forward": "케플러 관측 자료로 찾아낸 행성이에요.",
+      "reverse": "이 행성을 찾는 자료를 모은 우주 망원경이에요."
+    },
+    {
+      "from": "kepler",
+      "to": "kepler-1649-c",
+      "forward": "케플러 관측 자료로 찾아낸 행성이에요.",
+      "reverse": "이 행성을 찾는 자료를 모은 우주 망원경이에요."
+    },
+    {
+      "from": "kepler",
+      "to": "kepler-10-b",
+      "forward": "케플러 관측 자료로 찾아낸 행성이에요.",
+      "reverse": "이 행성을 찾는 자료를 모은 우주 망원경이에요."
+    },
+    {
+      "from": "kepler-62-e",
+      "to": "kepler-62-f",
+      "forward": "같은 별을 더 바깥에서 도는 이웃 행성이에요.",
+      "reverse": "같은 별을 더 안쪽에서 도는 이웃 행성이에요."
+    },
+    {
+      "from": "kepler",
+      "to": "kepler-7-b",
+      "forward": "별빛으로 구름을 연구한 행성이에요.",
+      "reverse": "이 행성의 구름을 연구한 우주 망원경이에요."
+    },
+    {
+      "from": "spitzer",
+      "to": "kepler-7-b",
+      "forward": "적외선으로 구름 연구를 도운 행성이에요.",
+      "reverse": "이 행성의 구름을 함께 살펴본 적외선 망원경이에요."
+    },
+    {
+      "from": "james-webb",
+      "to": "55-cancri-e",
+      "forward": "대기의 단서를 살펴본 뜨거운 암석 행성이에요.",
+      "reverse": "이 행성의 적외선을 살펴본 우주 망원경이에요."
+    },
+    {
+      "from": "hubble",
+      "to": "hd-189733-b",
+      "forward": "푸른 색과 대기를 살펴본 행성이에요.",
+      "reverse": "이 행성의 색과 대기를 살펴본 망원경이에요."
+    },
+    {
+      "from": "hubble",
+      "to": "hd-209458-b",
+      "forward": "우주로 빠져나가는 대기를 관측한 행성이에요.",
+      "reverse": "이 행성의 대기가 빠져나가는 모습을 관측한 망원경이에요."
+    }
+  ],
+  "sources": {
+    "n28-kepler-62-e": {
+      "name": "NASA 외계행성 도감 · Kepler-62 e",
+      "url": "https://science.nasa.gov/exoplanet-catalog/kepler-62-e/"
+    },
+    "n28-kepler-62-f": {
+      "name": "NASA 외계행성 도감 · Kepler-62 f",
+      "url": "https://science.nasa.gov/exoplanet-catalog/kepler-62-f/"
+    },
+    "n28-kepler-1649-c": {
+      "name": "NASA 외계행성 도감 · Kepler-1649 c",
+      "url": "https://science.nasa.gov/exoplanet-catalog/kepler-1649-c/"
+    },
+    "n28-kepler-10-b": {
+      "name": "NASA 외계행성 도감 · Kepler-10 b",
+      "url": "https://science.nasa.gov/exoplanet-catalog/kepler-10-b/"
+    },
+    "n28-55-cancri-e": {
+      "name": "NASA 외계행성 도감 · 55 Cancri e",
+      "url": "https://science.nasa.gov/exoplanet-catalog/55-cancri-e/"
+    },
+    "n28-hd-189733-b": {
+      "name": "NASA 외계행성 도감 · HD 189733 b",
+      "url": "https://science.nasa.gov/exoplanet-catalog/hd-189733-b/"
+    },
+    "n28-hd-209458-b": {
+      "name": "NASA 외계행성 도감 · HD 209458 b",
+      "url": "https://science.nasa.gov/exoplanet-catalog/hd-209458-b/"
+    },
+    "n28-kepler62-system": {
+      "name": "NASA/JPL · 케플러-62 행성계와 태양계 비교",
+      "url": "https://www.jpl.nasa.gov/images/pia16889-kepler-62-and-the-solar-system/"
+    },
+    "n28-kepler1649-report": {
+      "name": "NASA · 케플러 자료를 다시 살펴 찾아낸 Kepler-1649 c",
+      "url": "https://www.nasa.gov/image-article/kepler-1649c-earth-size-habitable-zone-planet-hides-plain-sight/"
+    },
+    "n28-kepler10-report": {
+      "name": "NASA/JPL · 케플러가 확인한 첫 암석 행성",
+      "url": "https://www.jpl.nasa.gov/news/nasas-kepler-mission-discovers-its-first-rocky-planet/"
+    },
+    "n28-kepler7-clouds": {
+      "name": "NASA/JPL · 케플러-7 b 구름 관측",
+      "url": "https://www.jpl.nasa.gov/images/pia17445-partially-cloudy-skies-on-kepler-7b-artist-concept/"
+    },
+    "n28-cancri-webb": {
+      "name": "ESA/Webb · 55 Cancri e 대기의 단서를 담은 관측",
+      "url": "https://esawebb.org/images/weic2412c/"
+    },
+    "n28-hd189733-blue": {
+      "name": "ESA/Hubble · 푸른 HD 189733 b의 색 관측",
+      "url": "https://esahubble.org/images/heic1312a/"
+    },
+    "n28-hd189733-hubble": {
+      "name": "ESA/Hubble · HD 189733 b 대기 관측",
+      "url": "https://esahubble.org/images/heic0807a/"
+    },
+    "n28-hd209458-escape": {
+      "name": "ESA/Hubble · HD 209458 b에서 빠져나오는 대기",
+      "url": "https://esahubble.org/images/heic0303b/"
+    }
+  }
+}
