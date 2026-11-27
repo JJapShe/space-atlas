@@ -1,0 +1,187 @@
+{
+  "objects": [
+    {
+      "id": "rosetta",
+      "name": "로제타",
+      "en": "Rosetta",
+      "aliases": ["로제타 탐사선", "Rosetta orbiter"],
+      "category": "spacecraft",
+      "intro": "로제타는 혜성 곁을 따라다니며 살펴본 탐사선이에요. 작은 착륙선 필레도 혜성으로 보냈어요.",
+      "prompt": "로제타가 찾아간 혜성은 어떤 이름일까요?",
+      "facts": [
+        {"label": "찾아간 혜성", "value": "67P 혜성", "source": "esa-rosetta-nov22"},
+        {"label": "혜성에 도착한 해", "value": "2014년", "source": "esa-rosetta-nov22"},
+        {"label": "지구에서 출발한 날", "value": "2004년 3월 2일", "source": "esa-rosetta-nov22", "detail": true},
+        {"label": "함께 간 작은 착륙선", "value": "필레는 2014년 11월 12일 혜성에 내려갔어요.", "source": "esa-rosetta-nov22", "detail": true}
+      ],
+      "sources": ["esa-rosetta-nov22"]
+    },
+    {
+      "id": "osiris-rex",
+      "name": "오시리스 렉스",
+      "en": "OSIRIS-REx",
+      "aliases": ["오시리스-렉스", "오시리스렉스", "OSIRIS REx"],
+      "category": "spacecraft",
+      "intro": "베누에서 돌과 먼지를 모은 탐사선이에요. 모은 것을 작은 통에 담아 지구로 보내 주었어요.",
+      "prompt": "오시리스 렉스가 돌과 먼지를 모은 곳을 찾아볼까요?",
+      "facts": [
+        {"label": "돌과 먼지를 모은 곳", "value": "소행성 베누", "source": "nasa-osiris-rex-nov22"},
+        {"label": "돌과 먼지가 지구에 온 해", "value": "2023년", "source": "nasa-osiris-rex-nov22"},
+        {"label": "지구에서 출발한 날", "value": "2016년 9월 8일", "source": "nasa-osiris-rex-nov22", "detail": true},
+        {"label": "베누에서 돌과 먼지를 모은 날", "value": "2020년 10월 20일", "source": "nasa-osiris-rex-nov22", "detail": true}
+      ],
+      "sources": ["nasa-osiris-rex-nov22"]
+    },
+    {
+      "id": "lucy",
+      "name": "루시",
+      "en": "Lucy",
+      "aliases": ["루시 탐사선", "Lucy spacecraft"],
+      "category": "spacecraft",
+      "intro": "루시는 여러 소행성 곁을 지나며 살펴보는 탐사선이에요. 목성과 비슷한 길로 태양을 도는 소행성들도 찾아가요.",
+      "prompt": "루시가 찾아가는 소행성들은 어느 행성과 비슷한 길로 태양을 돌까요?",
+      "facts": [
+        {"label": "찾아가는 소행성 무리", "value": "목성 트로이 소행성", "source": "nasa-lucy-nov22"},
+        {"label": "지구에서 출발한 날", "value": "2021년 10월 16일", "source": "nasa-lucy-nov22"},
+        {"label": "탐사 방법", "value": "소행성 곁을 지나가며 관찰해요.", "source": "nasa-lucy-nov22", "detail": true},
+        {"label": "태양 전지판 하나의 지름", "value": "약 7 m가 넘어요.", "source": "nasa-lucy-nov22", "detail": true, "estimated": true}
+      ],
+      "sources": ["nasa-lucy-nov22"]
+    },
+    {
+      "id": "curiosity",
+      "name": "큐리오시티",
+      "en": "Curiosity",
+      "aliases": ["큐리오시티 탐사차", "Curiosity rover", "Mars Science Laboratory", "MSL"],
+      "category": "spacecraft",
+      "intro": "화성 땅을 달리며 돌을 살펴보는 탐사차예요. 아주 오래전 화성이 작은 생물이 살 만한 곳이었는지 알아봐요.",
+      "prompt": "큐리오시티는 어느 행성의 땅을 달릴까요?",
+      "facts": [
+        {"label": "탐사하는 행성", "value": "화성", "source": "nasa-curiosity-nov22"},
+        {"label": "화성에 내린 날", "value": "2012년 8월 6일 (UTC)", "source": "nasa-curiosity-nov22"},
+        {"label": "알아보는 것", "value": "과거 화성에 미생물이 살 수 있는 환경이 있었는지 조사해요.", "source": "nasa-curiosity-nov22", "detail": true},
+        {"label": "지구에서 출발한 날", "value": "2011년 11월 26일", "source": "nasa-curiosity-nov22", "detail": true}
+      ],
+      "sources": ["nasa-curiosity-nov22"]
+    },
+    {
+      "id": "dawn",
+      "name": "돈 탐사선",
+      "en": "Dawn",
+      "aliases": ["던 탐사선", "돈", "Dawn spacecraft"],
+      "category": "spacecraft",
+      "intro": "돈은 베스타와 세레스를 차례로 찾아간 탐사선이에요. 두 천체 둘레를 돌면서 가까이서 살펴봤어요.",
+      "prompt": "돈이 찾아간 두 천체의 이름을 찾아볼까요?",
+      "facts": [
+        {"label": "찾아간 천체", "value": "베스타와 세레스", "source": "nasa-dawn-nov22"},
+        {"label": "지구에서 출발한 날", "value": "2007년 9월 27일", "source": "nasa-dawn-nov22"},
+        {"label": "두 천체가 있는 곳", "value": "화성과 목성 사이 소행성대", "source": "nasa-dawn-nov22", "detail": true}
+      ],
+      "sources": ["nasa-dawn-nov22"]
+    },
+    {
+      "id": "danuri",
+      "name": "다누리",
+      "en": "Danuri",
+      "aliases": ["다누리 탐사선", "KPLO", "Korea Pathfinder Lunar Orbiter"],
+      "category": "spacecraft",
+      "intro": "우리나라에서 처음 만든 달 탐사선이에요. 달 둘레를 돌면서 달의 모습을 살펴봐요.",
+      "prompt": "다누리가 둘레를 도는 천체를 찾아볼까요?",
+      "facts": [
+        {"label": "탐사하는 천체", "value": "달", "source": "kari-danuri-nov22"},
+        {"label": "지구에서 출발한 날", "value": "2022년 8월 5일 (한국 시간)", "source": "kari-danuri-launch-nov22"},
+        {"label": "실은 관측 장비", "value": "6개", "source": "kari-danuri-nov22", "detail": true},
+        {"label": "만든 나라", "value": "대한민국이 개발하고 미국 NASA도 관측 장비와 통신 등에 참여했어요.", "source": "kari-danuri-nov22", "detail": true}
+      ],
+      "sources": ["kari-danuri-nov22", "kari-danuri-launch-nov22"]
+    },
+    {
+      "id": "kepler",
+      "name": "케플러 우주 망원경",
+      "en": "Kepler Space Telescope",
+      "aliases": ["케플러 망원경", "케플러", "Kepler", "K2 mission"],
+      "category": "artificial-satellite",
+      "intro": "다른 별을 도는 행성을 찾은 우주 망원경이에요. 행성이 별 앞을 지나갈 때 별빛이 살짝 줄어드는 것을 살펴봤어요.",
+      "prompt": "행성이 별 앞을 지나가면 별빛은 어떻게 달라질까요?",
+      "facts": [
+        {"label": "찾은 것", "value": "태양계 밖의 행성", "source": "nasa-kepler-nov22"},
+        {"label": "행성을 찾는 단서", "value": "행성이 별 앞을 지나가면 별빛이 조금 줄어요.", "source": "nasa-kepler-nov22"},
+        {"label": "지구에서 출발한 해", "value": "2009년", "source": "nasa-kepler-nov22", "detail": true},
+        {"label": "어디를 돌았어요?", "value": "태양 주위를 돌았어요.", "source": "nasa-kepler-nov22", "detail": true}
+      ],
+      "sources": ["nasa-kepler-nov22"]
+    },
+    {
+      "id": "tess",
+      "name": "테스 우주 망원경",
+      "en": "Transiting Exoplanet Survey Satellite",
+      "aliases": ["테스", "TESS", "TESS 우주 망원경"],
+      "category": "artificial-satellite",
+      "intro": "별빛을 살펴보며 다른 별을 도는 행성을 찾는 망원경이에요. TOI-700 d라는 행성도 찾아냈어요.",
+      "prompt": "테스가 찾아낸 행성을 관련 항목에서 찾아볼까요?",
+      "facts": [
+        {"label": "하는 일", "value": "태양계 밖의 행성을 찾아요.", "source": "nasa-tess-nov22"},
+        {"label": "지구에서 출발한 날", "value": "2018년 4월 18일", "source": "nasa-tess-nov22"},
+        {"label": "관찰하는 빛", "value": "눈에 보이는 빛인 가시광선", "source": "nasa-tess-nov22", "detail": true},
+        {"label": "찾아낸 행성의 예", "value": "TOI-700 d", "source": "toi-700-d-jpl", "detail": true}
+      ],
+      "sources": ["nasa-tess-nov22", "toi-700-d-jpl"]
+    },
+    {
+      "id": "spitzer",
+      "name": "스피처 우주 망원경",
+      "en": "Spitzer Space Telescope",
+      "aliases": ["스피처", "스피처 망원경", "SIRTF", "Spitzer"],
+      "category": "artificial-satellite",
+      "intro": "우리 눈에 보이지 않는 적외선으로 우주를 살펴본 망원경이에요. 먼지 속 별과 멀리 있는 행성도 연구했어요.",
+      "prompt": "스피처가 살펴본 빛의 이름을 찾아볼까요?",
+      "facts": [
+        {"label": "살펴본 빛", "value": "적외선", "source": "nasa-spitzer-nov22"},
+        {"label": "지구에서 출발한 날", "value": "2003년 8월 25일", "source": "nasa-spitzer-nov22"},
+        {"label": "관측 임무를 마친 날", "value": "2020년 1월 30일", "source": "nasa-spitzer-nov22", "detail": true},
+        {"label": "살펴본 행성계", "value": "지구 크기 행성이 일곱 개 있는 트라피스트-1", "source": "nasa-spitzer-nov22", "detail": true}
+      ],
+      "sources": ["nasa-spitzer-nov22"]
+    },
+    {
+      "id": "dart",
+      "name": "다트 임무",
+      "en": "Double Asteroid Redirection Test",
+      "aliases": ["다트", "DART", "DART mission", "쌍소행성 궤도 변경 실험"],
+      "category": "space-mission",
+      "intro": "탐사선을 작은 소행성에 부딪히게 한 실험이에요. 소행성이 가는 길을 바꾸는 방법을 시험했어요.",
+      "prompt": "다트는 소행성에 어떻게 다가가 실험했을까요?",
+      "facts": [
+        {"label": "실험 방법", "value": "탐사선이 소행성에 부딪히도록 했어요.", "source": "nasa-dart-nov22"},
+        {"label": "부딪힌 천체", "value": "디디모스를 도는 작은 소행성 디모르포스", "source": "nasa-dart-nov22"},
+        {"label": "충돌한 날", "value": "2022년 9월 26일 (미국 시간)", "source": "nasa-dart-nov22", "detail": true},
+        {"label": "실험한 까닭", "value": "소행성의 움직임을 바꾸어 지구를 지킬 방법을 연구했어요.", "source": "nasa-dart-nov22", "detail": true}
+      ],
+      "sources": ["nasa-dart-nov22"]
+    }
+  ],
+  "relations": [
+    {"from": "rosetta", "to": "comet-67p", "forward": "곁에서 살펴본 혜성", "reverse": "이 혜성 곁에서 탐사한 탐사선"},
+    {"from": "osiris-rex", "to": "bennu", "forward": "돌과 먼지를 모은 소행성", "reverse": "돌과 먼지를 채취한 탐사선"},
+    {"from": "curiosity", "to": "mars", "forward": "탐사차가 달리는 행성", "reverse": "땅 위에서 돌을 살펴보는 탐사차"},
+    {"from": "dawn", "to": "vesta", "forward": "둘레를 돌며 살펴본 소행성", "reverse": "둘레를 돌며 살펴본 탐사선"},
+    {"from": "dawn", "to": "ceres", "forward": "둘레를 돌며 살펴본 왜행성", "reverse": "둘레를 돌며 살펴본 탐사선"},
+    {"from": "danuri", "to": "moon", "forward": "둘레를 돌며 관찰하는 천체", "reverse": "한국에서 보낸 달 탐사선"},
+    {"from": "kepler", "to": "sun", "forward": "망원경이 돌았던 별", "reverse": "태양 둘레를 돌았던 행성 찾기 망원경"},
+    {"from": "tess", "to": "toi-700-d", "forward": "찾아낸 외계행성", "reverse": "이 행성을 발견한 망원경"},
+    {"from": "spitzer", "to": "trappist-1", "forward": "행성계를 살펴본 별", "reverse": "행성계를 적외선으로 살펴본 망원경"}
+  ],
+  "sources": {
+    "esa-rosetta-nov22": {"name": "ESA · 로제타 임무와 탐사 일정", "url": "https://www.esa.int/missions/about-us/directorates/science/rosetta/rosetta"},
+    "nasa-osiris-rex-nov22": {"name": "NASA · 오시리스 렉스의 베누 시료 귀환", "url": "https://science.nasa.gov/mission/osiris-rex/"},
+    "nasa-lucy-nov22": {"name": "NASA · 루시 소행성 탐사선", "url": "https://science.nasa.gov/mission/lucy/"},
+    "nasa-curiosity-nov22": {"name": "NASA · 큐리오시티 화성 탐사차", "url": "https://science.nasa.gov/mission/msl-curiosity/"},
+    "nasa-dawn-nov22": {"name": "NASA · 돈의 베스타·세레스 탐사", "url": "https://science.nasa.gov/mission/dawn/"},
+    "kari-danuri-nov22": {"name": "한국항공우주연구원 · 다누리 개발", "url": "https://www.kari.re.kr/kor/contents/67"},
+    "kari-danuri-launch-nov22": {"name": "한국항공우주연구원 · 다누리 발사 결과", "url": "https://www.kari.re.kr/kor/article/ATCL87374b48c/17564"},
+    "nasa-kepler-nov22": {"name": "NASA · 케플러와 K2의 외계행성 탐사", "url": "https://science.nasa.gov/mission/kepler/"},
+    "nasa-tess-nov22": {"name": "NASA · 테스 우주 망원경", "url": "https://science.nasa.gov/mission/tess/"},
+    "nasa-spitzer-nov22": {"name": "NASA · 스피처 적외선 우주 망원경", "url": "https://science.nasa.gov/mission/spitzer/"},
+    "nasa-dart-nov22": {"name": "NASA · 다트 소행성 충돌 실험", "url": "https://science.nasa.gov/mission/dart/"}
+  }
+}

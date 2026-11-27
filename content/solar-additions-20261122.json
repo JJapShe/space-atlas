@@ -1,0 +1,225 @@
+{
+  "objects": [
+    {
+      "id": "deimos",
+      "name": "데이모스",
+      "en": "Deimos",
+      "aliases": ["화성의 작은 달", "Mars II"],
+      "category": "moon",
+      "intro": "데이모스는 화성 곁을 도는 작은 달이에요. 울퉁불퉁한 바위처럼 생겼어요.",
+      "prompt": "데이모스가 도는 행성을 찾아볼까요?",
+      "facts": [
+        {"label": "도는 행성", "value": "화성", "source": "nasa-deimos"},
+        {"label": "화성을 한 바퀴", "value": "약 30시간", "source": "nasa-deimos"},
+        {"label": "세 방향으로 잰 크기", "value": "약 15 × 12 × 11 km", "source": "nasa-deimos", "detail": true},
+        {"label": "먼지로 덮인 겉면", "value": "일부 충돌 자국이 먼지로 채워져 포보스보다 매끈해 보여요.", "source": "nasa-deimos", "detail": true}
+      ],
+      "sources": ["nasa-deimos"]
+    },
+    {
+      "id": "tethys",
+      "name": "테티스",
+      "en": "Tethys",
+      "aliases": ["Saturn III"],
+      "category": "moon",
+      "intro": "테티스는 토성 곁을 도는 얼음 많은 달이에요. 겉면에는 커다란 충돌 자국이 있어요.",
+      "prompt": "테티스가 도는 행성에도 고리가 있을까요?",
+      "facts": [
+        {"label": "도는 행성", "value": "토성", "source": "nasa-tethys"},
+        {"label": "토성을 한 바퀴", "value": "약 45.3시간", "source": "nasa-tethys"},
+        {"label": "평균 반지름", "value": "약 533 km", "source": "nasa-tethys", "detail": true},
+        {"label": "겉면의 얼음", "value": "매우 추운 곳이라 물얼음이 바위처럼 단단해요.", "source": "nasa-tethys", "detail": true}
+      ],
+      "sources": ["nasa-tethys"]
+    },
+    {
+      "id": "dione",
+      "name": "디오네",
+      "en": "Dione",
+      "aliases": ["Saturn IV"],
+      "category": "moon",
+      "intro": "디오네에는 밝은 줄처럼 보이는 얼음 절벽이 있어요. 토성 곁을 빙글빙글 돌아요.",
+      "prompt": "디오네와 함께 토성을 도는 다른 달을 찾아볼까요?",
+      "facts": [
+        {"label": "도는 행성", "value": "토성", "source": "nasa-dione"},
+        {"label": "토성을 한 바퀴", "value": "약 2.7일", "source": "nasa-dione"},
+        {"label": "평균 반지름", "value": "약 562 km", "source": "nasa-dione", "detail": true},
+        {"label": "밝은 줄의 정체", "value": "카시니가 가까이서 보니 갈라진 땅의 밝은 얼음 절벽이었어요.", "source": "nasa-dione", "detail": true}
+      ],
+      "sources": ["nasa-dione"]
+    },
+    {
+      "id": "rhea",
+      "name": "레아",
+      "en": "Rhea",
+      "aliases": ["Saturn V"],
+      "category": "moon",
+      "intro": "레아는 토성의 달 가운데 두 번째로 커요. 차가운 겉면에 둥근 충돌 자국이 가득해요.",
+      "prompt": "토성의 달 중에서 레아보다 더 큰 달은 누구일까요?",
+      "facts": [
+        {"label": "도는 행성", "value": "토성", "source": "nasa-rhea"},
+        {"label": "토성의 달 중 크기", "value": "타이탄 다음으로 커요", "source": "nasa-rhea"},
+        {"label": "평균 반지름", "value": "약 764 km", "source": "nasa-rhea", "detail": true},
+        {"label": "토성을 한 바퀴", "value": "약 4.5일", "source": "nasa-rhea", "detail": true}
+      ],
+      "sources": ["nasa-rhea"]
+    },
+    {
+      "id": "iapetus",
+      "name": "이아페투스",
+      "en": "Iapetus",
+      "aliases": ["Saturn VIII"],
+      "category": "moon",
+      "intro": "이아페투스는 밝은 쪽과 어두운 쪽이 아주 다른 달이에요. 토성에서 멀리 떨어져 돌아요.",
+      "prompt": "이아페투스는 어느 행성의 달일까요?",
+      "facts": [
+        {"label": "도는 행성", "value": "토성", "source": "nasa-iapetus"},
+        {"label": "겉면의 특징", "value": "한쪽은 훨씬 어둡고 다른 쪽은 밝아요", "source": "nasa-iapetus"},
+        {"label": "평균 반지름", "value": "약 736 km", "source": "nasa-iapetus", "detail": true},
+        {"label": "토성을 향하는 쪽", "value": "우리 달처럼 늘 같은 쪽을 모행성으로 향해요.", "source": "nasa-iapetus", "detail": true}
+      ],
+      "sources": ["nasa-iapetus"]
+    },
+    {
+      "id": "titania",
+      "name": "티타니아",
+      "en": "Titania",
+      "aliases": ["Uranus III"],
+      "category": "moon",
+      "intro": "티타니아는 천왕성의 달 가운데 가장 커요. 겉면에는 아주 긴 골짜기가 있어요.",
+      "prompt": "티타니아가 도는 천왕성을 찾아볼까요?",
+      "facts": [
+        {"label": "도는 행성", "value": "천왕성", "source": "nasa-titania"},
+        {"label": "천왕성의 달 중 크기", "value": "가장 커요", "source": "nasa-titania"},
+        {"label": "지름", "value": "약 1,600 km", "source": "nasa-titania", "detail": true},
+        {"label": "가까이서 사진을 찍은 해", "value": "1986년, 보이저 2호가 찍었어요.", "source": "nasa-titania", "detail": true}
+      ],
+      "sources": ["nasa-titania"]
+    },
+    {
+      "id": "oberon",
+      "name": "오베론",
+      "en": "Oberon",
+      "aliases": ["Uranus IV"],
+      "category": "moon",
+      "intro": "오베론은 천왕성을 도는 큰 달이에요. 얼음과 바위로 이루어져 있고 충돌 자국이 많아요.",
+      "prompt": "오베론보다 큰 천왕성의 달을 찾아볼까요?",
+      "facts": [
+        {"label": "도는 행성", "value": "천왕성", "source": "nasa-oberon"},
+        {"label": "천왕성의 달 중 크기", "value": "두 번째로 커요", "source": "nasa-oberon"},
+        {"label": "가까이서 살핀 탐사선", "value": "보이저 2호가 1986년에 지나갔어요.", "source": "nasa-oberon", "detail": true},
+        {"label": "겉면의 산", "value": "높이가 약 6 km인 큰 산이 관측됐어요.", "source": "nasa-oberon", "detail": true, "estimated": true}
+      ],
+      "sources": ["nasa-oberon"]
+    },
+    {
+      "id": "itokawa",
+      "name": "이토카와",
+      "en": "Itokawa",
+      "aliases": ["25143 Itokawa", "1998 SF36"],
+      "category": "asteroid",
+      "intro": "이토카와는 돌들이 모여 만든 작은 소행성이에요. 탐사선이 먼지를 담아 지구로 가져왔어요.",
+      "prompt": "이토카와에서 가져온 먼지는 어디에서 살펴볼까요?",
+      "facts": [
+        {"label": "가장 긴 방향의 길이", "value": "약 500 m", "source": "nasa-itokawa"},
+        {"label": "먼지가 지구에 온 해", "value": "2010년", "source": "nasa-itokawa"},
+        {"label": "먼지를 가져온 탐사선", "value": "일본의 하야부사", "source": "nasa-itokawa", "detail": true},
+        {"label": "안쪽의 모습", "value": "작은 돌과 큰 바위가 중력으로 느슨하게 모인 것으로 생각해요.", "source": "nasa-itokawa", "detail": true, "estimated": true}
+      ],
+      "sources": ["nasa-itokawa"]
+    },
+    {
+      "id": "ryugu",
+      "name": "류구",
+      "en": "Ryugu",
+      "aliases": ["162173 Ryugu", "1999 JU3", "류구 소행성"],
+      "category": "asteroid",
+      "intro": "류구는 팽이처럼 생긴 어두운 소행성이에요. 하야부사 2호가 바위 조각을 가져왔어요.",
+      "prompt": "류구의 바위 조각이 도착한 행성은 어디일까요?",
+      "facts": [
+        {"label": "평균 반지름", "value": "약 450 m", "source": "jaxa-ryugu"},
+        {"label": "바위 조각이 지구에 온 해", "value": "2020년", "source": "jaxa-ryugu"},
+        {"label": "가까이서 살핀 탐사선", "value": "일본의 하야부사 2호", "source": "jaxa-ryugu", "detail": true},
+        {"label": "겉면의 바위", "value": "크기가 10 m를 넘는 큰 바위가 곳곳에 있어요.", "source": "jaxa-ryugu", "detail": true}
+      ],
+      "sources": ["jaxa-ryugu"]
+    },
+    {
+      "id": "tempel-1",
+      "name": "템펠 1 혜성",
+      "en": "9P/Tempel 1",
+      "aliases": ["템펠 혜성", "Tempel 1", "9P"],
+      "category": "comet",
+      "intro": "템펠 1은 태양 곁으로 다시 돌아오는 혜성이에요. 탐사선이 부딪쳐 날아오른 먼지를 살펴봤어요.",
+      "prompt": "혜성에서 날아오른 먼지를 보면 무엇을 알아낼 수 있을까요?",
+      "facts": [
+        {"label": "태양을 한 바퀴", "value": "약 5.56년", "source": "nasa-tempel-1"},
+        {"label": "몸체의 지름", "value": "약 6 km", "source": "nasa-tempel-1", "estimated": true},
+        {"label": "충돌 실험을 한 해", "value": "2005년, 딥 임팩트 임무가 작은 충돌체를 보냈어요.", "source": "nasa-tempel-1", "detail": true},
+        {"label": "다시 찾아간 임무", "value": "2011년 스타더스트 넥스트가 겉면을 다시 찍었어요.", "source": "nasa-tempel-1", "detail": true}
+      ],
+      "sources": ["nasa-tempel-1"]
+    },
+    {
+      "id": "wild-2",
+      "name": "빌트 2 혜성",
+      "en": "81P/Wild 2",
+      "aliases": ["와일드 2 혜성", "Wild 2", "81P/Wild", "81P"],
+      "category": "comet",
+      "intro": "빌트 2는 우주에 먼지를 흩뿌리는 작은 혜성이에요. 스타더스트가 그 먼지를 모아 지구로 보냈어요.",
+      "prompt": "이 혜성의 먼지를 가져온 곳은 어느 행성일까요?",
+      "facts": [
+        {"label": "태양을 한 바퀴", "value": "약 6.41년", "source": "nasa-wild-2"},
+        {"label": "먼지가 지구에 온 해", "value": "2006년", "source": "nasa-wild-2"},
+        {"label": "먼지를 모은 해", "value": "2004년 스타더스트가 혜성 가까이를 지나며 모았어요.", "source": "nasa-wild-2", "detail": true},
+        {"label": "길을 바꾼 행성", "value": "1974년 목성 가까이를 지나며 중력 때문에 도는 길이 달라졌어요.", "source": "nasa-wild-2", "detail": true}
+      ],
+      "sources": ["nasa-wild-2"]
+    },
+    {
+      "id": "quaoar",
+      "name": "콰오아",
+      "en": "Quaoar",
+      "aliases": ["50000 Quaoar", "2002 LM60", "콰오아르", "콰오아 천체"],
+      "category": "kuiper-small",
+      "region": "kuiper-belt",
+      "intro": "콰오아는 해왕성 너머의 차가운 천체예요. 작은 달과 고리가 둘레를 돌아요.",
+      "prompt": "콰오아가 있는 카이퍼대를 찾아볼까요?",
+      "facts": [
+        {"label": "사는 곳", "value": "해왕성 너머 카이퍼대", "source": "nasa-quaoar-observation"},
+        {"label": "둘레를 도는 것", "value": "작은 달 웨이워트와 고리", "source": "esa-quaoar-ring"},
+        {"label": "추정 반지름", "value": "약 555 km", "source": "esa-quaoar-ring", "detail": true, "estimated": true},
+        {"label": "고리를 찾은 방법", "value": "별 앞을 지나갈 때 별빛이 얼마나 줄어드는지 살폈어요.", "source": "esa-quaoar-ring", "detail": true}
+      ],
+      "sources": ["nasa-quaoar-observation", "esa-quaoar-ring"]
+    }
+  ],
+  "relations": [
+    {"from": "mars", "to": "deimos", "forward": "화성 둘레를 도는 작은 달이에요", "reverse": "데이모스가 도는 행성이에요"},
+    {"from": "saturn", "to": "tethys", "forward": "토성 둘레를 도는 얼음 많은 달이에요", "reverse": "테티스가 도는 행성이에요"},
+    {"from": "saturn", "to": "dione", "forward": "토성 둘레를 도는 달이에요", "reverse": "디오네가 도는 행성이에요"},
+    {"from": "saturn", "to": "rhea", "forward": "토성의 두 번째로 큰 달이에요", "reverse": "레아가 도는 행성이에요"},
+    {"from": "saturn", "to": "iapetus", "forward": "밝고 어두운 쪽이 다른 토성의 달이에요", "reverse": "이아페투스가 도는 행성이에요"},
+    {"from": "uranus", "to": "titania", "forward": "천왕성의 가장 큰 달이에요", "reverse": "티타니아가 도는 행성이에요"},
+    {"from": "uranus", "to": "oberon", "forward": "천왕성의 두 번째로 큰 달이에요", "reverse": "오베론이 도는 행성이에요"},
+    {"from": "cassini", "to": "dione", "forward": "디오네의 얼음 절벽을 가까이서 살폈어요", "reverse": "얼음 절벽을 가까이서 살핀 탐사선이에요"},
+    {"from": "voyager-2", "to": "titania", "forward": "티타니아를 가까이서 찍었어요", "reverse": "1986년에 가까이서 찍은 탐사선이에요"},
+    {"from": "voyager-2", "to": "oberon", "forward": "오베론을 가까이서 살폈어요", "reverse": "1986년에 가까이 지나간 탐사선이에요"},
+    {"from": "hubble", "to": "quaoar", "forward": "멀리 있는 콰오아를 관측했어요", "reverse": "콰오아의 모습을 관측한 우주 망원경이에요"}
+  ],
+  "sources": {
+    "nasa-deimos": {"name": "NASA Science — Deimos", "url": "https://science.nasa.gov/mars/moons/deimos/"},
+    "nasa-tethys": {"name": "NASA Science — Tethys", "url": "https://science.nasa.gov/saturn/moons/tethys/"},
+    "nasa-dione": {"name": "NASA Science — Dione", "url": "https://science.nasa.gov/saturn/moons/dione/"},
+    "nasa-rhea": {"name": "NASA Science — Rhea", "url": "https://science.nasa.gov/saturn/moons/rhea/"},
+    "nasa-iapetus": {"name": "NASA Science — Iapetus", "url": "https://science.nasa.gov/saturn/moons/iapetus/"},
+    "nasa-titania": {"name": "NASA Science — Titania", "url": "https://science.nasa.gov/uranus/moons/titania/"},
+    "nasa-oberon": {"name": "NASA Science — Oberon", "url": "https://science.nasa.gov/uranus/moons/oberon/"},
+    "nasa-itokawa": {"name": "NASA Science — 25143 Itokawa", "url": "https://science.nasa.gov/solar-system/asteroids/25143-itokawa/"},
+    "jaxa-ryugu": {"name": "JAXA ISAS — Hayabusa2 and Ryugu", "url": "https://curation.isas.jaxa.jp/en/research/hayabusa2/"},
+    "nasa-tempel-1": {"name": "NASA Science — 9P/Tempel 1", "url": "https://science.nasa.gov/solar-system/comets/9p-tempel-1/"},
+    "nasa-wild-2": {"name": "NASA Science — 81P/Wild (Wild 2)", "url": "https://science.nasa.gov/solar-system/comets/81p-wild/"},
+    "nasa-quaoar-observation": {"name": "NASA Hubble — ACS Images of KBO Quaoar", "url": "https://science.nasa.gov/asset/hubble/acs-images-of-kbo-quaoar/"},
+    "esa-quaoar-ring": {"name": "ESA Cheops — Discovery of a ring around Quaoar", "url": "https://www.esa.int/Science_Exploration/Space_Science/Cheops/ESA_s_Cheops_finds_an_unexpected_ring_around_dwarf_planet_Quaoar"}
+  }
+}

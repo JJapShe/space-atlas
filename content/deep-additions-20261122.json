@@ -1,0 +1,221 @@
+{
+  "objects": [
+    {
+      "id": "vega",
+      "name": "베가",
+      "en": "Vega",
+      "aliases": ["직녀성", "Alpha Lyrae", "거문고자리 알파"],
+      "category": "star",
+      "intro": "밤하늘에서 아주 밝게 반짝이는 별이에요. 우주를 날아가는 탐사선의 카메라로도 찍었어요.",
+      "prompt": "별 사진의 뾰족한 빛줄기는 별 모양일까요, 카메라가 만든 모습일까요?",
+      "facts": [
+        {"label": "지구에서 얼마나 멀까요?", "value": "약 25광년", "source": "add26-vega", "estimated": true},
+        {"label": "탐사선도 찍었어요", "value": "다트 탐사선이 2022년에 카메라를 시험하며 찍었어요.", "source": "add26-vega"},
+        {"label": "별 둘레의 뾰족한 빛", "value": "사진의 여섯 갈래 빛줄기는 카메라 안의 구조 때문에 생겼어요.", "source": "add26-vega", "detail": true}
+      ],
+      "sources": ["add26-vega"]
+    },
+    {
+      "id": "antares",
+      "name": "안타레스",
+      "en": "Antares",
+      "aliases": ["Antares A", "Alpha Scorpii", "전갈자리 알파"],
+      "category": "star",
+      "intro": "붉은빛으로 반짝이는 아주 커다란 별이에요. 태양보다 훨씬 크게 부풀어 있어요.",
+      "prompt": "태양과 안타레스 중 어느 별의 지름이 더 클까요?",
+      "facts": [
+        {"label": "어떤 별일까요?", "value": "붉게 부풀어 오른 적색초거성이에요.", "source": "add26-antares"},
+        {"label": "태양과 지름 비교", "value": "태양 지름의 약 700배로 추정해요.", "source": "add26-antares", "estimated": true},
+        {"label": "별의 겉을 살펴봤어요", "value": "여러 망원경의 빛을 합쳐 별의 겉과 가스가 움직이는 모습을 연구했어요.", "source": "add26-antares", "detail": true}
+      ],
+      "sources": ["add26-antares"]
+    },
+    {
+      "id": "wise-0855",
+      "name": "WISE 0855",
+      "en": "WISE 0855−0714",
+      "aliases": ["와이즈 0855", "WISE 0855-0714", "WISE J085510.83-071442.5"],
+      "category": "brown-dwarf",
+      "intro": "별처럼 밝게 빛나지 않는 차가운 이웃이에요. 우리 눈에 안 보이는 빛을 찾는 망원경으로 살펴봐요.",
+      "prompt": "밝게 빛나지 않는 천체는 어떤 망원경으로 찾아볼까요?",
+      "facts": [
+        {"label": "지구에서 얼마나 멀까요?", "value": "약 7.2광년", "source": "add26-wise0855", "estimated": true},
+        {"label": "무엇으로 살펴볼까요?", "value": "적외선이라는 빛으로 관측하는 갈색왜성이에요.", "source": "add26-wise0855"},
+        {"label": "목성과 질량 비교", "value": "목성 질량의 약 5배로 추정해요.", "source": "add26-wise0855", "detail": true, "estimated": true},
+        {"label": "구름의 단서", "value": "적외선 관측에서 물이나 얼음으로 된 구름의 단서를 찾았어요.", "source": "add26-wise0855", "detail": true}
+      ],
+      "sources": ["add26-wise0855"]
+    },
+    {
+      "id": "messier-13",
+      "name": "헤르쿨레스 구상성단",
+      "en": "Messier 13",
+      "aliases": ["M13", "M 13", "NGC 6205", "메시에 13", "헤르쿨레스 대성단", "헤라클레스 구상성단"],
+      "category": "cluster",
+      "intro": "아주 많은 별이 둥글게 모여 있어요. 가운데로 갈수록 별이 빽빽해요.",
+      "prompt": "성단의 가운데와 가장자리 중 어디에 별이 더 빽빽할까요?",
+      "facts": [
+        {"label": "어떤 무리일까요?", "value": "별이 공처럼 모인 구상성단이에요.", "source": "add26-m13"},
+        {"label": "지구에서 얼마나 멀까요?", "value": "약 2만 5천 광년", "source": "add26-m13", "estimated": true},
+        {"label": "별이 얼마나 많을까요?", "value": "10만 개가 넘는 별이 모여 있어요.", "source": "add26-m13", "detail": true},
+        {"label": "누가 자세히 찍었을까요?", "value": "허블 우주 망원경이 가운데의 별들을 자세히 찍었어요.", "source": "add26-m13", "detail": true}
+      ],
+      "sources": ["add26-m13", "add26-m13-kasi"]
+    },
+    {
+      "id": "lagoon-nebula",
+      "name": "석호 성운",
+      "en": "Lagoon Nebula",
+      "aliases": ["라군 성운", "석호성운", "M8", "M 8", "Messier 8", "NGC 6523"],
+      "category": "nebula",
+      "intro": "가스와 먼지로 된 큰 우주 구름이에요. 구름 속에서는 새로운 별이 태어나요.",
+      "prompt": "가스와 먼지 구름 안에서는 무엇이 새로 태어날까요?",
+      "facts": [
+        {"label": "무엇이 들어 있을까요?", "value": "가스와 먼지, 그리고 새로 태어난 별들이 있어요.", "source": "add26-m8"},
+        {"label": "지구에서 얼마나 멀까요?", "value": "NASA 허블 도감에서는 약 5,200광년으로 설명해요.", "source": "add26-m8", "estimated": true},
+        {"label": "왜 빛날까요?", "value": "뜨거운 어린 별의 빛을 받은 가스가 빛나요.", "source": "add26-m8", "detail": true}
+      ],
+      "sources": ["add26-m8"]
+    },
+    {
+      "id": "helix-nebula",
+      "name": "나선 성운",
+      "en": "Helix Nebula",
+      "aliases": ["나선성운", "헬릭스 성운", "NGC 7293", "Caldwell 63", "C63"],
+      "category": "nebula",
+      "intro": "나이 든 별이 바깥의 가스를 우주로 내보냈어요. 그 가스가 커다란 고리처럼 보여요.",
+      "prompt": "빛나는 가스가 가운데를 빙 둘러싼 모습을 찾아볼까요?",
+      "facts": [
+        {"label": "어떻게 생겼을까요?", "value": "나이 든 별이 내보낸 가스가 빛나는 행성상성운이에요.", "source": "add26-helix"},
+        {"label": "지구에서 얼마나 멀까요?", "value": "약 650광년", "source": "add26-helix", "estimated": true},
+        {"label": "밝은 고리의 너비", "value": "거의 3광년에 이르며, 더 희미한 가스는 바깥까지 이어져요.", "source": "add26-helix", "detail": true, "estimated": true}
+      ],
+      "sources": ["add26-helix"]
+    },
+    {
+      "id": "triangulum-galaxy",
+      "name": "삼각형자리 은하",
+      "en": "Triangulum Galaxy",
+      "aliases": ["삼각형자리은하", "삼각형 은하", "M33", "M 33", "Messier 33", "NGC 598"],
+      "category": "galaxy",
+      "intro": "별과 구름이 소용돌이 팔을 이루는 은하예요. 은하 안에서는 지금도 새 별이 태어나요.",
+      "prompt": "우리 은하 밖에도 별이 아주 많이 모인 은하가 있을까요?",
+      "facts": [
+        {"label": "어떤 은하일까요?", "value": "별들이 소용돌이 팔을 이루는 나선은하예요.", "source": "add26-m33"},
+        {"label": "지구에서 얼마나 멀까요?", "value": "약 300만 광년", "source": "add26-m33", "estimated": true},
+        {"label": "은하 속 별의 아기방", "value": "NGC 604라는 커다란 구름에서 많은 어린 별이 태어나요.", "source": "add26-m33", "detail": true},
+        {"label": "허블 사진은 어떻게 만들었을까요?", "value": "서로 다른 곳을 찍은 54개 관측 영역을 이어 붙였어요.", "source": "add26-m33", "detail": true}
+      ],
+      "sources": ["add26-m33", "add26-m33-kasi"]
+    },
+    {
+      "id": "messier-81",
+      "name": "보데 은하",
+      "en": "Messier 81",
+      "aliases": ["M81", "M 81", "NGC 3031", "메시에 81", "Bode's Galaxy"],
+      "category": "galaxy",
+      "intro": "밝은 가운데를 별의 팔들이 빙 둘러싸고 있어요. 그 팔에는 어린 별과 가스 구름이 많아요.",
+      "prompt": "은하의 밝은 가운데에서 바깥으로 휘어진 팔을 찾아볼까요?",
+      "facts": [
+        {"label": "어떤 은하일까요?", "value": "별의 팔이 휘어 있는 나선은하예요.", "source": "add26-m81"},
+        {"label": "지구에서 얼마나 멀까요?", "value": "약 1,160만 광년", "source": "add26-m81", "estimated": true},
+        {"label": "가운데에는 무엇이 있을까요?", "value": "태양 질량의 약 7천만 배로 추정되는 블랙홀이 있어요.", "source": "add26-m81", "detail": true, "estimated": true}
+      ],
+      "sources": ["add26-m81"]
+    },
+    {
+      "id": "51-pegasi-b",
+      "name": "페가수스자리 51 b",
+      "en": "51 Pegasi b",
+      "aliases": ["51 Peg b", "51 Pegasi b", "Dimidium", "디미디움", "페가수스 51 b"],
+      "category": "exoplanet",
+      "intro": "다른 별의 아주 가까운 곳을 빙빙 도는 행성이에요. 이곳의 한 해는 지구의 일주일보다도 짧아요.",
+      "prompt": "별을 한 바퀴 도는 데 일주일보다 오래 걸릴까요, 짧게 걸릴까요?",
+      "facts": [
+        {"label": "별을 한 바퀴", "value": "지구 시간으로 약 4.2일", "source": "add26-51peg"},
+        {"label": "어떤 행성일까요?", "value": "목성처럼 가스로 이루어진 거대 행성이에요.", "source": "add26-51peg"},
+        {"label": "발견을 알린 해", "value": "1995년", "source": "add26-51peg", "detail": true},
+        {"label": "어떻게 찾았을까요?", "value": "행성 때문에 별이 조금씩 앞뒤로 움직이는 흔적을 찾아냈어요.", "source": "add26-51peg-discovery", "detail": true}
+      ],
+      "sources": ["add26-51peg", "add26-51peg-discovery"]
+    },
+    {
+      "id": "wasp-12-b",
+      "name": "WASP-12 b",
+      "en": "WASP-12 b",
+      "aliases": ["WASP-12b", "와스프 12 b", "와스프-12 b"],
+      "category": "exoplanet",
+      "intro": "별 바로 가까이에서 빠르게 도는 뜨거운 행성이에요. 별이 세게 끌어당겨 행성의 가스가 바깥으로 흘러가요.",
+      "prompt": "이 행성은 별에서 멀리 돌까요, 아주 가까이 돌까요?",
+      "facts": [
+        {"label": "별을 한 바퀴", "value": "지구 시간으로 약 1.1일", "source": "add26-wasp12"},
+        {"label": "어떤 행성일까요?", "value": "별 가까이에서 뜨거워진 가스 거대 행성이에요.", "source": "add26-wasp12"},
+        {"label": "발견을 알린 해", "value": "2008년", "source": "add26-wasp12", "detail": true},
+        {"label": "찾아낸 방법", "value": "별 앞을 지나갈 때 별빛이 줄어드는 모습을 살펴봤어요.", "source": "add26-wasp12", "detail": true}
+      ],
+      "sources": ["add26-wasp12", "add26-wasp12-archive", "add26-wasp12-hubble"]
+    },
+    {
+      "id": "cassiopeia-a",
+      "name": "카시오페이아 A",
+      "en": "Cassiopeia A",
+      "aliases": ["Cas A", "카시오페이아자리 A", "SNR G111.7-02.1"],
+      "category": "nebula",
+      "intro": "커다란 별이 폭발한 뒤 가스와 먼지가 넓게 퍼졌어요. 그 물질이 우주에 커다란 구름을 만들었어요.",
+      "prompt": "가스와 먼지가 둥글게 퍼져 있는 모습을 찾아볼까요?",
+      "facts": [
+        {"label": "어떻게 만들어졌을까요?", "value": "별의 폭발이 남긴 가스와 먼지 구름이에요.", "source": "add26-casa"},
+        {"label": "지구에서 얼마나 멀까요?", "value": "약 1만 1천 광년", "source": "add26-casa", "estimated": true},
+        {"label": "구름의 너비", "value": "약 10광년", "source": "add26-casa", "detail": true, "estimated": true},
+        {"label": "사진의 색은 어떻게 보일까요?", "value": "웹 망원경이 모은 적외선에 색을 붙여 가스와 먼지의 모습을 보여 줘요.", "source": "add26-casa", "detail": true}
+      ],
+      "sources": ["add26-casa"]
+    },
+    {
+      "id": "geminga",
+      "name": "게밍가 펄서",
+      "en": "Geminga Pulsar",
+      "aliases": ["제밍가", "게밍가", "Geminga", "PSR J0633+1746", "PSR B0633+17"],
+      "category": "remnant",
+      "intro": "큰 별이 폭발한 뒤 남은 작은 별이에요. 빠르게 돌며 등대처럼 신호를 보내요.",
+      "prompt": "게밍가는 1초에 한 번 돌까요, 네 번 넘게 돌까요?",
+      "facts": [
+        {"label": "1초 동안 몇 바퀴?", "value": "약 4.2바퀴 돌아요.", "source": "add26-geminga"},
+        {"label": "지구에서 얼마나 멀까요?", "value": "약 800광년", "source": "add26-geminga", "estimated": true},
+        {"label": "주변의 길쭉한 모습", "value": "찬드라 망원경이 엑스선으로 주변의 입자 구름을 살펴봤어요.", "source": "add26-geminga-chandra", "detail": true}
+      ],
+      "sources": ["add26-geminga", "add26-geminga-chandra"]
+    }
+  ],
+  "relations": [
+    {"from": "hubble", "to": "messier-13", "forward": "허블이 가운데의 별들을 자세히 찍은 성단이에요.", "reverse": "이 성단의 별들을 자세히 찍은 우주 망원경이에요."},
+    {"from": "hubble", "to": "lagoon-nebula", "forward": "허블이 어린 별과 가스 구름을 살펴본 성운이에요.", "reverse": "이 성운 속 가스와 어린 별을 살펴본 우주 망원경이에요."},
+    {"from": "hubble", "to": "helix-nebula", "forward": "허블이 가스 고리의 자세한 모습을 찍은 성운이에요.", "reverse": "이 성운의 가스 고리를 자세히 찍은 우주 망원경이에요."},
+    {"from": "hubble", "to": "triangulum-galaxy", "forward": "허블이 여러 곳을 찍어 이어 붙인 은하예요.", "reverse": "이 은하의 별들을 찍어 커다란 사진을 만든 우주 망원경이에요."},
+    {"from": "hubble", "to": "messier-81", "forward": "허블이 별의 팔과 가운데를 살펴본 은하예요.", "reverse": "이 은하의 소용돌이 팔을 자세히 찍은 우주 망원경이에요."},
+    {"from": "hubble", "to": "wasp-12-b", "forward": "허블이 별빛을 이용해 대기를 살펴본 행성이에요.", "reverse": "이 행성의 대기에서 흘러나오는 물질을 살펴본 우주 망원경이에요."},
+    {"from": "james-webb", "to": "cassiopeia-a", "forward": "웹이 적외선으로 가스와 먼지를 찍은 구름이에요.", "reverse": "이 구름을 적외선으로 자세히 찍은 우주 망원경이에요."},
+    {"from": "chandra", "to": "geminga", "forward": "찬드라가 주변의 입자 구름을 살펴본 펄서예요.", "reverse": "이 펄서 주변을 엑스선으로 살펴본 우주 망원경이에요."},
+    {"from": "milky-way", "to": "geminga", "forward": "우리 은하 안에서 빠르게 돌며 신호를 보내는 펄서예요.", "reverse": "이 펄서가 들어 있는 은하예요."}
+  ],
+  "sources": {
+    "add26-vega": {"name": "NASA · 다트가 찍은 베가와 카메라의 빛줄기", "url": "https://www.nasa.gov/missions/dart/nasas-dart-captures-one-of-night-skys-brightest-stars/"},
+    "add26-antares": {"name": "ESO · 안타레스의 표면과 대기 관측", "url": "https://www.eso.org/public/news/eso1726/"},
+    "add26-wise0855": {"name": "NASA · 차가운 갈색왜성 WISE 0855의 물 구름 단서", "url": "https://science.nasa.gov/universe/exoplanets/astronomers-find-water-clouds-in-cold-jupiter-like-object/"},
+    "add26-m13": {"name": "NASA 허블 · 메시에 13 헤르쿨레스 대성단", "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-13/"},
+    "add26-m13-kasi": {"name": "한국천문연구원 · 헤르쿨레스 구상성단의 한글 이름", "url": "https://www.kasi.re.kr/kor/publication/post/photoGallery/4506"},
+    "add26-m8": {"name": "NASA 허블 · 메시에 8 석호 성운", "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-8/"},
+    "add26-helix": {"name": "NASA 허블 · 콜드웰 63 나선 성운", "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-caldwell-catalog/caldwell-63/"},
+    "add26-m33": {"name": "NASA 허블 · 메시에 33 삼각형자리 은하", "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-33/"},
+    "add26-m33-kasi": {"name": "한국천문연구원 · 삼각형자리은하의 한글 이름", "url": "https://www.kasi.re.kr/kor/publication/post/photoGallery/4414"},
+    "add26-m81": {"name": "NASA 허블 · 메시에 81 보데 은하", "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-81/"},
+    "add26-51peg": {"name": "NASA 외계행성 도감 · 51 Pegasi b", "url": "https://science.nasa.gov/exoplanet-catalog/51-pegasi-b/"},
+    "add26-51peg-discovery": {"name": "NASA · 페가수스자리 51 b의 발견과 노벨상", "url": "https://science.nasa.gov/universe/exoplanets/nobel-winners-changed-our-understanding-with-exoplanet-discovery/"},
+    "add26-wasp12": {"name": "NASA 외계행성 도감 · WASP-12 b", "url": "https://science.nasa.gov/exoplanet-catalog/wasp-12-b/"},
+    "add26-wasp12-archive": {"name": "NASA Exoplanet Archive · WASP-12 b 관측 자료", "url": "https://exoplanetarchive.ipac.caltech.edu/overview/WASP-12%20b"},
+    "add26-wasp12-hubble": {"name": "NASA 허블 · WASP-12 b의 대기 관측", "url": "https://science.nasa.gov/missions/hubble/hubble-finds-star-eating-a-planet/"},
+    "add26-casa": {"name": "NASA 웹 · 카시오페이아 A 적외선 관측", "url": "https://science.nasa.gov/asset/webb/cassiopeia-a-miri-image/"},
+    "add26-geminga": {"name": "NASA 페르미 · 게밍가 펄서의 회전과 감마선", "url": "https://www.nasa.gov/universe/nasas-fermi-mission-links-nearby-pulsars-gamma-ray-halo-to-antimatter-puzzle/"},
+    "add26-geminga-chandra": {"name": "NASA 찬드라 · 게밍가 주변의 입자 구름", "url": "https://chandra.cfa.harvard.edu/photo/2017/geminga/index.html"}
+  }
+}
