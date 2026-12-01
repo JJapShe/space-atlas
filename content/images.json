@@ -3105,5 +3105,83 @@
     "changes": "기관이 공개한 관측 이미지 파일 그대로 사용. 별도 편집 없음.",
     "checkedAt": "2026-12-01",
     "alt": "검은 배경 위 색색의 엑스선 가스와 내부의 작은 밝은 점"
+  },
+  "hale-bopp": {
+    "file": "https://cdn.eso.org/images/screen/eso9806b.jpg",
+    "kind": "processed",
+    "caption": "1998년 1월 4일 ESO가 찍은 헤일–밥의 긴 꼬리. 붉은빛에 민감한 필름으로 관측했어요.",
+    "credit": "ESO",
+    "sourceUrl": "https://www.eso.org/public/images/eso9806b/",
+    "originalUrl": "https://cdn.eso.org/images/screen/eso9806b.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "원본에서 제공한 화면용 파일 사용. 별도 내용 변경 없음.",
+    "checkedAt": "2026-12-02",
+    "alt": "어두운 배경에서 밝은 혜성 머리와 길고 넓게 퍼진 꼬리가 보인다."
+  },
+  "hyakutake": {
+    "file": "https://cdn.eso.org/images/screen/hyakutakecol-cc.jpg",
+    "kind": "processed",
+    "caption": "ESO가 찍은 햐쿠타케. 밝은 머리 뒤로 긴 꼬리가 이어져요.",
+    "credit": "ESO",
+    "sourceUrl": "https://www.eso.org/public/images/hyakutakecol-cc/",
+    "originalUrl": "https://cdn.eso.org/images/screen/hyakutakecol-cc.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "원본에서 제공한 화면용 파일 사용. 별도 내용 변경 없음.",
+    "checkedAt": "2026-12-02",
+    "alt": "별이 있는 어두운 하늘에서 혜성의 밝은 머리와 길게 뻗은 꼬리가 보인다."
+  },
+  "neowise": {
+    "file": "https://cdn.esahubble.org/archives/images/screen/heic2015b.jpg",
+    "kind": "processed",
+    "caption": "2020년 7월 18일 지상 사진에 8월 8일 허블 확대 관측을 붙였어요. 작은 삽입창이 머리 주변이에요.",
+    "credit": "NASA, ESA, Q. Zhang (California Institute of Technology), A. Pagan (STScI), and Z. Levay",
+    "sourceUrl": "https://esahubble.org/images/heic2015b/",
+    "originalUrl": "https://cdn.esahubble.org/archives/images/screen/heic2015b.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "원본에서 제공한 화면용 파일 사용. 별도 내용 변경 없음.",
+    "checkedAt": "2026-12-02",
+    "alt": "긴 꼬리의 넓은 사진에 중심을 확대한 작은 관측 영상이 삽입되어 있다."
+  },
+  "siding-spring": {
+    "file": "https://cdn.esahubble.org/archives/images/screen/opo1419b.jpg",
+    "kind": "processed",
+    "caption": "2014년 3월 11일 허블이 찍은 C/2013 A1. 밝은 중심 주변의 빛은 주로 먼지구름이에요.",
+    "credit": "NASA, ESA, and J.-Y. Li (Planetary Science Institute)",
+    "sourceUrl": "https://esahubble.org/images/opo1419b/",
+    "originalUrl": "https://cdn.esahubble.org/archives/images/screen/opo1419b.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "원본에서 제공한 화면용 파일 사용. 별도 내용 변경 없음.",
+    "checkedAt": "2026-12-02",
+    "alt": "어두운 배경 위에 밝은 혜성 머리와 한쪽으로 퍼지는 흐릿한 먼지가 보인다."
+  },
+  "ison": {
+    "file": "https://cdn.esahubble.org/archives/images/screen/opo1314a.jpg",
+    "kind": "processed",
+    "caption": "허블이 2013년 4월 10일 찍은 아이손. 얼음 몸통은 직접 구분되지 않고 먼지구름과 꼬리가 밝게 보여요.",
+    "credit": "NASA, ESA, J.-Y. Li (Planetary Science Institute), and the Hubble Comet ISON Imaging Science Team",
+    "sourceUrl": "https://esahubble.org/images/opo1314a/",
+    "originalUrl": "https://cdn.esahubble.org/archives/images/screen/opo1314a.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "원본에서 제공한 화면용 파일 사용. 별도 내용 변경 없음.",
+    "checkedAt": "2026-12-02",
+    "alt": "푸른 혜성 머리에서 한 방향으로 긴 먼지 꼬리가 뻗어 있다."
+  },
+  "bernardinelli-bernstein": {
+    "file": "https://cdn.esahubble.org/archives/images/screen/opo22020a.jpg",
+    "kind": "processed",
+    "caption": "2022년 1월 8일 허블 사진(왼쪽), 먼지구름 계산(가운데), 빛을 뺀 결과(오른쪽). 마지막 점도 몸통 표면을 직접 찍은 모습은 아니에요.",
+    "credit": "NASA, ESA, Man-To Hui (Macau University of Science and Technology), David Jewitt (UCLA), Alyssa Pagan (STScI)",
+    "sourceUrl": "https://esahubble.org/images/opo22020a/",
+    "originalUrl": "https://cdn.esahubble.org/archives/images/screen/opo22020a.jpg",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "changes": "원본에서 제공한 화면용 파일 사용. 별도 내용 변경 없음.",
+    "checkedAt": "2026-12-02",
+    "alt": "세 칸에 흐릿한 혜성 관측, 먼지구름 모형, 중심의 점 같은 빛이 순서대로 놓여 있다."
   }
 }

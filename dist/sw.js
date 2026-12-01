@@ -1,6 +1,6 @@
 'use strict';
 
-const CACHE_VERSION = 'ba9de652aec7cb59';
+const CACHE_VERSION = '5f0d8c1488c36577';
 const scope = new URL(self.registration.scope);
 const prefix = `space-atlas:${scope.pathname}:`;
 const cacheName = `${prefix}${CACHE_VERSION}`;

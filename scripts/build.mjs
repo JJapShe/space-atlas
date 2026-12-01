@@ -188,6 +188,15 @@ function build({ verifyOnly }) {
     sourceList(region.sources, sources, `${region.id}.sources`);
     texts(region.objects, `${region.id}.objects`);
     check(new Set(region.objects).size === region.objects.length, region.id, '지역에 천체가 중복되었습니다.');
+    if (region.relatedObjects !== undefined) {
+      texts(region.relatedObjects, `${region.id}.relatedObjects`);
+      check(new Set(region.relatedObjects).size === region.relatedObjects.length, region.id, '관련 천체가 중복되었습니다.');
+      if (region.relatedObjects.length) text(region.relatedSummary, `${region.id}.relatedSummary`);
+      for (const id of region.relatedObjects) {
+        check(objects.has(id), region.id, `존재하지 않는 관련 천체: ${id}`);
+        check(!region.objects.includes(id) && objects.get(id).region !== region.id, region.id, `지역 소속과 관련 천체가 중복되었습니다: ${id}`);
+      }
+    }
     for (const id of region.objects) {
       const item = objects.get(id);
       check(item, region.id, `존재하지 않는 천체: ${id}`);

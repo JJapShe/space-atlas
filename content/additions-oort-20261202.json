@@ -1,0 +1,412 @@
+{
+  "objects": [
+    {
+      "id": "hale-bopp",
+      "name": "헤일–밥 혜성",
+      "en": "C/1995 O1 (Hale-Bopp)",
+      "aliases": [
+        "헬-밥 혜성",
+        "헬밥",
+        "헤일-밥 혜성",
+        "헤일 밥",
+        "헤일-밥",
+        "헤일밥",
+        "Hale-Bopp",
+        "C/1995 O1"
+      ],
+      "category": "comet",
+      "intro": "헤일–밥은 밤하늘에 커다란 꼬리를 펼쳤던 혜성이에요. 1996년과 1997년에는 맨눈으로도 오래 볼 수 있었어요.",
+      "prompt": "밝은 머리에서 길게 뻗은 꼬리를 따라가 볼까요?",
+      "facts": [
+        {
+          "label": "발견한 해",
+          "value": "1995년",
+          "source": "dec02-oort-hale"
+        },
+        {
+          "label": "태양에 가장 가까이 갔던 날",
+          "value": "1997년 4월 1일",
+          "source": "dec02-oort-hale"
+        },
+        {
+          "label": "오르트 구름과의 관계",
+          "value": "궤도를 바탕으로 그곳에서 온 것으로 추정해요.",
+          "source": "dec02-oort-hale-origin",
+          "detail": true,
+          "estimated": true
+        }
+      ],
+      "sources": [
+        "dec02-oort-hale",
+        "dec02-oort-hale-origin"
+      ]
+    },
+    {
+      "id": "hyakutake",
+      "name": "햐쿠타케 혜성",
+      "en": "C/1996 B2 (Hyakutake)",
+      "aliases": [
+        "하쿠타케 혜성",
+        "햐쿠타케",
+        "Hyakutake",
+        "C/1996 B2"
+      ],
+      "category": "comet",
+      "intro": "햐쿠타케는 밝은 머리 뒤로 긴 꼬리를 펼친 혜성이에요. 가까이 찍은 사진에서는 머리 주변의 먼지구름도 볼 수 있어요.",
+      "prompt": "넓게 찍은 꼬리와 가까이 찍은 머리를 비교해 볼까요?",
+      "facts": [
+        {
+          "label": "발견한 해",
+          "value": "1996년",
+          "source": "dec02-oort-hyakutake"
+        },
+        {
+          "label": "발견한 사람",
+          "value": "일본의 햐쿠타케 유지",
+          "source": "dec02-oort-hyakutake"
+        },
+        {
+          "label": "머리 주변의 밝은 구름",
+          "value": "얼음 몸통에서 나온 먼지가 햇빛을 받아 보여요.",
+          "source": "dec02-oort-hyakutake-hubble",
+          "detail": true
+        },
+        {
+          "label": "오르트 구름과의 관계",
+          "value": "궤도를 바탕으로 그곳에서 온 것으로 추정해요.",
+          "source": "dec02-oort-hyakutake-origin",
+          "detail": true,
+          "estimated": true
+        }
+      ],
+      "sources": [
+        "dec02-oort-hyakutake",
+        "dec02-oort-hyakutake-origin",
+        "dec02-oort-hyakutake-hubble"
+      ]
+    },
+    {
+      "id": "neowise",
+      "name": "니오와이즈 혜성",
+      "en": "C/2020 F3 (NEOWISE)",
+      "aliases": [
+        "네오와이즈 혜성",
+        "니오와이즈",
+        "NEOWISE",
+        "C/2020 F3"
+      ],
+      "category": "comet",
+      "intro": "니오와이즈는 2020년 밤하늘에 긴 꼬리를 보여 준 혜성이에요. 우주망원경이 눈에 보이지 않는 적외선으로 처음 찾아냈어요.",
+      "prompt": "긴 꼬리 사진과 빨간 점들이 찍힌 발견 사진을 비교해 볼까요?",
+      "facts": [
+        {
+          "label": "발견한 날",
+          "value": "2020년 3월 27일",
+          "source": "dec02-oort-neowise-discovery"
+        },
+        {
+          "label": "발견한 우주망원경",
+          "value": "니오와이즈(NEOWISE)",
+          "source": "dec02-oort-neowise-discovery"
+        },
+        {
+          "label": "허블이 본 머리의 양쪽 무늬",
+          "value": "몸통의 얼음이 기체가 되며 먼지와 가스를 뿜어낸 모습이에요.",
+          "source": "dec02-oort-neowise-hubble",
+          "detail": true
+        },
+        {
+          "label": "오르트 구름과의 관계",
+          "value": "궤도를 바탕으로 그곳에서 온 것으로 추정해요.",
+          "source": "dec02-oort-neowise-origin",
+          "detail": true,
+          "estimated": true
+        }
+      ],
+      "sources": [
+        "dec02-oort-neowise-discovery",
+        "dec02-oort-neowise-hubble",
+        "dec02-oort-neowise-origin"
+      ]
+    },
+    {
+      "id": "siding-spring",
+      "name": "사이딩 스프링 혜성",
+      "en": "C/2013 A1 (Siding Spring)",
+      "aliases": [
+        "사이딩스프링 혜성",
+        "사이딩 스프링 C/2013 A1",
+        "Siding Spring",
+        "C/2013 A1"
+      ],
+      "category": "comet",
+      "intro": "사이딩 스프링은 2014년에 화성 곁을 지나간 혜성이에요. 화성을 도는 탐사선들도 이 특별한 손님을 관찰했어요.",
+      "prompt": "화성에서 찍은 작은 점과 멀리서 본 혜성의 머리를 비교해 볼까요?",
+      "facts": [
+        {
+          "label": "발견한 날",
+          "value": "2013년 1월 3일",
+          "source": "dec02-oort-siding-spring"
+        },
+        {
+          "label": "화성 곁을 지나간 날",
+          "value": "2014년 10월 19일",
+          "source": "dec02-oort-siding-spring-mars"
+        },
+        {
+          "label": "그날 화성에 가장 가까웠던 거리",
+          "value": "약 14만 km",
+          "source": "dec02-oort-siding-spring-mars",
+          "detail": true,
+          "estimated": true
+        },
+        {
+          "label": "오르트 구름과의 관계",
+          "value": "궤도를 바탕으로 그곳에서 온 것으로 추정해요.",
+          "source": "dec02-oort-siding-spring",
+          "detail": true,
+          "estimated": true
+        }
+      ],
+      "sources": [
+        "dec02-oort-siding-spring",
+        "dec02-oort-siding-spring-mars",
+        "dec02-oort-siding-spring-hubble",
+        "dec02-oort-siding-spring-mro"
+      ]
+    },
+    {
+      "id": "ison",
+      "name": "아이손 혜성",
+      "en": "C/2012 S1 (ISON)",
+      "aliases": [
+        "아이슨 혜성",
+        "아이손",
+        "ISON",
+        "C/2012 S1"
+      ],
+      "category": "comet",
+      "intro": "아이손은 태양 가까이 다가가며 밝은 꼬리를 펼쳤던 혜성이에요. 2013년에는 태양 곁에서 부서져 흩어졌고, 여러 망원경이 그 여정을 기록했어요.",
+      "prompt": "서로 다른 날의 사진에서 머리와 꼬리 모양을 비교해 볼까요?",
+      "facts": [
+        {
+          "label": "발견한 해",
+          "value": "2012년",
+          "source": "dec02-oort-ison"
+        },
+        {
+          "label": "태양 곁에서 부서진 때",
+          "value": "2013년 11월 28일 가장 가까이 가기 직전",
+          "source": "dec02-oort-ison"
+        },
+        {
+          "label": "이름의 뜻",
+          "value": "발견에 쓰인 국제 과학 광학 관측망 ISON의 이름이에요.",
+          "source": "dec02-oort-ison",
+          "detail": true
+        },
+        {
+          "label": "오르트 구름과의 관계",
+          "value": "궤도를 바탕으로 그곳에서 온 것으로 추정해요.",
+          "source": "dec02-oort-ison",
+          "detail": true,
+          "estimated": true
+        }
+      ],
+      "sources": [
+        "dec02-oort-ison",
+        "dec02-oort-ison-hubble"
+      ]
+    },
+    {
+      "id": "bernardinelli-bernstein",
+      "name": "베르나르디넬리–번스타인 혜성",
+      "en": "C/2014 UN271 (Bernardinelli-Bernstein)",
+      "aliases": [
+        "버나디넬리-번스타인 혜성",
+        "베르나르디넬리 번스타인",
+        "버나디넬리 번스타인",
+        "Bernardinelli-Bernstein",
+        "C/2014 UN271"
+      ],
+      "category": "comet",
+      "intro": "베르나르디넬리–번스타인은 얼음 몸통이 아주 큰 혜성이에요. 망원경 사진에서는 먼지구름에 싸인 작은 빛으로 보여요.",
+      "prompt": "사진의 흐릿한 빛과 과학자가 그린 상상도를 구분해 볼까요?",
+      "facts": [
+        {
+          "label": "가장 이른 관측 기록",
+          "value": "2010년 11월",
+          "source": "dec02-oort-bernardinelli"
+        },
+        {
+          "label": "몸통 빛을 조사한 우주망원경",
+          "value": "허블 · 2022년 1월 8일 관측",
+          "source": "dec02-oort-bernardinelli"
+        },
+        {
+          "label": "몸통 크기를 알아내는 방법",
+          "value": "주변 먼지구름의 빛을 계산해 빼고 전파 관측과 함께 비교했어요.",
+          "source": "dec02-oort-bernardinelli",
+          "detail": true
+        },
+        {
+          "label": "오르트 구름과의 관계",
+          "value": "궤도를 바탕으로 그곳에서 온 것으로 추정해요.",
+          "source": "dec02-oort-bernardinelli",
+          "detail": true,
+          "estimated": true
+        }
+      ],
+      "sources": [
+        "dec02-oort-bernardinelli",
+        "dec02-oort-bernardinelli-nucleus"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "sun",
+      "to": "hale-bopp",
+      "forward": "이 별을 도는 혜성",
+      "reverse": "이 혜성이 도는 별"
+    },
+    {
+      "from": "sun",
+      "to": "hyakutake",
+      "forward": "이 별을 도는 혜성",
+      "reverse": "이 혜성이 도는 별"
+    },
+    {
+      "from": "sun",
+      "to": "neowise",
+      "forward": "이 별을 도는 혜성",
+      "reverse": "이 혜성이 도는 별"
+    },
+    {
+      "from": "sun",
+      "to": "siding-spring",
+      "forward": "이 별을 도는 혜성",
+      "reverse": "이 혜성이 도는 별"
+    },
+    {
+      "from": "sun",
+      "to": "bernardinelli-bernstein",
+      "forward": "이 별을 도는 혜성",
+      "reverse": "이 혜성이 도는 별"
+    },
+    {
+      "from": "sun",
+      "to": "ison",
+      "forward": "이 별 곁에서 부서진 혜성",
+      "reverse": "이 혜성이 다가가 부서진 별"
+    },
+    {
+      "from": "hubble",
+      "to": "hale-bopp",
+      "forward": "이 망원경이 관측한 혜성",
+      "reverse": "이 혜성을 관측한 우주망원경"
+    },
+    {
+      "from": "hubble",
+      "to": "hyakutake",
+      "forward": "이 망원경이 관측한 혜성",
+      "reverse": "이 혜성을 관측한 우주망원경"
+    },
+    {
+      "from": "hubble",
+      "to": "neowise",
+      "forward": "이 망원경이 관측한 혜성",
+      "reverse": "이 혜성을 관측한 우주망원경"
+    },
+    {
+      "from": "hubble",
+      "to": "siding-spring",
+      "forward": "이 망원경이 관측한 혜성",
+      "reverse": "이 혜성을 관측한 우주망원경"
+    },
+    {
+      "from": "hubble",
+      "to": "ison",
+      "forward": "이 망원경이 관측한 혜성",
+      "reverse": "이 혜성을 관측한 우주망원경"
+    },
+    {
+      "from": "hubble",
+      "to": "bernardinelli-bernstein",
+      "forward": "이 망원경이 관측한 혜성",
+      "reverse": "이 혜성을 관측한 우주망원경"
+    },
+    {
+      "from": "mars",
+      "to": "siding-spring",
+      "forward": "2014년 이 행성 곁을 지나간 혜성",
+      "reverse": "2014년 곁을 지나간 행성"
+    }
+  ],
+  "sources": {
+    "dec02-oort-hale": {
+      "name": "NASA · 헤일–밥 혜성",
+      "url": "https://science.nasa.gov/solar-system/comets/c-1995-o1-hale-bopp/"
+    },
+    "dec02-oort-hale-origin": {
+      "name": "NASA APOD · 헤일–밥과 오르트 구름",
+      "url": "https://science.nasa.gov/image-article/apod-2022-april-8-hale-bopp-the-great-comet-of-1997/"
+    },
+    "dec02-oort-hyakutake": {
+      "name": "ESO · 햐쿠타케 혜성",
+      "url": "https://www.eso.org/public/images/hyakutakecol-cc/"
+    },
+    "dec02-oort-hyakutake-origin": {
+      "name": "NASA APOD · 햐쿠타케의 과거와 미래",
+      "url": "https://science.nasa.gov/image-article/apod-1996-march-23-comet-hyakutakes-past-and-future/"
+    },
+    "dec02-oort-hyakutake-hubble": {
+      "name": "ESA/Hubble · 햐쿠타케의 안쪽 먼지구름",
+      "url": "https://esahubble.org/images/opo9614b/"
+    },
+    "dec02-oort-neowise-discovery": {
+      "name": "NASA/JPL · 니오와이즈 발견 관측",
+      "url": "https://science.nasa.gov/photojournal/comet-neowise-discovery-images/"
+    },
+    "dec02-oort-neowise-hubble": {
+      "name": "ESA/Hubble · 니오와이즈의 먼지 분출",
+      "url": "https://esahubble.org/images/heic2015a/"
+    },
+    "dec02-oort-neowise-origin": {
+      "name": "NASA APOD · 오르트 구름에서 온 니오와이즈",
+      "url": "https://science.nasa.gov/image-article/apod-2020-july-17-neowise-of-the-north/"
+    },
+    "dec02-oort-siding-spring": {
+      "name": "NASA · 사이딩 스프링 C/2013 A1",
+      "url": "https://science.nasa.gov/solar-system/comets/c-2013-a1-siding-spring/"
+    },
+    "dec02-oort-siding-spring-mars": {
+      "name": "ESA/Hubble · 화성과 사이딩 스프링의 만남",
+      "url": "https://esahubble.org/images/opo1445a/"
+    },
+    "dec02-oort-siding-spring-hubble": {
+      "name": "ESA/Hubble · 사이딩 스프링 관측",
+      "url": "https://esahubble.org/images/opo1419b/"
+    },
+    "dec02-oort-siding-spring-mro": {
+      "name": "NASA/JPL · 화성 궤도에서 본 혜성 몸통",
+      "url": "https://science.nasa.gov/photojournal/first-resolved-image-of-a-long-period-comets-nucleus/"
+    },
+    "dec02-oort-ison": {
+      "name": "NASA · 아이손 혜성의 마지막 태양 접근",
+      "url": "https://science.nasa.gov/solar-system/comets/c-2012-s1-ison/"
+    },
+    "dec02-oort-ison-hubble": {
+      "name": "ESA/Hubble · 2013년 4월의 아이손",
+      "url": "https://esahubble.org/images/opo1314a/"
+    },
+    "dec02-oort-bernardinelli": {
+      "name": "NASA · 베르나르디넬리–번스타인 혜성의 몸통 측정",
+      "url": "https://science.nasa.gov/missions/hubble/hubble-confirms-largest-comet-nucleus-ever-seen/"
+    },
+    "dec02-oort-bernardinelli-nucleus": {
+      "name": "ESA/Hubble · 혜성의 몸통 빛 분리하기",
+      "url": "https://esahubble.org/images/opo22020a/"
+    }
+  }
+}

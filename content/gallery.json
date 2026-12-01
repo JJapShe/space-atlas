@@ -8872,5 +8872,173 @@
       "checkedAt": "2026-12-01",
       "alt": "빨강·초록·파랑 가스가 여러 덩어리로 펼쳐진 엑스선 잔해"
     }
+  ],
+  "hale-bopp": [
+    {
+      "file": "https://cdn.eso.org/images/screen/eso9520a.jpg",
+      "kind": "processed",
+      "caption": "1995년 8월의 적외선 관측에 색을 입혔어요. 밝은 중심 둘레는 몸통에서 나온 먼지구름이에요.",
+      "credit": "ESO",
+      "sourceUrl": "https://www.eso.org/public/images/eso9520a/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso9520a.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "원본에서 제공한 화면용 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-02",
+      "alt": "색을 입힌 혜성의 밝은 중심 주위에 둥근 빛무리가 퍼져 있다."
+    },
+    {
+      "file": "https://cdn.eso.org/images/screen/eso9627a.jpg",
+      "kind": "processed",
+      "caption": "중심의 고른 빛을 줄여 먼지 분출 무늬를 드러낸 처리 영상이에요. 눈으로 본 색과 달라요.",
+      "credit": "ESO",
+      "sourceUrl": "https://www.eso.org/public/images/eso9627a/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso9627a.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "원본에서 제공한 화면용 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-02",
+      "alt": "색을 입힌 혜성 머리에서 한쪽으로 휘는 밝은 먼지 무늬가 보인다."
+    }
+  ],
+  "hyakutake": [
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/opo9614b.jpg",
+      "kind": "processed",
+      "caption": "허블이 가까이 본 머리 주변 먼지. 사진 전체 폭 약 3,340km는 얼음 몸통의 크기가 아니에요.",
+      "credit": "H. A. Weaver (Applied Research Corp.), HST Comet Hyakutake Observing Team, and NASA/ESA",
+      "sourceUrl": "https://esahubble.org/images/opo9614b/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/opo9614b.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "원본에서 제공한 화면용 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-02",
+      "alt": "밝은 혜성 머리 주변에 흐릿한 먼지가 퍼지고 왼쪽 위에는 작은 빛무늬가 보인다."
+    },
+    {
+      "file": "https://cdn.eso.org/images/screen/hyakutake-schmidt.jpg",
+      "kind": "processed",
+      "caption": "칠레 라 시야의 ESO 슈미트 망원경으로 찍은 또 다른 관측이에요.",
+      "credit": "ESO",
+      "sourceUrl": "https://www.eso.org/public/images/hyakutake-schmidt/",
+      "originalUrl": "https://cdn.eso.org/images/screen/hyakutake-schmidt.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "원본에서 제공한 화면용 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-02",
+      "alt": "어두운 하늘에서 혜성의 밝은 중심과 퍼지는 꼬리가 보인다."
+    }
+  ],
+  "neowise": [
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/heic2015a.jpg",
+      "kind": "processed",
+      "caption": "2020년 8월 8일 허블이 본 머리. 양쪽으로 나온 먼지와 가스에 색을 입혀 보여 줘요.",
+      "credit": "NASA, ESA, Q. Zhang (California Institute of Technology), A. Pagan (STScI)",
+      "sourceUrl": "https://esahubble.org/images/heic2015a/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/heic2015a.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "원본에서 제공한 화면용 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-02",
+      "alt": "푸른 배경에서 혜성의 밝은 중심 양옆으로 흐릿한 먼지 구조가 펼쳐진다."
+    },
+    {
+      "file": "https://photojournal.jpl.nasa.gov/jpeg/PIA23792.jpg",
+      "kind": "processed",
+      "caption": "2020년 3월 27일 적외선 발견 사진. 빨간 점들은 시간차로 찍힌 같은 혜성이에요.",
+      "credit": "NASA/JPL-Caltech",
+      "sourceUrl": "https://science.nasa.gov/photojournal/comet-neowise-discovery-images/",
+      "originalUrl": "https://photojournal.jpl.nasa.gov/jpeg/PIA23792.jpg",
+      "license": "JPL image use policy",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "원본에서 제공한 화면용 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-02",
+      "alt": "별 배경 위에 같은 혜성의 위치가 흐릿한 빨간 점 여러 개로 이어진다."
+    }
+  ],
+  "siding-spring": [
+    {
+      "file": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia18/pia18618/PIA18618.jpg",
+      "kind": "processed",
+      "caption": "화성 궤도선 MRO가 2014년 10월 19일 찍은 두 관측. 위아래는 같은 자료의 밝기 처리를 달리한 모습이에요.",
+      "credit": "NASA/JPL-Caltech/University of Arizona",
+      "sourceUrl": "https://science.nasa.gov/photojournal/first-resolved-image-of-a-long-period-comets-nucleus/",
+      "originalUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia18/pia18618/PIA18618.jpg",
+      "license": "JPL image use policy",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "원본에서 제공한 화면용 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-02",
+      "alt": "네 칸 영상에서 작은 밝은 혜성 중심과 그 주변의 희미한 먼지구름을 비교한다."
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/opo1445a.jpg",
+      "kind": "illustration",
+      "caption": "화성과 혜성을 각각 찍은 허블 자료와 지상 별 배경을 합친 설명 그림이에요. 한 장에 함께 찍힌 사진은 아니에요.",
+      "credit": "NASA, J.-Y. Li (Planetary Science Institute), C.M. Lisse (JHU/APL), and the Hubble Heritage Team (STScI/AURA)",
+      "sourceUrl": "https://esahubble.org/images/opo1445a/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/opo1445a.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "원본에서 제공한 화면용 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-02",
+      "alt": "별 배경 위에 둥근 화성과 밝은 머리 및 꼬리가 있는 혜성을 함께 배치한 합성 그림이다."
+    }
+  ],
+  "ison": [
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/potw1342a.jpg",
+      "kind": "processed",
+      "caption": "2013년 10월 9일 허블 관측이에요. 머리와 꼬리 색은 여러 필터로 얻은 빛을 합쳐 표현했어요.",
+      "credit": "NASA, ESA, and the Hubble Heritage Team (STScI/AURA)",
+      "sourceUrl": "https://esahubble.org/images/potw1342a/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/potw1342a.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "원본에서 제공한 화면용 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-02",
+      "alt": "혜성의 밝은 머리 뒤로 긴 꼬리가 이어지며 주변에 별빛이 보인다."
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/opo1347a.jpg",
+      "kind": "processed",
+      "caption": "2013년 11월 2일 허블 관측. 파란빛과 붉은빛 필터 사진을 합쳐 머리와 꼬리를 비교해요.",
+      "credit": "NASA, ESA, and the Hubble Heritage Team (STScI/AURA)",
+      "sourceUrl": "https://esahubble.org/images/opo1347a/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/opo1347a.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "원본에서 제공한 화면용 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-02",
+      "alt": "푸른빛의 둥근 혜성 머리에서 붉은 기운의 꼬리가 길게 퍼져 나간다."
+    }
+  ],
+  "bernardinelli-bernstein": [
+    {
+      "file": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Comet_Bernardinelli-Bernstein_annotated_-_noirlab2119b.jpg",
+      "kind": "processed",
+      "caption": "2017년 10월 DES 발견 자료를 합친 관측. 표시된 작은 빛이 혜성이며 몸통 표면은 보이지 않아요.",
+      "credit": "Dark Energy Survey/DOE/FNAL/DECam/CTIO/NOIRLab/NSF/AURA/P. Bernardinelli & G. Bernstein (UPenn)/DESI Legacy Imaging Surveys; Acknowledgments: T.A. Rector (University of Alaska Anchorage/NSF’s NOIRLab), M. Zamani (NSF’s NOIRLab) & J. Miller (NSF’s NOIRLab)",
+      "sourceUrl": "https://noirlab.edu/public/images/noirlab2119b/",
+      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Comet_Bernardinelli-Bernstein_annotated_-_noirlab2119b.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "원본에서 제공한 화면용 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-02",
+      "alt": "많은 별과 은하 사이의 작은 혜성 빛에 위치 표시가 있다."
+    },
+    {
+      "file": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Illustration_of_Comet_Bernardinelli-Bernstein.jpg/1280px-Illustration_of_Comet_Bernardinelli-Bernstein.jpg",
+      "kind": "illustration",
+      "caption": "먼 태양계에서 혜성이 어떤 모습일지 그린 상상도예요. 울퉁불퉁한 표면 모양을 직접 관측한 사진은 아니에요.",
+      "credit": "NOIRLab/NSF/AURA/J. da Silva (Spaceengine)",
+      "sourceUrl": "https://noirlab.edu/public/images/noirlab2119a/",
+      "originalUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Illustration_of_Comet_Bernardinelli-Bernstein.jpg/1280px-Illustration_of_Comet_Bernardinelli-Bernstein.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "원본에서 제공한 화면용 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-02",
+      "alt": "울퉁불퉁한 어두운 혜성 몸통과 주변으로 퍼지는 빛무리를 그린 상상도다."
+    }
   ]
 }

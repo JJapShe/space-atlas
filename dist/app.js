@@ -209,13 +209,14 @@ function searchKey(value) {
 function searchTerms(item) {
   const category = categories.get(item.category);
   const region = regions.get(item.region);
-  return [item.name, item.en, ...(item.aliases || []), category?.name, ...(category?.aliases || []), region?.name].map(searchKey);
+  const relatedRegions = [...regions.values()].filter(entry => entry.relatedObjects?.includes(item.id));
+  return [item.name, item.en, ...(item.aliases || []), category?.name, ...(category?.aliases || []), region?.name, ...relatedRegions.map(entry => entry.name)].map(searchKey);
 }
 
 function regionContains(region, item) {
   if (!region) return true;
   if (region.id === 'outside-solar') return !['artificial-satellite', 'spacecraft', 'space-mission', 'constellation'].includes(item.category) && !solarMember(item);
-  if (item.region === region.id || region.objects?.includes(item.id)) return true;
+  if (item.region === region.id || region.objects?.includes(item.id) || region.relatedObjects?.includes(item.id)) return true;
   if (/^(solar|solar-system)$/.test(region.id)) return solarMember(item);
   return false;
 }
@@ -240,6 +241,7 @@ function catalogView(current) {
       <nav class="filter-chips" aria-label="도감 분류">${filters}</nav>
       <div class="results-bar"><p>${rawQuery ? `<strong>‘${escapeHTML(rawQuery)}’</strong> 검색 · ` : ''}<strong>${matches.length + matchingPhenomena.length}</strong>개 항목${rawQuery ? ` <a href="${escapeHTML(catalogHash('', selectedRegion, category?.id))}">검색 지우기</a>` : ''}</p>
       <label for="region-filter">지역 <select id="region-filter"><option value="">모든 지역</option>${regionFilters.map(entry => `<option value="${escapeHTML(entry.id)}"${selectedRegion === entry.id ? ' selected' : ''}>${escapeHTML(entry.name)}</option>`).join('')}</select></label></div>
+      ${region?.relatedSummary ? `<p>${escapeHTML(region.relatedSummary)}</p>` : ''}
       ${matches.length || !matchingPhenomena.length ? cardGrid(matches, '찾는 항목이 없어요. 다른 이름이나 종류로 찾아봐요.') : ''}
     </section>
     ${matchingPhenomena.length ? `<section class="linked-section"><h2>밤하늘과 현상</h2><div class="relation-list">${matchingPhenomena.map(item => `<a href="#phenomenon/${escapeHTML(item.id)}">${escapeHTML(item.name)} <span aria-hidden="true">↗</span></a>`).join('')}</div></section>` : ''}`;
@@ -336,7 +338,8 @@ function linksFor(id) {
 }
 
 function relationList(id) {
-  const links = linksFor(id);
+  const relatedRegions = [...regions.values()].filter(entry => entry.relatedObjects?.includes(id));
+  const links = [...linksFor(id), ...relatedRegions.map(entry => ({ type: 'region', entry, label: '관련된 지역' }))];
   if (!links.length) return '';
   return `<section class="linked-section" aria-label="함께 둘러볼 항목"><h2>함께 둘러봐요</h2><div class="relation-list">${links.map(({ entry, type, label }) => `<a href="#${type}/${escapeHTML(entry.id)}"><span><small>${escapeHTML(label)}</small><strong>${escapeHTML(entry.name)}</strong></span><span aria-hidden="true">↗</span></a>`).join('')}</div></section>`;
 }
@@ -388,9 +391,10 @@ function objectView(item) {
 function groupView(item, type) {
   if (!item) return missingPage();
   const items = [...catalog.values()].filter(entry => (item.objects || []).includes(entry.id) || (type === 'region' && entry.region === item.id));
+  const relatedItems = (item.relatedObjects || []).map(id => catalog.get(id)).filter(Boolean);
   const facts = coreFacts(item);
   return `<nav class="breadcrumbs" aria-label="현재 위치"><a href="${type === 'region' && !/밖|외계|은하/.test(item.name) ? '#solar' : '#catalog'}">${type === 'region' && !/밖|외계|은하/.test(item.name) ? '태양계 탐험' : '우주 도감'}</a></nav><section class="page-intro"><h1>${escapeHTML(item.name)}</h1><p>${escapeHTML(item.intro || item.summary)}</p></section>
-    ${item.prompt ? `<section class="observation-note"><h2>생각해 봐요</h2><p>${escapeHTML(item.prompt)}</p></section>` : ''}${facts ? `<dl class="core-facts">${facts}</dl>` : ''}${factList(item, '더 알아보기')}${relationList(item.id)}${items.length ? `<section class="linked-section"><h2>이곳에서 만나는 항목</h2>${cardGrid(items)}</section>` : ''}${citations(item)}`;
+    ${item.prompt ? `<section class="observation-note"><h2>생각해 봐요</h2><p>${escapeHTML(item.prompt)}</p></section>` : ''}${facts ? `<dl class="core-facts">${facts}</dl>` : ''}${factList(item, '더 알아보기')}${relationList(item.id)}${items.length ? `<section class="linked-section"><h2>이곳에서 만나는 항목</h2>${cardGrid(items)}</section>` : ''}${relatedItems.length ? `<section class="linked-section"><h2>이곳과 관련된 천체</h2><p>${escapeHTML(item.relatedSummary)}</p>${cardGrid(relatedItems)}</section>` : ''}${citations(item)}`;
 }
 
 function favorites() {
