@@ -1,0 +1,635 @@
+{
+  "objects": [
+    {
+      "id": "centaurus-a",
+      "name": "센타우루스자리 A 은하",
+      "en": "Centaurus A",
+      "aliases": [
+        "센타우루스 A",
+        "센타우루스자리 A",
+        "NGC 5128",
+        "Cen A"
+      ],
+      "category": "galaxy",
+      "intro": "밝은 별빛 한가운데를 어두운 먼지 띠가 가로질러요. 여러 종류의 빛으로 보면 중심에서 뻗어 나오는 물질도 찾을 수 있어요.",
+      "prompt": "밝은 은하를 가로지르는 어두운 먼지 띠를 찾아볼까요?",
+      "facts": [
+        {
+          "label": "어떤 은하일까요?",
+          "value": "먼지 띠가 두드러진 타원은하예요.",
+          "source": "dec26-gal-heic1415a"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 1,300만 광년",
+          "source": "dec26-gal-eso0903a",
+          "estimated": true
+        },
+        {
+          "label": "먼지 뒤는 어떻게 볼까요?",
+          "value": "근적외선을 관측하면 가시광선에서 먼지에 가린 부분도 살펴볼 수 있어요.",
+          "source": "dec26-gal-heic1110a",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec26-gal-heic1110a",
+        "dec26-gal-heic1415a",
+        "dec26-gal-eso0903a"
+      ]
+    },
+    {
+      "id": "sculptor-galaxy",
+      "name": "NGC 253",
+      "en": "Sculptor Galaxy",
+      "aliases": [
+        "조각가자리 은하",
+        "Sculptor Galaxy",
+        "NGC253"
+      ],
+      "category": "galaxy",
+      "intro": "비스듬히 누운 모습으로 보이는 은하예요. 먼지가 많은 나선팔에서 새 별들이 활발하게 태어나요.",
+      "prompt": "은하의 길쭉한 몸을 따라 밝은 곳과 어두운 곳을 찾아볼까요?",
+      "facts": [
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 1,100만 광년",
+          "source": "dec26-gal-eso1152a",
+          "estimated": true
+        },
+        {
+          "label": "어떤 은하일까요?",
+          "value": "별이 활발히 태어나는 나선은하예요.",
+          "source": "dec26-gal-eso1025a"
+        },
+        {
+          "label": "적외선으로 보면",
+          "value": "먼지 구름에 가려졌던 비교적 차가운 붉은 별들이 드러나요.",
+          "source": "dec26-gal-eso1025a",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec26-gal-eso1152a",
+        "dec26-gal-eso1025a",
+        "dec26-gal-eso0902a"
+      ]
+    },
+    {
+      "id": "messier-82",
+      "name": "시가은하",
+      "en": "Messier 82",
+      "aliases": [
+        "M82",
+        "M 82",
+        "메시에 82",
+        "NGC 3034",
+        "Cigar Galaxy"
+      ],
+      "category": "galaxy",
+      "intro": "옆에서 비스듬히 보아 길쭉하게 보이는 은하예요. 별들이 아주 활발하게 태어나고 가스와 먼지가 은하 위아래로 퍼져요.",
+      "prompt": "은하의 밝은 몸에서 위아래로 뻗은 물질을 찾아볼까요?",
+      "facts": [
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 1,200만 광년",
+          "source": "dec26-gal-potw2537a",
+          "estimated": true
+        },
+        {
+          "label": "어떤 은하일까요?",
+          "value": "별이 활발하게 태어나는 폭발적 별 탄생 은하예요.",
+          "source": "dec26-gal-potw2537a"
+        },
+        {
+          "label": "새 별이 태어나는 빠르기",
+          "value": "공개 자료에서는 우리 은하보다 약 10배 빠르다고 설명해요.",
+          "source": "dec26-gal-potw2537a",
+          "detail": true,
+          "estimated": true
+        }
+      ],
+      "sources": [
+        "dec26-gal-weic2612a",
+        "dec26-gal-potw2537a",
+        "dec26-gal-weic2410c",
+        "dec26-gal-m82-encounter"
+      ]
+    },
+    {
+      "id": "pinwheel-galaxy",
+      "name": "바람개비은하",
+      "en": "Pinwheel Galaxy",
+      "aliases": [
+        "M101",
+        "M 101",
+        "메시에 101",
+        "Messier 101",
+        "NGC 5457"
+      ],
+      "category": "galaxy",
+      "intro": "커다란 나선팔이 바람개비 날개처럼 펼쳐져 있어요. 다른 종류의 빛으로 보면 별빛과 먼지, 뜨거운 가스가 서로 다르게 드러나요.",
+      "prompt": "은하의 가운데에서 바깥으로 휘어진 나선팔을 따라가 볼까요?",
+      "facts": [
+        {
+          "label": "어떤 은하일까요?",
+          "value": "넓게 펼쳐진 나선팔이 보이는 나선은하예요.",
+          "source": "dec26-gal-heic0602a"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 2,300만 광년",
+          "source": "dec26-gal-heic0602a",
+          "estimated": true
+        },
+        {
+          "label": "엑스선으로 알아보는 것",
+          "value": "아주 뜨거운 가스와 초신성의 잔해, 블랙홀 주변의 물질 같은 강한 에너지의 흔적을 연구해요.",
+          "source": "dec26-gal-opo0907i",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec26-gal-heic0602a",
+        "dec26-gal-opo0907g",
+        "dec26-gal-opo0907i"
+      ]
+    },
+    {
+      "id": "messier-87",
+      "name": "M87 은하",
+      "en": "Messier 87",
+      "aliases": [
+        "M87",
+        "M 87",
+        "메시에 87",
+        "NGC 4486",
+        "Virgo A"
+      ],
+      "category": "galaxy",
+      "intro": "수많은 별이 둥글고 흐릿한 빛덩어리처럼 모여 있어요. 한가운데의 블랙홀 주변에서는 가느다란 물질 줄기가 멀리 뻗어 나와요.",
+      "prompt": "밝은 중심에서 한쪽으로 뻗는 가느다란 줄기를 찾아볼까요?",
+      "facts": [
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 5,300만 광년",
+          "source": "dec26-gal-heic2411b",
+          "estimated": true
+        },
+        {
+          "label": "중심의 블랙홀",
+          "value": "전파 관측으로 그림자를 촬영한 M87*가 있어요.",
+          "source": "dec26-gal-eso1907a"
+        },
+        {
+          "label": "물질 줄기의 길이",
+          "value": "허블 사진에 보이는 줄기는 약 3,000광년에 걸쳐 뻗어 있어요.",
+          "source": "dec26-gal-heic2411b",
+          "detail": true,
+          "estimated": true
+        }
+      ],
+      "sources": [
+        "dec26-gal-heic2411b",
+        "dec26-gal-opo9423a",
+        "dec26-gal-eso1907a"
+      ]
+    },
+    {
+      "id": "cartwheel-galaxy",
+      "name": "수레바퀴은하",
+      "en": "Cartwheel Galaxy",
+      "aliases": [
+        "카트휠 은하",
+        "Cartwheel",
+        "ESO 350-40"
+      ],
+      "category": "galaxy",
+      "intro": "고리와 바퀴살을 가진 수레바퀴처럼 보이는 은하예요. 오래전 다른 은하가 지나가며 부딪쳐 지금 같은 무늬가 생겼어요.",
+      "prompt": "은하의 안쪽 고리와 바깥 고리를 따로 찾아볼까요?",
+      "facts": [
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 5억 광년",
+          "source": "dec26-gal-weic2211b",
+          "estimated": true
+        },
+        {
+          "label": "눈에 띄는 모양",
+          "value": "밝은 안쪽 고리와 별이 태어나는 바깥 고리가 있어요.",
+          "source": "dec26-gal-weic2211a"
+        },
+        {
+          "label": "충돌이 일어난 때",
+          "value": "웹의 공개 자료는 약 4억 년 전의 충돌로 이런 모습이 되었다고 설명해요.",
+          "source": "dec26-gal-weic2211a",
+          "detail": true,
+          "estimated": true
+        }
+      ],
+      "sources": [
+        "dec26-gal-weic2211a",
+        "dec26-gal-weic2211b",
+        "dec26-gal-opo9502b"
+      ]
+    },
+    {
+      "id": "antennae-galaxies",
+      "name": "더듬이 은하",
+      "en": "Antennae Galaxies",
+      "aliases": [
+        "안테나은하",
+        "Antennae",
+        "NGC 4038",
+        "NGC 4039",
+        "NGC 4038/4039"
+      ],
+      "category": "galaxy",
+      "intro": "두 은하가 서로 만나며 별과 가스가 뒤엉켜 있어요. 길게 늘어진 꼬리가 곤충의 더듬이 같아 이런 이름을 얻었어요.",
+      "prompt": "겹쳐 보이는 두 은하의 밝은 중심들을 찾아볼까요?",
+      "facts": [
+        {
+          "label": "몇 개의 은하일까요?",
+          "value": "NGC 4038과 NGC 4039 두 은하가 서로 영향을 주며 합쳐지는 중이에요.",
+          "source": "dec26-gal-potw1345a"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 6,500만 광년",
+          "source": "dec26-gal-potw1345a",
+          "estimated": true
+        },
+        {
+          "label": "차가운 가스를 찾는 방법",
+          "value": "ALMA는 눈에 보이는 빛보다 긴 파장을 관측해 새 별의 재료가 되는 차가운 가스 구름을 찾아요.",
+          "source": "dec26-gal-eso1137b",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec26-gal-potw1345a",
+        "dec26-gal-eso0209a",
+        "dec26-gal-eso1137b"
+      ]
+    },
+    {
+      "id": "ngc-1512",
+      "name": "NGC 1512",
+      "en": "NGC 1512",
+      "aliases": [
+        "NGC1512"
+      ],
+      "category": "galaxy",
+      "intro": "은하 가운데에 막대 모양의 별무리가 있고 그 주위에 고리가 보여요. 곁의 작은 NGC 1510과 중력으로 서로 영향을 주고받고 있어요.",
+      "prompt": "은하의 밝은 중심 둘레를 감싼 고리를 찾아볼까요?",
+      "facts": [
+        {
+          "label": "어떤 은하일까요?",
+          "value": "가운데에 막대 모양이 있는 막대나선은하예요.",
+          "source": "dec26-gal-heic1712a"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 3,000만 광년",
+          "source": "dec26-gal-heic1712a",
+          "estimated": true
+        },
+        {
+          "label": "여러 빛으로 보는 까닭",
+          "value": "자외선부터 근적외선까지 비교하면 중심 고리 안 어린 성단들의 특징을 더 잘 알 수 있어요.",
+          "source": "dec26-gal-heic0106a",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec26-gal-heic1712a",
+        "dec26-gal-heic1712b",
+        "dec26-gal-heic0106a"
+      ]
+    },
+    {
+      "id": "ngc-300",
+      "name": "NGC 300",
+      "en": "NGC 300",
+      "aliases": [
+        "NGC300",
+        "Caldwell 70",
+        "콜드웰 70"
+      ],
+      "category": "galaxy",
+      "intro": "푸른 나선팔이 부드럽게 펼쳐진 가까운 은하예요. 망원경으로 자세히 보면 은하 안의 별들을 작은 점처럼 나누어 볼 수 있어요.",
+      "prompt": "푸른 나선팔과 그 사이의 어두운 먼지를 찾아볼까요?",
+      "facts": [
+        {
+          "label": "어떤 은하일까요?",
+          "value": "나선팔을 가진 나선은하예요.",
+          "source": "dec26-gal-eso1037a"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 600만 광년",
+          "source": "dec26-gal-eso1037a",
+          "estimated": true
+        },
+        {
+          "label": "오래 모은 빛",
+          "value": "대표 사진은 여러 해에 걸쳐 약 50시간 동안 모은 관측을 합쳐 만들었어요.",
+          "source": "dec26-gal-eso1037a",
+          "detail": true,
+          "estimated": true
+        }
+      ],
+      "sources": [
+        "dec26-gal-eso1037a",
+        "dec26-gal-heic0819c",
+        "dec26-gal-eso0221a"
+      ]
+    },
+    {
+      "id": "small-magellanic-cloud",
+      "name": "소마젤란은하",
+      "en": "Small Magellanic Cloud",
+      "aliases": [
+        "소마젤란 은하",
+        "SMC",
+        "NGC 292"
+      ],
+      "category": "galaxy",
+      "intro": "우리 은하 가까이에 있는 작은 은하예요. 별들이 불규칙한 모양으로 모여 있고 안쪽에는 새 별이 태어나는 구름도 있어요.",
+      "prompt": "적외선 사진과 가시광선 사진에서 별들이 어떻게 다르게 보이는지 찾아볼까요?",
+      "facts": [
+        {
+          "label": "어떤 은하일까요?",
+          "value": "뚜렷한 나선팔이 없는 작은 불규칙은하예요.",
+          "source": "dec26-gal-eso1714a"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 20만 광년",
+          "source": "dec26-gal-eso1714a",
+          "estimated": true
+        },
+        {
+          "label": "우리 은하와의 관계",
+          "value": "우리 은하 주위를 도는 위성은하 가운데 하나예요.",
+          "source": "dec26-gal-smc-satellite",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec26-gal-eso1714a",
+        "dec26-gal-heic0514c",
+        "dec26-gal-weic2301d",
+        "dec26-gal-smc-satellite"
+      ]
+    },
+    {
+      "id": "ngc-1569",
+      "name": "NGC 1569",
+      "en": "NGC 1569",
+      "aliases": [
+        "NGC1569"
+      ],
+      "category": "galaxy",
+      "intro": "작은 몸 안에서 많은 별을 만들어 온 은하예요. 큰 별들의 바람과 폭발이 가스를 밀어내어 거품과 실 같은 무늬를 만들어요.",
+      "prompt": "밝은 별무리 사이로 부푼 가스 거품을 찾아볼까요?",
+      "facts": [
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 1,100만 광년",
+          "source": "dec26-gal-opo0838a",
+          "estimated": true
+        },
+        {
+          "label": "어떤 은하일까요?",
+          "value": "별이 활발하게 태어나는 작은 불규칙은하예요.",
+          "source": "dec26-gal-heic0402a"
+        },
+        {
+          "label": "중심의 큰 성단들",
+          "value": "중심에는 세 개의 매우 큰 성단이 있어요. 그중 두 개는 가까이 겹쳐 하나처럼 보일 수 있어요.",
+          "source": "dec26-gal-potw1626a",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec26-gal-opo0838a",
+        "dec26-gal-potw1626a",
+        "dec26-gal-heic0402a"
+      ]
+    },
+    {
+      "id": "ngc-6822",
+      "name": "NGC 6822",
+      "en": "Barnard's Galaxy",
+      "aliases": [
+        "바너드 은하",
+        "버나드 은하",
+        "NGC6822",
+        "Barnard Galaxy"
+      ],
+      "category": "galaxy",
+      "intro": "많은 별 사이로 가스와 먼지가 얼룩얼룩 퍼진 은하예요. 웹 망원경은 서로 다른 적외선으로 별과 먼지를 따로 살펴보았어요.",
+      "prompt": "별들이 잘 드러난 사진과 먼지 구름이 밝게 보이는 사진을 비교해 볼까요?",
+      "facts": [
+        {
+          "label": "어떤 은하일까요?",
+          "value": "뚜렷한 나선팔이 없는 불규칙은하예요.",
+          "source": "dec26-gal-potm2307a"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 150만 광년",
+          "source": "dec26-gal-potm2307a",
+          "estimated": true
+        },
+        {
+          "label": "서로 다른 적외선",
+          "value": "NIRCam은 많은 별을, MIRI는 은하에 퍼진 먼지를 살펴보는 데 도움이 돼요.",
+          "source": "dec26-gal-potm2307a",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec26-gal-potm2309a",
+        "dec26-gal-potm2307a",
+        "dec26-gal-potm2307b"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "messier-87",
+      "to": "m87-star",
+      "forward": "이 은하 중심의 블랙홀",
+      "reverse": "이 블랙홀이 있는 은하"
+    },
+    {
+      "from": "messier-81",
+      "to": "messier-82",
+      "forward": "중력으로 영향을 주고받는 이웃 은하",
+      "reverse": "중력으로 영향을 주고받는 이웃 은하"
+    },
+    {
+      "from": "milky-way",
+      "to": "small-magellanic-cloud",
+      "forward": "우리 은하를 도는 위성은하",
+      "reverse": "이 위성은하가 도는 큰 은하"
+    }
+  ],
+  "sources": {
+    "dec26-gal-heic1110a": {
+      "name": "ESA/Hubble — heic1110a",
+      "url": "https://esahubble.org/images/heic1110a/"
+    },
+    "dec26-gal-heic1415a": {
+      "name": "ESA/Hubble — heic1415a",
+      "url": "https://esahubble.org/images/heic1415a/"
+    },
+    "dec26-gal-eso0903a": {
+      "name": "ESO — eso0903a",
+      "url": "https://www.eso.org/public/images/eso0903a/"
+    },
+    "dec26-gal-eso1152a": {
+      "name": "ESO — eso1152a",
+      "url": "https://www.eso.org/public/images/eso1152a/"
+    },
+    "dec26-gal-eso1025a": {
+      "name": "ESO — eso1025a",
+      "url": "https://www.eso.org/public/images/eso1025a/"
+    },
+    "dec26-gal-eso0902a": {
+      "name": "ESO — eso0902a",
+      "url": "https://www.eso.org/public/images/eso0902a/"
+    },
+    "dec26-gal-weic2612a": {
+      "name": "ESA/Webb — weic2612a",
+      "url": "https://esawebb.org/images/weic2612a/"
+    },
+    "dec26-gal-potw2537a": {
+      "name": "ESA/Hubble — potw2537a",
+      "url": "https://esahubble.org/images/potw2537a/"
+    },
+    "dec26-gal-weic2410c": {
+      "name": "ESA/Webb — weic2410c",
+      "url": "https://esawebb.org/images/weic2410c/"
+    },
+    "dec26-gal-heic0602a": {
+      "name": "ESA/Hubble — heic0602a",
+      "url": "https://esahubble.org/images/heic0602a/"
+    },
+    "dec26-gal-opo0907g": {
+      "name": "ESA/Hubble — opo0907g",
+      "url": "https://esahubble.org/images/opo0907g/"
+    },
+    "dec26-gal-opo0907i": {
+      "name": "ESA/Hubble — opo0907i",
+      "url": "https://esahubble.org/images/opo0907i/"
+    },
+    "dec26-gal-heic2411b": {
+      "name": "ESA/Hubble — heic2411b",
+      "url": "https://esahubble.org/images/heic2411b/"
+    },
+    "dec26-gal-opo9423a": {
+      "name": "ESA/Hubble — opo9423a",
+      "url": "https://esahubble.org/images/opo9423a/"
+    },
+    "dec26-gal-eso1907a": {
+      "name": "ESO — eso1907a",
+      "url": "https://www.eso.org/public/images/eso1907a/"
+    },
+    "dec26-gal-weic2211a": {
+      "name": "ESA/Webb — weic2211a",
+      "url": "https://esawebb.org/images/weic2211a/"
+    },
+    "dec26-gal-weic2211b": {
+      "name": "ESA/Webb — weic2211b",
+      "url": "https://esawebb.org/images/weic2211b/"
+    },
+    "dec26-gal-opo9502b": {
+      "name": "ESA/Hubble — opo9502b",
+      "url": "https://esahubble.org/images/opo9502b/"
+    },
+    "dec26-gal-potw1345a": {
+      "name": "ESA/Hubble — potw1345a",
+      "url": "https://esahubble.org/images/potw1345a/"
+    },
+    "dec26-gal-eso0209a": {
+      "name": "ESO — eso0209a",
+      "url": "https://www.eso.org/public/images/eso0209a/"
+    },
+    "dec26-gal-eso1137b": {
+      "name": "ESO — eso1137b",
+      "url": "https://www.eso.org/public/images/eso1137b/"
+    },
+    "dec26-gal-heic1712a": {
+      "name": "ESA/Hubble — heic1712a",
+      "url": "https://esahubble.org/images/heic1712a/"
+    },
+    "dec26-gal-heic1712b": {
+      "name": "ESA/Hubble — heic1712b",
+      "url": "https://esahubble.org/images/heic1712b/"
+    },
+    "dec26-gal-heic0106a": {
+      "name": "ESA/Hubble — heic0106a",
+      "url": "https://esahubble.org/images/heic0106a/"
+    },
+    "dec26-gal-eso1037a": {
+      "name": "ESO — eso1037a",
+      "url": "https://www.eso.org/public/images/eso1037a/"
+    },
+    "dec26-gal-heic0819c": {
+      "name": "ESA/Hubble — heic0819c",
+      "url": "https://esahubble.org/images/heic0819c/"
+    },
+    "dec26-gal-eso0221a": {
+      "name": "ESO — eso0221a",
+      "url": "https://www.eso.org/public/images/eso0221a/"
+    },
+    "dec26-gal-eso1714a": {
+      "name": "ESO — eso1714a",
+      "url": "https://www.eso.org/public/images/eso1714a/"
+    },
+    "dec26-gal-heic0514c": {
+      "name": "ESA/Hubble — heic0514c",
+      "url": "https://esahubble.org/images/heic0514c/"
+    },
+    "dec26-gal-weic2301d": {
+      "name": "ESA/Webb — weic2301d",
+      "url": "https://esawebb.org/images/weic2301d/"
+    },
+    "dec26-gal-opo0838a": {
+      "name": "ESA/Hubble — opo0838a",
+      "url": "https://esahubble.org/images/opo0838a/"
+    },
+    "dec26-gal-potw1626a": {
+      "name": "ESA/Hubble — potw1626a",
+      "url": "https://esahubble.org/images/potw1626a/"
+    },
+    "dec26-gal-heic0402a": {
+      "name": "ESA/Hubble — heic0402a",
+      "url": "https://esahubble.org/images/heic0402a/"
+    },
+    "dec26-gal-potm2309a": {
+      "name": "ESA/Webb — potm2309a",
+      "url": "https://esawebb.org/images/potm2309a/"
+    },
+    "dec26-gal-potm2307a": {
+      "name": "ESA/Webb — potm2307a",
+      "url": "https://esawebb.org/images/potm2307a/"
+    },
+    "dec26-gal-potm2307b": {
+      "name": "ESA/Webb — potm2307b",
+      "url": "https://esawebb.org/images/potm2307b/"
+    },
+    "dec26-gal-m82-encounter": {
+      "name": "ESA/Hubble — M82의 초신성 및 M81과의 상호작용",
+      "url": "https://esahubble.org/images/opo1742a/"
+    },
+    "dec26-gal-smc-satellite": {
+      "name": "NASA — 소마젤란은하의 위성은하 관계와 NGC 346",
+      "url": "https://science.nasa.gov/missions/hubble/hubble-captures-unique-ultraviolet-view-of-a-spectacular-star-cluster/"
+    }
+  }
+}
+

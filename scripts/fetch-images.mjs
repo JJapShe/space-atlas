@@ -76,7 +76,7 @@ async function prepareManifest(manifest, records, usedFiles, downloaded) {
   let failCount = 0;
   for (const { id, basename, image } of remote) {
     try {
-      if (!idPattern.test(id) || !['photo', 'processed', 'illustration'].includes(image.kind)
+      if (!idPattern.test(id) || !['photo', 'processed', 'illustration', 'diagram'].includes(image.kind)
         || !['sourceUrl', 'originalUrl', 'licenseUrl'].every(field => secureUrl(image[field]))
         || !['credit', 'license', 'checkedAt'].every(field => image[field]?.trim())) {
         throw new Error('이미지 ID와 출처·이용 조건을 확인하세요.');

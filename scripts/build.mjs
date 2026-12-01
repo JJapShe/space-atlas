@@ -8,7 +8,7 @@ const content = join(root, 'content');
 const dist = join(root, 'dist');
 const slug = /^[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const workerMarker = /^const CACHE_VERSION = '(?:development|[a-f0-9]{16})';$/m;
-const imageKinds = new Set(['photo', 'processed', 'illustration', 'ai-illustration']);
+const imageKinds = new Set(['photo', 'processed', 'illustration', 'diagram', 'ai-illustration']);
 const localImage = /^assets\/objects\/[a-z0-9][a-z0-9_-]*\.(?:webp|jpe?g|png|avif)$/;
 
 function check(condition, context, message) {

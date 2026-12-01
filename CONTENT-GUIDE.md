@@ -45,7 +45,7 @@
 ## 5. 사진을 확인해 등록한다
 
 1. **실제 관측·촬영 → 기관 상상도 → AI 상상도** 순으로 후보를 찾는다. 소속 기관 홈페이지에 있다는 이유만으로 재배포가 허용된다고 가정하지 않는다. 원본 페이지에서 정확한 대상, 크레딧, 라이선스·예외, 수정 조건을 확인한다. [NASA 지침](https://www.nasa.gov/nasa-brand-center/images-and-media/) · [JPL 지침](https://www.jpl.nasa.gov/jpl-image-use-policy/) · [ESO 지침](https://www.eso.org/public/copyright/) · [ESA/Webb 지침](https://esawebb.org/copyright/)
-2. 관측 파장, 합성, 색 변환, 크롭, 크기 조절을 구분한다. `photo`는 일반 촬영, `processed`는 관측 합성·가공, `illustration`은 상상도, `ai-illustration`은 AI 상상도다. 카드의 캡션에 아이가 이해할 짧은 설명을 넣는다. 천체가 함께 찍혔으면 어느 부분이 어떤 천체인지 적는다. 검은 그림자를 블랙홀 표면이라고 설명하지 않는다.
+2. 관측 파장, 합성, 색 변환, 크롭, 크기 조절을 구분한다. `photo`는 일반 촬영, `processed`는 관측 합성·가공, `illustration`은 상상도, `diagram`은 검증된 위치도·관측 그래프·설명 도식, `ai-illustration`은 AI 상상도다. `diagram`에도 원문·크레딧·이용 조건을 등록하고 실제 관측 사진과 구분하는 캡션을 쓴다. 카드의 캡션에 아이가 이해할 짧은 설명을 넣는다. 천체가 함께 찍혔으면 어느 부분이 어떤 천체인지 적는다. 검은 그림자를 블랙홀 표면이라고 설명하지 않는다.
 3. 허용 범위에서 대표 이미지를 앱과 같은 곳에 두고 `file`에 `assets/objects/<id>.<확장자>`를 쓴다. 약 900px 긴 변을 기준으로 확인하며, 대상 식별이 가능하도록 원본 비율을 지킨다. 수정 제한이 있으면 허용되는 공식 파생 파일을 선택한다. 출처가 허용하는 변경만 하고 기록한다. 관측 이미지를 AI로 보정해 새 디테일을 만들어 넣지 않는다.
 4. `content/images.json`의 천체 ID에 `file`, `kind`, `caption`, `credit`, `sourceUrl`, `originalUrl`, `license`, `licenseUrl`, `changes`, `checkedAt`, `alt`를 기록한다. `credit`에는 요구된 문구를 그대로 넣는다. `sourceUrl`은 설명·크레딧이 있는 페이지, `originalUrl`은 실제 파일 주소다. `alt`에는 아이가 확인할 대상을 설명한다. 자산별 조건에 맞는 크레딧을 이미지 근처에서 확인할 수 있어야 한다.
 5. AI 상상도를 써야 하면 제목과 이미지 설명에 유형을 표시하고 `generator`에 제작 도구, `generationPrompt`에 실제 입력 프롬프트를 넣는다. 참고 근거는 천체의 `sources`에 둔다. 공식 출처나 이용 조건 주소가 없으면 `sourceUrl`, `originalUrl`, `licenseUrl`을 생략한다. 궤도나 단면의 정확한 설명은 검증된 수치와 도식으로 만든다.

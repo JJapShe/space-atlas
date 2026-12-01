@@ -247,7 +247,17 @@ function catalogView(current) {
 
 function solarMember(item) {
   const within = entry => entry && !/outside|beyond|galaxy|exoplanet/.test(entry.id) && !/태양계 밖|은하/.test(entry.name);
-  return Boolean(planetIds.includes(item.id) || item.id === 'sun' || within(regions.get(item.region)) || [...regions.values()].some(entry => within(entry) && entry.objects?.includes(item.id)) || (data.relations || []).some(relation => relation.from === 'sun' && relation.to === item.id));
+  const directMember = entry => Boolean(entry && (
+    planetIds.includes(entry.id) || entry.id === 'sun' ||
+    within(regions.get(entry.region)) ||
+    [...regions.values()].some(region => within(region) && region.objects?.includes(entry.id)) ||
+    (data.relations || []).some(relation => relation.from === 'sun' && relation.to === entry.id)
+  ));
+  // A small moon can belong through its Solar System asteroid parent.
+  return directMember(item) || (item.category === 'moon' && (data.relations || []).some(relation => {
+    const parent = catalog.get(relation.from);
+    return relation.to === item.id && ['planet', 'dwarf', 'asteroid', 'kuiper-small'].includes(parent?.category) && directMember(parent);
+  }));
 }
 
 function solarNode(item, index) {

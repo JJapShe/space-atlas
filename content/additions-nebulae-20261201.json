@@ -1,0 +1,737 @@
+{
+  "objects": [
+    {
+      "id": "horsehead-nebula",
+      "name": "말머리 성운",
+      "en": "Horsehead Nebula",
+      "aliases": [
+        "말머리성운",
+        "Barnard 33",
+        "B33",
+        "바너드 33"
+      ],
+      "category": "nebula",
+      "intro": "짙은 먼지 구름이 말의 머리처럼 솟아 있어요. 별빛을 가리는 모습과 적외선으로 비치는 모습을 비교할 수 있어요.",
+      "prompt": "먼지 기둥의 둥근 꼭대기와 그 가장자리를 찾아볼까요?",
+      "facts": [
+        {
+          "label": "어떤 성운일까요?",
+          "value": "배경의 빛을 가리는 암흑성운이에요.",
+          "source": "dec01-neb-heic0105a"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 1300광년",
+          "source": "dec01-neb-weic2411d",
+          "estimated": true
+        },
+        {
+          "label": "무엇이 모양을 바꿀까요?",
+          "value": "가까운 뜨거운 별의 빛이 구름 가장자리의 가스를 조금씩 흩어지게 해요.",
+          "source": "dec01-neb-weic2411d",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec01-neb-heic1307a",
+        "dec01-neb-heic0105a",
+        "dec01-neb-weic2411d",
+        "dec01-neb-kasi-horsehead"
+      ]
+    },
+    {
+      "id": "flame-nebula",
+      "name": "불꽃 성운",
+      "en": "Flame Nebula",
+      "aliases": [
+        "불꽃성운",
+        "NGC 2024",
+        "화염 성운"
+      ],
+      "category": "nebula",
+      "intro": "어린 별들이 가스 구름을 밝히고 있어요. 가운데의 짙은 먼지 띠가 빛나는 구름을 나뭇가지처럼 갈라놓아요.",
+      "prompt": "밝은 구름 한가운데에서 가지처럼 갈라지는 어두운 띠를 찾아볼까요?",
+      "facts": [
+        {
+          "label": "어떤 곳일까요?",
+          "value": "가스와 먼지 속에서 어린 별들이 자라는 곳이에요.",
+          "source": "dec01-neb-eso0949a"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 1500광년",
+          "source": "dec01-neb-eso0949a",
+          "estimated": true
+        },
+        {
+          "label": "먼지 속 별을 보는 방법",
+          "value": "적외선 관측으로 짙은 먼지에 가려진 중심의 별무리를 살펴볼 수 있어요.",
+          "source": "dec01-neb-eso0949a",
+          "detail": true
+        },
+        {
+          "label": "전파 사진의 색",
+          "value": "APEX 관측 그림의 노랑과 빨강은 가스가 멀어지는 속도 차이를 나타내요.",
+          "source": "dec01-neb-eso2201a",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec01-neb-eso-flame",
+        "dec01-neb-eso0949a",
+        "dec01-neb-eso2201a"
+      ]
+    },
+    {
+      "id": "trifid-nebula",
+      "name": "삼렬 성운",
+      "en": "Trifid Nebula",
+      "aliases": [
+        "삼렬성운",
+        "삼엽 성운",
+        "삼엽성운",
+        "메시에 20",
+        "Messier 20",
+        "M20",
+        "M 20",
+        "NGC 6514"
+      ],
+      "category": "nebula",
+      "intro": "별이 태어나는 구름을 짙은 먼지 띠가 나누고 있어요. 넓게 찍은 사진에는 붉은 가스와 푸른 먼지 구름이 함께 보여요.",
+      "prompt": "확대 사진에서 밝은 가스와 짙은 갈색 먼지가 만나는 곳을 찾아볼까요?",
+      "facts": [
+        {
+          "label": "어떤 곳일까요?",
+          "value": "갓 태어나는 별들이 가스와 먼지 속에 숨어 있는 별 탄생 구역이에요.",
+          "source": "dec01-neb-heic2608a"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 5000광년",
+          "source": "dec01-neb-heic2608a",
+          "estimated": true
+        },
+        {
+          "label": "세 갈래 이름의 까닭",
+          "value": "넓은 시야에서 어두운 먼지 띠가 밝은 가운데를 세 갈래로 나눈 듯 보여요.",
+          "source": "dec01-neb-eso0930b",
+          "detail": true
+        },
+        {
+          "label": "서로 다른 빛",
+          "value": "가스가 내는 붉은 빛과 별빛을 반사한 푸른 빛을 함께 볼 수 있어요.",
+          "source": "dec01-neb-eso0930b",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec01-neb-heic2608a",
+        "dec01-neb-opo9942a",
+        "dec01-neb-eso0930b"
+      ]
+    },
+    {
+      "id": "omega-nebula",
+      "name": "오메가 성운",
+      "en": "Omega Nebula",
+      "aliases": [
+        "오메가성운",
+        "백조 성운",
+        "Swan Nebula",
+        "메시에 17",
+        "Messier 17",
+        "M17",
+        "M 17",
+        "NGC 6618"
+      ],
+      "category": "nebula",
+      "intro": "빛나는 가스가 파도처럼 굽이치는 별들의 탄생 장소예요. 어린 별의 빛과 바람이 구름의 모양을 바꾸고 있어요.",
+      "prompt": "밝은 가스와 검은 먼지가 파도처럼 만나는 가장자리를 찾아볼까요?",
+      "facts": [
+        {
+          "label": "어떤 곳일까요?",
+          "value": "가스와 먼지 속에서 새 별들이 생겨나는 성운이에요.",
+          "source": "dec01-neb-heic0206g"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 5500광년",
+          "source": "dec01-neb-eso0925a",
+          "estimated": true
+        },
+        {
+          "label": "확대 사진의 너비",
+          "value": "신기술망원경 사진에 담긴 구역의 너비는 성운까지의 거리에서 약 15광년에 해당해요.",
+          "source": "dec01-neb-eso0925a",
+          "detail": true,
+          "estimated": true
+        }
+      ],
+      "sources": [
+        "dec01-neb-heic0206g",
+        "dec01-neb-eso0925a",
+        "dec01-neb-eso1537a"
+      ]
+    },
+    {
+      "id": "cats-eye-nebula",
+      "name": "고양이 눈 성운",
+      "en": "Cat's Eye Nebula",
+      "aliases": [
+        "고양이눈 성운",
+        "고양이눈성운",
+        "NGC 6543",
+        "캣츠아이 성운"
+      ],
+      "category": "nebula",
+      "intro": "나이 든 별이 내보낸 가스가 여러 겹으로 겹쳐 있어요. 가운데의 밝은 가스와 훨씬 바깥의 희미한 고리를 함께 살펴봐요.",
+      "prompt": "중심을 감싼 타원 모양 가스와 양쪽으로 튀어나온 매듭을 찾아볼까요?",
+      "facts": [
+        {
+          "label": "어떻게 만들어졌을까요?",
+          "value": "별이 생애 마지막 무렵에 바깥 물질을 내보내 만든 행성상성운이에요.",
+          "source": "dec01-neb-potm2602a"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 4400광년 · 가이아 관측을 소개한 2026년 자료 기준",
+          "source": "dec01-neb-potm2602a",
+          "estimated": true
+        },
+        {
+          "label": "안쪽과 바깥쪽의 가스",
+          "value": "별이 시기를 달리해 내보낸 물질이 중심의 겹겹 구조와 바깥의 희미한 고리를 만들었어요.",
+          "source": "dec01-neb-potm2602a",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec01-neb-opo9501c",
+        "dec01-neb-potm2602a",
+        "dec01-neb-heic0414b"
+      ]
+    },
+    {
+      "id": "butterfly-nebula",
+      "name": "나비 성운",
+      "en": "Butterfly Nebula",
+      "aliases": [
+        "나비성운",
+        "NGC 6302",
+        "Bug Nebula",
+        "벌레 성운"
+      ],
+      "category": "nebula",
+      "intro": "별이 내보낸 가스가 양쪽 날개처럼 펼쳐져 있어요. 가운데의 두꺼운 먼지 띠가 가스가 퍼지는 모양에 영향을 줘요.",
+      "prompt": "짙은 가운데 부분에서 양쪽으로 펼쳐지는 가스 날개를 따라가 볼까요?",
+      "facts": [
+        {
+          "label": "어떤 성운일까요?",
+          "value": "나이 든 별이 바깥 가스를 내보낸 행성상성운이에요.",
+          "source": "dec01-neb-heic0910h"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 3800광년",
+          "source": "dec01-neb-heic2011b",
+          "estimated": true
+        },
+        {
+          "label": "날개처럼 보이는 부분의 크기",
+          "value": "양쪽으로 펼쳐진 밝은 가스는 2광년보다 넓게 이어져 있어요.",
+          "source": "dec01-neb-heic2011b",
+          "detail": true,
+          "estimated": true
+        },
+        {
+          "label": "중심별은 어디 있을까요?",
+          "value": "가운데 별은 두꺼운 고리 모양 먼지에 가려져 있어요.",
+          "source": "dec01-neb-heic0910h",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec01-neb-heic0910h",
+        "dec01-neb-heic2011b",
+        "dec01-neb-heic0407b"
+      ]
+    },
+    {
+      "id": "southern-ring-nebula",
+      "name": "남쪽 고리 성운",
+      "en": "Southern Ring Nebula",
+      "aliases": [
+        "남쪽고리성운",
+        "남부 고리 성운",
+        "NGC 3132",
+        "Eight-Burst Nebula"
+      ],
+      "category": "nebula",
+      "intro": "별이 내보낸 가스와 먼지가 타원 모양 고리를 만들었어요. 웹 망원경의 서로 다른 적외선 사진을 보면 가운데 별들도 다르게 드러나요.",
+      "prompt": "사진을 넘겨 보며 가운데 별 두 개가 가장 잘 보이는 모습을 찾아볼까요?",
+      "facts": [
+        {
+          "label": "어떤 성운일까요?",
+          "value": "별의 생애 마지막 무렵에 만들어진 행성상성운이에요.",
+          "source": "dec01-neb-opo9839a"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 2500광년",
+          "source": "dec01-neb-weic2207b",
+          "estimated": true
+        },
+        {
+          "label": "가스와 먼지의 층",
+          "value": "성운을 만든 별은 수천 년에 걸쳐 적어도 여덟 겹의 가스와 먼지를 내보냈어요.",
+          "source": "dec01-neb-weic2207b",
+          "detail": true,
+          "estimated": true
+        },
+        {
+          "label": "가운데의 작은 별",
+          "value": "MIRI 사진에서 붉게 보이는 별은 주변에 먼지를 두른 뜨겁고 조밀한 백색왜성이에요.",
+          "source": "dec01-neb-weic2207c",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec01-neb-weic2207b",
+        "dec01-neb-weic2207c",
+        "dec01-neb-opo9839a"
+      ]
+    },
+    {
+      "id": "bubble-nebula",
+      "name": "거품 성운",
+      "en": "Bubble Nebula",
+      "aliases": [
+        "거품성운",
+        "버블 성운",
+        "NGC 7635"
+      ],
+      "category": "nebula",
+      "intro": "별이 내보내는 강한 바람이 주변 가스를 밀어 커다란 거품을 만들었어요. 가운데에서 조금 비껴난 밝은 별을 찾아봐요.",
+      "prompt": "둥근 가스 껍질 안에서 중심을 조금 벗어난 밝은 별을 찾아볼까요?",
+      "facts": [
+        {
+          "label": "거품을 만드는 힘",
+          "value": "무거운 별이 내보내는 강한 별바람이 가스를 바깥으로 밀어요.",
+          "source": "dec01-neb-bubble-release"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 8000광년",
+          "source": "dec01-neb-heic1608a",
+          "estimated": true
+        },
+        {
+          "label": "거품의 지름",
+          "value": "약 10광년 · 별바람의 힘으로 계속 커지고 있어요.",
+          "source": "dec01-neb-bubble-release",
+          "detail": true,
+          "estimated": true
+        }
+      ],
+      "sources": [
+        "dec01-neb-heic1608a",
+        "dec01-neb-opo0004a",
+        "dec01-neb-heic1608b",
+        "dec01-neb-bubble-release"
+      ]
+    },
+    {
+      "id": "ngc-604",
+      "name": "NGC 604",
+      "en": "NGC 604",
+      "aliases": [
+        "엔지씨 604",
+        "삼각형자리은하의 별 탄생 구역"
+      ],
+      "category": "nebula",
+      "intro": "삼각형자리은하에 있는 커다란 별들의 탄생 장소예요. 뜨겁고 어린 별의 바람이 구름 속에 커다란 빈 공간을 만들었어요.",
+      "prompt": "붉은 구름 안에 둥글게 파인 커다란 공간을 찾아볼까요?",
+      "facts": [
+        {
+          "label": "어느 은하에 있을까요?",
+          "value": "삼각형자리은하 M33 안에 있어요.",
+          "source": "dec01-neb-weic2407a"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 273만 광년",
+          "source": "dec01-neb-weic2407a",
+          "estimated": true
+        },
+        {
+          "label": "무거운 어린 별들",
+          "value": "매우 뜨겁고 무거운 종류의 어린 별이 200개 넘게 모여 있어요.",
+          "source": "dec01-neb-weic2407b",
+          "detail": true,
+          "estimated": true
+        }
+      ],
+      "sources": [
+        "dec01-neb-weic2407a",
+        "dec01-neb-weic2407b",
+        "dec01-neb-opo0330a"
+      ]
+    },
+    {
+      "id": "ngc-1333",
+      "name": "NGC 1333",
+      "en": "NGC 1333",
+      "aliases": [
+        "엔지씨 1333",
+        "페르세우스자리 반사성운"
+      ],
+      "category": "nebula",
+      "intro": "차가운 가스와 먼지 속에서 수많은 새 별이 태어나고 있어요. 별빛을 반사한 푸른 구름 아래로 짙은 먼지와 붉은 가스가 이어져요.",
+      "prompt": "위쪽의 푸른 빛과 아래쪽의 붉은 가스 줄기를 찾아볼까요?",
+      "facts": [
+        {
+          "label": "어떤 곳일까요?",
+          "value": "어린 별들의 빛이 먼지에 반사되는 별 탄생 구역이에요.",
+          "source": "dec01-neb-potw1944a"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 960광년 · 2023년 허블 자료 기준",
+          "source": "dec01-neb-heic2304a",
+          "estimated": true
+        },
+        {
+          "label": "가느다란 가스 줄기",
+          "value": "태어나는 별이 가스를 빠르게 내보내면 주변 구름과 부딪친 곳이 밝게 빛나요.",
+          "source": "dec01-neb-potw1853a",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec01-neb-heic2304a",
+        "dec01-neb-potw1944a",
+        "dec01-neb-potw1853a"
+      ]
+    },
+    {
+      "id": "veil-nebula",
+      "name": "베일 성운",
+      "en": "Veil Nebula",
+      "aliases": [
+        "베일성운",
+        "망상 성운",
+        "망상성운",
+        "Cygnus Loop",
+        "백조자리 루프",
+        "NGC 6960"
+      ],
+      "category": "nebula",
+      "intro": "커다란 별이 폭발하고 남긴 가스가 얇은 실처럼 퍼져 있어요. 넓게 찍은 사진과 확대 사진을 비교하면 얼마나 큰 구름인지 알 수 있어요.",
+      "prompt": "여러 색의 가스가 얇은 실처럼 길게 이어진 곳을 찾아볼까요?",
+      "facts": [
+        {
+          "label": "어떻게 만들어졌을까요?",
+          "value": "무거운 별의 초신성 폭발이 남긴 가스 구름이에요.",
+          "source": "dec01-neb-potw2508a"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 2400광년 · 2025년 허블 자료 기준",
+          "source": "dec01-neb-potw2508a",
+          "estimated": true
+        },
+        {
+          "label": "별이 폭발한 때",
+          "value": "약 1만 년 전으로 추정해요.",
+          "source": "dec01-neb-potw2508a",
+          "detail": true,
+          "estimated": true
+        },
+        {
+          "label": "하늘에서 보이는 전체 크기",
+          "value": "전체 성운은 보름달 여섯 개를 나란히 놓은 정도의 각도로 펼쳐져 있어요.",
+          "source": "dec01-neb-potw2508a",
+          "detail": true,
+          "estimated": true
+        }
+      ],
+      "sources": [
+        "dec01-neb-potw2508a",
+        "dec01-neb-potw2113a",
+        "dec01-neb-heic1520b"
+      ]
+    },
+    {
+      "id": "messier-78",
+      "name": "메시에 78",
+      "en": "Messier 78",
+      "aliases": [
+        "메시에78",
+        "M78",
+        "M 78",
+        "NGC 2068",
+        "오리온자리 반사성운"
+      ],
+      "category": "nebula",
+      "intro": "어린 별빛을 먼지 구름이 반사해 푸르게 보여요. 적외선 사진으로는 짙은 먼지 속의 별도 살펴볼 수 있어요.",
+      "prompt": "푸르게 빛나는 구름 둘레에서 검은 먼지 띠를 찾아볼까요?",
+      "facts": [
+        {
+          "label": "어떻게 빛날까요?",
+          "value": "먼지가 주변 어린 별의 빛을 반사하고 흩뜨리는 반사성운이에요.",
+          "source": "dec01-neb-m78-release"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 1600광년 · 비스타 관측을 소개한 2016년 자료 기준",
+          "source": "dec01-neb-m78-release",
+          "estimated": true
+        },
+        {
+          "label": "차가운 먼지를 찾는 빛",
+          "value": "APEX의 아주 긴 파장 관측은 먼지 알갱이의 약한 열빛을 찾아요.",
+          "source": "dec01-neb-eso1219a",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec01-neb-eso1105a",
+        "dec01-neb-eso1635a",
+        "dec01-neb-eso1219a",
+        "dec01-neb-m78-release"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "milky-way",
+      "to": "horsehead-nebula",
+      "forward": "우리 은하의 성운",
+      "reverse": "이 성운이 속한 은하"
+    },
+    {
+      "from": "milky-way",
+      "to": "flame-nebula",
+      "forward": "우리 은하의 성운",
+      "reverse": "이 성운이 속한 은하"
+    },
+    {
+      "from": "milky-way",
+      "to": "trifid-nebula",
+      "forward": "우리 은하의 성운",
+      "reverse": "이 성운이 속한 은하"
+    },
+    {
+      "from": "milky-way",
+      "to": "omega-nebula",
+      "forward": "우리 은하의 성운",
+      "reverse": "이 성운이 속한 은하"
+    },
+    {
+      "from": "milky-way",
+      "to": "cats-eye-nebula",
+      "forward": "우리 은하의 성운",
+      "reverse": "이 성운이 속한 은하"
+    },
+    {
+      "from": "milky-way",
+      "to": "butterfly-nebula",
+      "forward": "우리 은하의 성운",
+      "reverse": "이 성운이 속한 은하"
+    },
+    {
+      "from": "milky-way",
+      "to": "southern-ring-nebula",
+      "forward": "우리 은하의 성운",
+      "reverse": "이 성운이 속한 은하"
+    },
+    {
+      "from": "milky-way",
+      "to": "bubble-nebula",
+      "forward": "우리 은하의 성운",
+      "reverse": "이 성운이 속한 은하"
+    },
+    {
+      "from": "triangulum-galaxy",
+      "to": "ngc-604",
+      "forward": "이 은하의 큰 별 탄생 구역",
+      "reverse": "이 성운이 속한 은하"
+    },
+    {
+      "from": "milky-way",
+      "to": "ngc-1333",
+      "forward": "우리 은하의 성운",
+      "reverse": "이 성운이 속한 은하"
+    },
+    {
+      "from": "milky-way",
+      "to": "veil-nebula",
+      "forward": "우리 은하의 성운",
+      "reverse": "이 성운이 속한 은하"
+    },
+    {
+      "from": "milky-way",
+      "to": "messier-78",
+      "forward": "우리 은하의 성운",
+      "reverse": "이 성운이 속한 은하"
+    }
+  ],
+  "sources": {
+    "dec01-neb-heic1307a": {
+      "name": "ESA/Hubble · heic1307a 관측과 천체 설명",
+      "url": "https://esahubble.org/images/heic1307a/"
+    },
+    "dec01-neb-heic0105a": {
+      "name": "ESA/Hubble · heic0105a 관측과 천체 설명",
+      "url": "https://esahubble.org/images/heic0105a/"
+    },
+    "dec01-neb-weic2411d": {
+      "name": "ESA/Webb · weic2411d 관측과 천체 설명",
+      "url": "https://esawebb.org/images/weic2411d/"
+    },
+    "dec01-neb-eso-flame": {
+      "name": "ESO · eso-flame 관측과 천체 설명",
+      "url": "https://www.eso.org/public/images/eso-flame/"
+    },
+    "dec01-neb-eso0949a": {
+      "name": "ESO · eso0949a 관측과 천체 설명",
+      "url": "https://www.eso.org/public/images/eso0949a/"
+    },
+    "dec01-neb-eso2201a": {
+      "name": "ESO · eso2201a 관측과 천체 설명",
+      "url": "https://www.eso.org/public/images/eso2201a/"
+    },
+    "dec01-neb-heic2608a": {
+      "name": "ESA/Hubble · heic2608a 관측과 천체 설명",
+      "url": "https://esahubble.org/images/heic2608a/"
+    },
+    "dec01-neb-opo9942a": {
+      "name": "ESA/Hubble · opo9942a 관측과 천체 설명",
+      "url": "https://esahubble.org/images/opo9942a/"
+    },
+    "dec01-neb-eso0930b": {
+      "name": "ESO · eso0930b 관측과 천체 설명",
+      "url": "https://www.eso.org/public/images/eso0930b/"
+    },
+    "dec01-neb-heic0206g": {
+      "name": "ESA/Hubble · heic0206g 관측과 천체 설명",
+      "url": "https://esahubble.org/images/heic0206g/"
+    },
+    "dec01-neb-eso0925a": {
+      "name": "ESO · eso0925a 관측과 천체 설명",
+      "url": "https://www.eso.org/public/images/eso0925a/"
+    },
+    "dec01-neb-eso1537a": {
+      "name": "ESO · eso1537a 관측과 천체 설명",
+      "url": "https://www.eso.org/public/images/eso1537a/"
+    },
+    "dec01-neb-opo9501c": {
+      "name": "ESA/Hubble · opo9501c 관측과 천체 설명",
+      "url": "https://esahubble.org/images/opo9501c/"
+    },
+    "dec01-neb-potm2602a": {
+      "name": "ESA/Hubble · potm2602a 관측과 천체 설명",
+      "url": "https://esahubble.org/images/potm2602a/"
+    },
+    "dec01-neb-heic0414b": {
+      "name": "ESA/Hubble · heic0414b 관측과 천체 설명",
+      "url": "https://esahubble.org/images/heic0414b/"
+    },
+    "dec01-neb-heic0910h": {
+      "name": "ESA/Hubble · heic0910h 관측과 천체 설명",
+      "url": "https://esahubble.org/images/heic0910h/"
+    },
+    "dec01-neb-heic2011b": {
+      "name": "ESA/Hubble · heic2011b 관측과 천체 설명",
+      "url": "https://esahubble.org/images/heic2011b/"
+    },
+    "dec01-neb-heic0407b": {
+      "name": "ESA/Hubble · heic0407b 관측과 천체 설명",
+      "url": "https://esahubble.org/images/heic0407b/"
+    },
+    "dec01-neb-weic2207b": {
+      "name": "ESA/Webb · weic2207b 관측과 천체 설명",
+      "url": "https://esawebb.org/images/weic2207b/"
+    },
+    "dec01-neb-weic2207c": {
+      "name": "ESA/Webb · weic2207c 관측과 천체 설명",
+      "url": "https://esawebb.org/images/weic2207c/"
+    },
+    "dec01-neb-opo9839a": {
+      "name": "ESA/Hubble · opo9839a 관측과 천체 설명",
+      "url": "https://esahubble.org/images/opo9839a/"
+    },
+    "dec01-neb-heic1608a": {
+      "name": "ESA/Hubble · heic1608a 관측과 천체 설명",
+      "url": "https://esahubble.org/images/heic1608a/"
+    },
+    "dec01-neb-opo0004a": {
+      "name": "ESA/Hubble · opo0004a 관측과 천체 설명",
+      "url": "https://esahubble.org/images/opo0004a/"
+    },
+    "dec01-neb-heic1608b": {
+      "name": "ESA/Hubble · heic1608b 관측과 천체 설명",
+      "url": "https://esahubble.org/images/heic1608b/"
+    },
+    "dec01-neb-weic2407a": {
+      "name": "ESA/Webb · weic2407a 관측과 천체 설명",
+      "url": "https://esawebb.org/images/weic2407a/"
+    },
+    "dec01-neb-weic2407b": {
+      "name": "ESA/Webb · weic2407b 관측과 천체 설명",
+      "url": "https://esawebb.org/images/weic2407b/"
+    },
+    "dec01-neb-opo0330a": {
+      "name": "ESA/Hubble · opo0330a 관측과 천체 설명",
+      "url": "https://esahubble.org/images/opo0330a/"
+    },
+    "dec01-neb-heic2304a": {
+      "name": "ESA/Hubble · heic2304a 관측과 천체 설명",
+      "url": "https://esahubble.org/images/heic2304a/"
+    },
+    "dec01-neb-potw1944a": {
+      "name": "ESA/Hubble · potw1944a 관측과 천체 설명",
+      "url": "https://esahubble.org/images/potw1944a/"
+    },
+    "dec01-neb-potw1853a": {
+      "name": "ESA/Hubble · potw1853a 관측과 천체 설명",
+      "url": "https://esahubble.org/images/potw1853a/"
+    },
+    "dec01-neb-potw2508a": {
+      "name": "ESA/Hubble · potw2508a 관측과 천체 설명",
+      "url": "https://esahubble.org/images/potw2508a/"
+    },
+    "dec01-neb-potw2113a": {
+      "name": "ESA/Hubble · potw2113a 관측과 천체 설명",
+      "url": "https://esahubble.org/images/potw2113a/"
+    },
+    "dec01-neb-heic1520b": {
+      "name": "ESA/Hubble · heic1520b 관측과 천체 설명",
+      "url": "https://esahubble.org/images/heic1520b/"
+    },
+    "dec01-neb-eso1105a": {
+      "name": "ESO · eso1105a 관측과 천체 설명",
+      "url": "https://www.eso.org/public/images/eso1105a/"
+    },
+    "dec01-neb-eso1635a": {
+      "name": "ESO · eso1635a 관측과 천체 설명",
+      "url": "https://www.eso.org/public/images/eso1635a/"
+    },
+    "dec01-neb-eso1219a": {
+      "name": "ESO · eso1219a 관측과 천체 설명",
+      "url": "https://www.eso.org/public/images/eso1219a/"
+    },
+    "dec01-neb-bubble-release": {
+      "name": "ESA/Hubble · 거품 성운의 팽창과 지름",
+      "url": "https://esahubble.org/news/heic1608/"
+    },
+    "dec01-neb-m78-release": {
+      "name": "ESO · 메시에 78의 별과 반사성운",
+      "url": "https://www.eso.org/public/news/eso1635/"
+    },
+    "dec01-neb-kasi-horsehead": {
+      "name": "한국천문연구원 · 말머리 성운 한글 표기",
+      "url": "https://www.kasi.re.kr/kor/publication/post/photoGallery/4491"
+    }
+  }
+}

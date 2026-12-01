@@ -1,0 +1,739 @@
+{
+  "objects": [
+    {
+      "id": "gaspra",
+      "name": "가스프라",
+      "en": "951 Gaspra",
+      "aliases": [
+        "951 가스프라",
+        "Gaspra"
+      ],
+      "category": "asteroid",
+      "intro": "가스프라는 울퉁불퉁한 바위 소행성이에요. 갈릴레오 탐사선이 가까이 지나가며 작은 충돌 자국들을 찍었어요.",
+      "prompt": "표면의 작은 동그라미와 길쭉한 홈을 찾아볼까요?",
+      "facts": [
+        {
+          "label": "탐사선이 가까이 찍은 해",
+          "value": "1991년",
+          "source": "dec01-small-gaspra"
+        },
+        {
+          "label": "긴 쪽·중간·짧은 쪽 크기",
+          "value": "약 19 × 12 × 11 km",
+          "source": "dec01-small-gaspra",
+          "estimated": true
+        },
+        {
+          "label": "스스로 한 바퀴 도는 시간",
+          "value": "약 7시간",
+          "source": "dec01-small-gaspra",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec01-small-gaspra",
+        "dec01-small-gaspra-sequence",
+        "dec01-small-gaspra-first"
+      ]
+    },
+    {
+      "id": "mathilde",
+      "name": "마틸데",
+      "en": "253 Mathilde",
+      "aliases": [
+        "253 마틸데",
+        "Mathilde"
+      ],
+      "category": "asteroid",
+      "intro": "마틸데는 큰 충돌 자국이 깊게 파인 소행성이에요. 햇빛을 조금만 반사해서 겉면이 아주 어두워요.",
+      "prompt": "밝은 가장자리 안쪽에 있는 커다란 그늘을 찾아볼까요?",
+      "facts": [
+        {
+          "label": "대략적인 너비",
+          "value": "약 60 km",
+          "source": "dec01-small-mathilde",
+          "estimated": true
+        },
+        {
+          "label": "가까이 관찰한 탐사선",
+          "value": "니어 슈메이커 · 1997년",
+          "source": "dec01-small-mathilde-first"
+        },
+        {
+          "label": "반사하는 햇빛의 비율",
+          "value": "들어온 빛의 약 4%",
+          "source": "dec01-small-mathilde-first",
+          "detail": true,
+          "estimated": true
+        }
+      ],
+      "sources": [
+        "dec01-small-mathilde",
+        "dec01-small-mathilde-first",
+        "dec01-small-mathilde-craters"
+      ]
+    },
+    {
+      "id": "lutetia",
+      "name": "루테티아",
+      "en": "21 Lutetia",
+      "aliases": [
+        "21 루테티아",
+        "Lutetia"
+      ],
+      "category": "asteroid",
+      "intro": "루테티아는 큰 그릇처럼 파인 곳과 많은 충돌 자국이 있는 소행성이에요. 로제타 탐사선이 지나가며 모습을 자세히 찍었어요.",
+      "prompt": "표면에 파인 둥근 그릇 모양을 찾아볼까요?",
+      "facts": [
+        {
+          "label": "긴 쪽·중간·짧은 쪽 크기",
+          "value": "약 132 × 101 × 76 km",
+          "source": "dec01-small-lutetia-size",
+          "estimated": true
+        },
+        {
+          "label": "로제타가 지나간 해",
+          "value": "2010년",
+          "source": "dec01-small-lutetia-sequence"
+        },
+        {
+          "label": "사진을 찍은 탐사선과 표면 사이 거리",
+          "value": "약 3,170 km",
+          "source": "dec01-small-lutetia-farewell",
+          "detail": true,
+          "estimated": true
+        }
+      ],
+      "sources": [
+        "dec01-small-lutetia",
+        "dec01-small-lutetia-close",
+        "dec01-small-lutetia-sequence",
+        "dec01-small-lutetia-farewell",
+        "dec01-small-lutetia-size"
+      ]
+    },
+    {
+      "id": "steins",
+      "name": "슈타인스",
+      "en": "2867 Šteins",
+      "aliases": [
+        "스타인스",
+        "Steins",
+        "2867 Steins",
+        "Šteins"
+      ],
+      "category": "asteroid",
+      "intro": "슈타인스는 보석의 윤곽처럼 생긴 작은 소행성이에요. 로제타가 혜성으로 가는 길에 잠깐 들러 사진을 찍었어요.",
+      "prompt": "사진에서 뾰족해지는 쪽과 넓은 쪽을 찾아볼까요?",
+      "facts": [
+        {
+          "label": "대략적인 지름",
+          "value": "약 5 km",
+          "source": "dec01-small-steins",
+          "estimated": true
+        },
+        {
+          "label": "로제타가 지나간 날",
+          "value": "2008년 9월 5일",
+          "source": "dec01-small-steins"
+        },
+        {
+          "label": "스스로 한 바퀴 도는 시간",
+          "value": "약 6.05시간",
+          "source": "dec01-small-steins-stats",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec01-small-steins",
+        "dec01-small-steins-close",
+        "dec01-small-steins-distant",
+        "dec01-small-steins-art",
+        "dec01-small-steins-stats"
+      ]
+    },
+    {
+      "id": "psyche",
+      "name": "프시케",
+      "en": "16 Psyche",
+      "aliases": [
+        "16 프시케",
+        "사이키",
+        "Psyche asteroid"
+      ],
+      "category": "asteroid",
+      "intro": "프시케는 바위와 금속이 함께 있을 것으로 생각되는 큰 소행성이에요. 과학자들은 무엇으로 이루어졌는지 알아보려고 탐사선을 보냈어요.",
+      "prompt": "세 장의 상상도에서 탐사선이 있는 그림을 찾아볼까요?",
+      "facts": [
+        {
+          "label": "태양을 한 바퀴 도는 시간",
+          "value": "지구 시간으로 약 5년",
+          "source": "dec01-small-psyche"
+        },
+        {
+          "label": "있는 곳",
+          "value": "화성과 목성 사이 소행성대",
+          "source": "dec01-small-psyche"
+        },
+        {
+          "label": "적도 부근 가장 넓은 쪽",
+          "value": "약 280 km",
+          "source": "dec01-small-psyche",
+          "detail": true,
+          "estimated": true
+        },
+        {
+          "label": "금속이 차지하는 부피의 추정 범위",
+          "value": "약 30~60%",
+          "source": "dec01-small-psyche",
+          "detail": true,
+          "estimated": true
+        }
+      ],
+      "sources": [
+        "dec01-small-psyche",
+        "dec01-small-psyche-art-a",
+        "dec01-small-psyche-art-b",
+        "dec01-small-psyche-craft"
+      ]
+    },
+    {
+      "id": "apophis",
+      "name": "아포피스",
+      "en": "99942 Apophis",
+      "aliases": [
+        "99942 아포피스",
+        "Apophis"
+      ],
+      "category": "asteroid",
+      "intro": "아포피스는 지구 근처로 지나오는 바위 소행성이에요. 망원경과 레이더로 움직임을 정밀하게 따라가며 살펴봐요.",
+      "prompt": "레이더 관측 그림과 자세하게 그린 상상도를 비교해 볼까요?",
+      "facts": [
+        {
+          "label": "평균 지름",
+          "value": "약 340 m",
+          "source": "dec01-small-apophis",
+          "estimated": true
+        },
+        {
+          "label": "발견한 해",
+          "value": "2004년",
+          "source": "dec01-small-apophis"
+        },
+        {
+          "label": "태양을 한 바퀴 도는 시간",
+          "value": "2029년 지구 접근 전에는 약 0.9년",
+          "source": "dec01-small-apophis",
+          "detail": true
+        },
+        {
+          "label": "모양을 알아보는 방법",
+          "value": "지구에서 보낸 전파가 돌아오는 모습을 분석해요.",
+          "source": "dec01-small-apophis-radar",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec01-small-apophis",
+        "dec01-small-apophis-radar",
+        "dec01-small-apophis-visual"
+      ]
+    },
+    {
+      "id": "didymos",
+      "name": "디디모스",
+      "en": "65803 Didymos",
+      "aliases": [
+        "65803 디디모스",
+        "Didymos"
+      ],
+      "category": "asteroid",
+      "intro": "디디모스는 작은 달 디모르포스와 짝을 이루는 소행성이에요. 다트 탐사선은 이 작은 달의 움직임을 바꾸는 시험을 했어요.",
+      "prompt": "사진에서 더 큰 디디모스와 작은 디모르포스를 찾아볼까요?",
+      "facts": [
+        {
+          "label": "대략적인 지름",
+          "value": "약 780 m",
+          "source": "dec01-small-dart-final",
+          "estimated": true
+        },
+        {
+          "label": "함께 도는 달",
+          "value": "디모르포스",
+          "source": "dec01-small-didymos"
+        },
+        {
+          "label": "발견한 해",
+          "value": "1996년",
+          "source": "dec01-small-didymos",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec01-small-didymos",
+        "dec01-small-dart-final",
+        "dec01-small-dart-visual"
+      ]
+    },
+    {
+      "id": "dimorphos",
+      "name": "디모르포스",
+      "en": "Dimorphos",
+      "aliases": [
+        "디디모스의 위성",
+        "Didymos I",
+        "Dimorphos moonlet"
+      ],
+      "category": "moon",
+      "intro": "디모르포스는 디디모스 둘레를 도는 작은 달이에요. 바위들이 모여 있는 겉면을 다트 탐사선이 가까이서 찍었어요.",
+      "prompt": "사진에서 표면을 덮은 크고 작은 바위들을 찾아볼까요?",
+      "facts": [
+        {
+          "label": "다트 충돌 직전 관측 크기",
+          "value": "약 160 m",
+          "source": "dec01-small-dart-final",
+          "estimated": true
+        },
+        {
+          "label": "돌고 있는 천체",
+          "value": "소행성 디디모스",
+          "source": "dec01-small-didymos"
+        },
+        {
+          "label": "다트의 충돌 시험",
+          "value": "2022년 9월 26일",
+          "source": "dec01-small-didymos",
+          "detail": true
+        },
+        {
+          "label": "충돌 뒤 공전 주기의 변화",
+          "value": "디디모스를 한 바퀴 도는 시간이 약 33분 짧아졌어요.",
+          "source": "dec01-small-didymos",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec01-small-didymos",
+        "dec01-small-dart-final",
+        "dec01-small-dart-visual"
+      ]
+    },
+    {
+      "id": "dinkinesh",
+      "name": "딘키네시",
+      "en": "152830 Dinkinesh",
+      "aliases": [
+        "딩키네시",
+        "딘키네시",
+        "Dinkinesh",
+        "1999 VD57"
+      ],
+      "category": "asteroid",
+      "intro": "딘키네시는 작은 달을 데리고 있는 소행성이에요. 루시가 가까이 지나가며 달 셀람의 특별한 모양을 발견했어요.",
+      "prompt": "큰 천체 옆에 있는 작은 짝을 찾아볼까요?",
+      "facts": [
+        {
+          "label": "가장 넓은 쪽의 크기",
+          "value": "약 790 m",
+          "source": "dec01-small-dinkinesh",
+          "estimated": true
+        },
+        {
+          "label": "있는 곳",
+          "value": "화성과 목성 사이 소행성대",
+          "source": "dec01-small-dinkinesh"
+        },
+        {
+          "label": "루시가 가까이 지나간 날",
+          "value": "2023년 11월 1일",
+          "source": "dec01-small-dinkinesh-first",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec01-small-dinkinesh",
+        "dec01-small-dinkinesh-first",
+        "dec01-small-dinkinesh-departure",
+        "dec01-small-selam-name"
+      ]
+    },
+    {
+      "id": "selam",
+      "name": "셀람",
+      "en": "Selam",
+      "aliases": [
+        "Dinkinesh I",
+        "S/2023 (152830) 1",
+        "딘키네시의 위성"
+      ],
+      "category": "moon",
+      "intro": "셀람은 딘키네시 둘레를 도는 작은 달이에요. 비슷한 크기의 두 덩어리가 서로 맞닿아 있어요.",
+      "prompt": "셀람을 이루는 두 덩어리가 어디서 맞닿았는지 찾아볼까요?",
+      "facts": [
+        {
+          "label": "돌고 있는 천체",
+          "value": "소행성 딘키네시",
+          "source": "dec01-small-dinkinesh"
+        },
+        {
+          "label": "특별한 모양",
+          "value": "두 덩어리가 붙은 접촉 쌍체",
+          "source": "dec01-small-dinkinesh-departure"
+        },
+        {
+          "label": "각 덩어리의 대략적인 크기",
+          "value": "각각 약 220 m",
+          "source": "dec01-small-dinkinesh",
+          "detail": true,
+          "estimated": true
+        },
+        {
+          "label": "이름이 승인된 해",
+          "value": "2023년",
+          "source": "dec01-small-selam-name",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec01-small-dinkinesh",
+        "dec01-small-dinkinesh-first",
+        "dec01-small-dinkinesh-departure",
+        "dec01-small-selam-name"
+      ]
+    },
+    {
+      "id": "comet-borrelly",
+      "name": "보렐리 혜성",
+      "en": "19P/Borrelly",
+      "aliases": [
+        "보렐리",
+        "보렐리혜성",
+        "Borrelly"
+      ],
+      "category": "comet",
+      "intro": "보렐리 혜성의 단단한 중심은 길쭉한 닭다리처럼 생겼어요. 태양 가까이에서 얼음이 기체로 바뀌면 먼지도 함께 뿜어져 나와요.",
+      "prompt": "가운데의 매끈한 곳과 양끝의 거친 곳을 비교해 볼까요?",
+      "facts": [
+        {
+          "label": "혜성핵의 길이",
+          "value": "약 8 km",
+          "source": "dec01-small-borrelly",
+          "estimated": true
+        },
+        {
+          "label": "태양을 한 바퀴 도는 시간",
+          "value": "약 6.9년",
+          "source": "dec01-small-borrelly"
+        },
+        {
+          "label": "가까이 지나간 탐사선",
+          "value": "딥 스페이스 1 · 2001년",
+          "source": "dec01-small-borrelly",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec01-small-borrelly",
+        "dec01-small-borrelly-close",
+        "dec01-small-borrelly-terrain",
+        "dec01-small-borrelly-jets"
+      ]
+    },
+    {
+      "id": "comet-hartley-2",
+      "name": "하틀리 2 혜성",
+      "en": "103P/Hartley (Hartley 2)",
+      "aliases": [
+        "하틀리 혜성",
+        "Hartley 2",
+        "103P/Hartley"
+      ],
+      "category": "comet",
+      "intro": "하틀리 2는 땅콩처럼 가운데가 잘록한 혜성이에요. 거친 양끝에서 먼지와 얼음 알갱이를 뿜는 모습을 탐사선이 보았어요.",
+      "prompt": "잘록하고 매끈한 가운데와 울퉁불퉁한 양끝을 찾아볼까요?",
+      "facts": [
+        {
+          "label": "혜성핵의 긴 쪽 크기",
+          "value": "약 2 km",
+          "source": "dec01-small-hartley-intro",
+          "estimated": true
+        },
+        {
+          "label": "태양을 한 바퀴 도는 시간",
+          "value": "약 6.47년",
+          "source": "dec01-small-hartley"
+        },
+        {
+          "label": "가까이 관찰한 임무",
+          "value": "딥 임팩트 탐사선의 EPOXI 임무 · 2010년",
+          "source": "dec01-small-hartley",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec01-small-hartley",
+        "dec01-small-hartley-intro",
+        "dec01-small-hartley-close",
+        "dec01-small-hartley-flight"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "sun",
+      "to": "gaspra",
+      "forward": "태양을 도는 소천체",
+      "reverse": "내가 도는 별"
+    },
+    {
+      "from": "sun",
+      "to": "mathilde",
+      "forward": "태양을 도는 소천체",
+      "reverse": "내가 도는 별"
+    },
+    {
+      "from": "sun",
+      "to": "lutetia",
+      "forward": "태양을 도는 소천체",
+      "reverse": "내가 도는 별"
+    },
+    {
+      "from": "sun",
+      "to": "steins",
+      "forward": "태양을 도는 소천체",
+      "reverse": "내가 도는 별"
+    },
+    {
+      "from": "sun",
+      "to": "psyche",
+      "forward": "태양을 도는 소천체",
+      "reverse": "내가 도는 별"
+    },
+    {
+      "from": "sun",
+      "to": "apophis",
+      "forward": "태양을 도는 소천체",
+      "reverse": "내가 도는 별"
+    },
+    {
+      "from": "sun",
+      "to": "didymos",
+      "forward": "태양을 도는 소천체",
+      "reverse": "내가 도는 별"
+    },
+    {
+      "from": "sun",
+      "to": "dinkinesh",
+      "forward": "태양을 도는 소천체",
+      "reverse": "내가 도는 별"
+    },
+    {
+      "from": "sun",
+      "to": "comet-borrelly",
+      "forward": "태양을 도는 소천체",
+      "reverse": "내가 도는 별"
+    },
+    {
+      "from": "sun",
+      "to": "comet-hartley-2",
+      "forward": "태양을 도는 소천체",
+      "reverse": "내가 도는 별"
+    },
+    {
+      "from": "rosetta",
+      "to": "lutetia",
+      "forward": "2010년에 지나가며 관찰한 소행성",
+      "reverse": "가까이 지나가며 관찰한 탐사선"
+    },
+    {
+      "from": "rosetta",
+      "to": "steins",
+      "forward": "2008년에 지나가며 관찰한 소행성",
+      "reverse": "가까이 지나가며 관찰한 탐사선"
+    },
+    {
+      "from": "dinkinesh",
+      "to": "selam",
+      "forward": "이 소행성을 도는 달",
+      "reverse": "내가 도는 소행성"
+    },
+    {
+      "from": "lucy",
+      "to": "dinkinesh",
+      "forward": "2023년에 관찰한 소행성",
+      "reverse": "가까이 지나가며 관찰한 탐사선"
+    },
+    {
+      "from": "lucy",
+      "to": "selam",
+      "forward": "관측 중 발견한 소행성의 달",
+      "reverse": "이 달을 발견한 탐사선"
+    },
+    {
+      "from": "didymos",
+      "to": "dimorphos",
+      "forward": "이 소행성을 도는 달",
+      "reverse": "내가 도는 소행성"
+    },
+    {
+      "from": "dart",
+      "to": "dimorphos",
+      "forward": "충돌 시험으로 움직임을 바꾼 달",
+      "reverse": "움직임을 바꾼 충돌 시험 탐사선"
+    }
+  ],
+  "sources": {
+    "dec01-small-gaspra": {
+      "name": "NASA Photojournal — Gaspra Highest Resolution Mosaic",
+      "url": "https://science.nasa.gov/photojournal/gaspra-highest-resolution-mosaic/"
+    },
+    "dec01-small-gaspra-sequence": {
+      "name": "NASA Photojournal — Gaspra Approach Sequence",
+      "url": "https://science.nasa.gov/photojournal/gaspra-approach-sequence/"
+    },
+    "dec01-small-gaspra-first": {
+      "name": "NASA Photojournal — Gaspra First Image",
+      "url": "https://science.nasa.gov/photojournal/gaspra-first-image/"
+    },
+    "dec01-small-mathilde": {
+      "name": "NASA Photojournal — Two Views of Mathilde",
+      "url": "https://science.nasa.gov/photojournal/two-views-of-mathilde/"
+    },
+    "dec01-small-mathilde-first": {
+      "name": "NASA Photojournal — First NEAR Image of Mathilde",
+      "url": "https://science.nasa.gov/photojournal/first-near-image-of-mathilde/"
+    },
+    "dec01-small-mathilde-craters": {
+      "name": "NASA Photojournal — Abundance of Very Large Impact Craters on Mathilde",
+      "url": "https://science.nasa.gov/photojournal/abundance-of-very-large-impact-craters-on-mathilde/"
+    },
+    "dec01-small-lutetia": {
+      "name": "ESA — Rosetta Triumphs at Asteroid Lutetia",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Rosetta_triumphs_at_asteroid_Lutetia"
+    },
+    "dec01-small-lutetia-close": {
+      "name": "ESA — Lutetia at Closest Approach",
+      "url": "https://www.esa.int/media/lutetia-at-closest-approach-en-94514"
+    },
+    "dec01-small-lutetia-sequence": {
+      "name": "ESA — Asteroid Lutetia",
+      "url": "https://www.esa.int/media/asteroid-lutetia-en-118560"
+    },
+    "dec01-small-lutetia-farewell": {
+      "name": "ESA — Farewell Lutetia",
+      "url": "https://www.esa.int/ESA_Multimedia/Images/2014/07/Farewell_Lutetia"
+    },
+    "dec01-small-lutetia-size": {
+      "name": "ESA — Rosetta가 방문한 소행성들의 크기",
+      "url": "https://blogs.esa.int/rosetta/2014/03/11/on-this-day-in-2004-rosettas-asteroids-were-chosen/"
+    },
+    "dec01-small-steins": {
+      "name": "ESA — On This Day in 2004 Rosetta’s Asteroids Were Chosen",
+      "url": "https://blogs.esa.int/rosetta/2014/03/11/on-this-day-in-2004-rosettas-asteroids-were-chosen/"
+    },
+    "dec01-small-steins-close": {
+      "name": "ESA — Asteroid Steins A Diamond in Space",
+      "url": "https://www.esa.int/ESA_Multimedia/Images/2008/09/Asteroid_Steins_A_diamond_in_space3"
+    },
+    "dec01-small-steins-distant": {
+      "name": "ESA — Asteroid Steins Observed by Rosetta’s OSIRIS Camera",
+      "url": "https://www.esa.int/ESA_Multimedia/Images/2007/03/Asteroid_Steins_observed_by_Rosetta_s_OSIRIS_camera"
+    },
+    "dec01-small-steins-art": {
+      "name": "ESA — Artist’s Impression of Asteroid 2867 Steins",
+      "url": "https://www.esa.int/ESA_Multimedia/Images/2008/09/Artist_s_impression_of_asteroid_2867_Steins"
+    },
+    "dec01-small-steins-stats": {
+      "name": "ESA — Asteroid 2867 Steins A Portrait",
+      "url": "https://www.esa.int/Science_Exploration/Space_Science/Rosetta/Asteroid_2867_Steins_a_portrait"
+    },
+    "dec01-small-psyche": {
+      "name": "NASA — Asteroid Psyche Overview",
+      "url": "https://science.nasa.gov/solar-system/asteroids/16-psyche/"
+    },
+    "dec01-small-psyche-art-a": {
+      "name": "NASA Photojournal — Asteroid Psyche Illustration PIA24471",
+      "url": "https://science.nasa.gov/photojournal/asteroid-psyche-illustration/"
+    },
+    "dec01-small-psyche-art-b": {
+      "name": "NASA Photojournal — Asteroid Psyche Illustration PIA24472",
+      "url": "https://science.nasa.gov/photojournal/asteroid-psyche-illustration-2/"
+    },
+    "dec01-small-psyche-craft": {
+      "name": "NASA Photojournal — Psyche Spacecraft with Five-Panel Array",
+      "url": "https://science.nasa.gov/photojournal/artists-concept-of-psyche-spacecraft-with-five-panel-array/"
+    },
+    "dec01-small-apophis": {
+      "name": "NASA — Apophis Facts",
+      "url": "https://science.nasa.gov/solar-system/asteroids/apophis-facts/"
+    },
+    "dec01-small-apophis-radar": {
+      "name": "NASA Photojournal — Radar Observations of Asteroid 99942 Apophis",
+      "url": "https://science.nasa.gov/photojournal/radar-observations-of-asteroid-99942-apophis/"
+    },
+    "dec01-small-apophis-visual": {
+      "name": "NASA SVS — OSIRIS-APEX Mission Will Explore Asteroid Apophis",
+      "url": "https://svs.gsfc.nasa.gov/15101/"
+    },
+    "dec01-small-didymos": {
+      "name": "NASA — Didymos and Dimorphos",
+      "url": "https://science.nasa.gov/solar-system/asteroids/didymos/"
+    },
+    "dec01-small-dart-final": {
+      "name": "NASA — DART’s Final Images Prior to Impact",
+      "url": "https://www.nasa.gov/solar-system/darts-final-images-prior-to-impact/"
+    },
+    "dec01-small-dart-visual": {
+      "name": "NASA SVS — DART Double Asteroid Redirection Test",
+      "url": "https://svs.gsfc.nasa.gov/31194/"
+    },
+    "dec01-small-dinkinesh": {
+      "name": "NASA — Dinkinesh",
+      "url": "https://science.nasa.gov/solar-system/asteroids/dinkinesh/"
+    },
+    "dec01-small-dinkinesh-first": {
+      "name": "NASA — Lucy Spacecraft Discovers 2nd Asteroid During Dinkinesh Flyby",
+      "url": "https://www.nasa.gov/image-article/nasas-lucy-spacecraft-discovers-2nd-asteroid-during-dinkinesh-flyby/"
+    },
+    "dec01-small-dinkinesh-departure": {
+      "name": "NASA — Lucy Observes First Contact Binary Orbiting Asteroid",
+      "url": "https://science.nasa.gov/missions/lucy/nasas-lucy-surprises-again-observes-1st-ever-contact-binary-orbiting-asteroid/"
+    },
+    "dec01-small-selam-name": {
+      "name": "NASA — Satellite Discovered by Lucy Mission Gets Name",
+      "url": "https://science.nasa.gov/blogs/lucy/2023/11/29/satellite-discovered-by-nasas-lucy-mission-gets-name/"
+    },
+    "dec01-small-borrelly": {
+      "name": "NASA — Comet 19P Borrelly",
+      "url": "https://science.nasa.gov/solar-system/comets/19p-borrelly/"
+    },
+    "dec01-small-borrelly-close": {
+      "name": "NASA Photojournal — Highest Resolution Comet Picture Deep Space 1",
+      "url": "https://science.nasa.gov/photojournal/highest-resolution-comet-picture-ever-reveals-rugged-terrain-deep-space-1/"
+    },
+    "dec01-small-borrelly-terrain": {
+      "name": "NASA Photojournal — Comet Borrelly’s Varied Landscape",
+      "url": "https://science.nasa.gov/photojournal/comet-borrellys-varied-landscape/"
+    },
+    "dec01-small-borrelly-jets": {
+      "name": "NASA Photojournal — Jets on Comet Borrelly",
+      "url": "https://science.nasa.gov/photojournal/jets-on-comet-borrelly/"
+    },
+    "dec01-small-hartley": {
+      "name": "NASA — Comet 103P Hartley Hartley 2",
+      "url": "https://science.nasa.gov/solar-system/comets/103p-hartley-hartley-2/"
+    },
+    "dec01-small-hartley-intro": {
+      "name": "NASA Photojournal — Introducing Comet Hartley 2",
+      "url": "https://science.nasa.gov/photojournal/introducing-comet-hartley-2/"
+    },
+    "dec01-small-hartley-close": {
+      "name": "NASA Photojournal — Up Close and Personal with Hartley 2",
+      "url": "https://science.nasa.gov/photojournal/up-close-and-personal-with-hartley-2/"
+    },
+    "dec01-small-hartley-flight": {
+      "name": "NASA Photojournal — Flight of the Comet",
+      "url": "https://science.nasa.gov/photojournal/flight-of-the-comet/"
+    }
+  }
+}

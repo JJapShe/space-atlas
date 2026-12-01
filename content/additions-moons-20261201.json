@@ -1,0 +1,724 @@
+{
+  "objects": [
+    {
+      "id": "amalthea",
+      "name": "아말티아",
+      "en": "Amalthea",
+      "aliases": [
+        "아말테아",
+        "Jupiter V"
+      ],
+      "category": "moon",
+      "region": "outer-planets",
+      "intro": "아말티아는 목성 가까이를 도는 울퉁불퉁한 달이에요. 목성 주위를 반나절쯤이면 한 바퀴 돌아요.",
+      "prompt": "사진 두 장에서 같은 밝은 줄을 찾아볼까요?",
+      "facts": [
+        {
+          "label": "평균 반지름",
+          "value": "약 83.5 km",
+          "source": "nasa-moon-amalthea"
+        },
+        {
+          "label": "목성을 한 바퀴 도는 시간",
+          "value": "약 0.498일, 약 12시간",
+          "source": "nasa-moon-amalthea"
+        },
+        {
+          "label": "모양",
+          "value": "둥근 공보다 길쭉한 감자에 가까워요",
+          "source": "nasa-moon-amalthea"
+        },
+        {
+          "label": "목성 중심까지의 궤도 거리",
+          "value": "약 181,400 km",
+          "source": "nasa-moon-amalthea",
+          "detail": true
+        },
+        {
+          "label": "고리와의 연결",
+          "value": "테베와 함께 목성의 희미한 고리에 재료를 보태요",
+          "source": "nasa-moon-amalthea",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "nasa-moon-amalthea",
+        "kasi-moon-names-20261201"
+      ]
+    },
+    {
+      "id": "hyperion",
+      "name": "히페리온",
+      "en": "Hyperion",
+      "aliases": [
+        "하이페리온",
+        "Saturn VII"
+      ],
+      "category": "moon",
+      "region": "outer-planets",
+      "intro": "히페리온은 구멍이 숭숭 난 스펀지처럼 보이는 토성의 달이에요. 빙글빙글 도는 자세와 속도가 일정하지 않아요.",
+      "prompt": "겉면에서 깊고 어두운 동그라미를 몇 개 찾아볼까요?",
+      "facts": [
+        {
+          "label": "세 방향으로 잰 크기",
+          "value": "약 410 × 260 × 220 km",
+          "source": "nasa-moon-hyperion"
+        },
+        {
+          "label": "토성을 한 바퀴 도는 시간",
+          "value": "약 21일",
+          "source": "nasa-moon-hyperion"
+        },
+        {
+          "label": "도는 모습",
+          "value": "몸의 회전 방향과 속도가 불규칙해요",
+          "source": "nasa-moon-hyperion"
+        },
+        {
+          "label": "토성까지의 평균 거리",
+          "value": "약 1,500,000 km",
+          "source": "nasa-moon-hyperion",
+          "detail": true
+        },
+        {
+          "label": "타이탄과의 연결",
+          "value": "타이탄의 중력이 궤도와 회전에 영향을 줘요",
+          "source": "nasa-moon-hyperion",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "nasa-moon-hyperion",
+        "kasi-moon-names-20261201",
+        "kasi-saturn-moon-names-20261201"
+      ]
+    },
+    {
+      "id": "phoebe",
+      "name": "포에베",
+      "en": "Phoebe",
+      "aliases": [
+        "페베",
+        "Saturn IX"
+      ],
+      "category": "moon",
+      "region": "outer-planets",
+      "intro": "포에베는 토성에서 멀리 떨어져 도는 어두운 달이에요. 토성의 많은 달과 반대 방향으로 돌아요.",
+      "prompt": "어두운 땅 위에서 밝게 보이는 작은 충돌구를 찾아볼까요?",
+      "facts": [
+        {
+          "label": "평균 반지름",
+          "value": "약 106.5 km",
+          "source": "nasa-moon-phoebe"
+        },
+        {
+          "label": "공전 방향",
+          "value": "토성의 많은 달과 반대인 역행이에요",
+          "source": "nasa-moon-phoebe"
+        },
+        {
+          "label": "토성을 한 바퀴 도는 시간",
+          "value": "약 18개월",
+          "source": "nasa-moon-phoebe"
+        },
+        {
+          "label": "토성까지의 궤도 거리",
+          "value": "약 12,952,000 km",
+          "source": "nasa-moon-phoebe",
+          "detail": true
+        },
+        {
+          "label": "스스로 한 바퀴 도는 시간",
+          "value": "약 9시간",
+          "source": "nasa-moon-phoebe",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "nasa-moon-phoebe",
+        "kasi-moon-names-20261201",
+        "kasi-saturn-moon-names-20261201"
+      ]
+    },
+    {
+      "id": "janus",
+      "name": "야누스",
+      "en": "Janus",
+      "aliases": [
+        "아누스",
+        "Saturn X"
+      ],
+      "category": "moon",
+      "region": "outer-planets",
+      "intro": "야누스는 에피메테우스와 나란히 토성을 도는 달이에요. 두 달은 가까운 두 길에서 안쪽과 바깥쪽 자리를 바꾸어요.",
+      "prompt": "야누스와 에피메테우스 중 어느 쪽의 몸집이 더 큰지 설명에서 찾아볼까요?",
+      "facts": [
+        {
+          "label": "세 방향으로 잰 크기",
+          "value": "약 196 × 192 × 150 km",
+          "source": "nasa-moon-janus"
+        },
+        {
+          "label": "토성을 한 바퀴 도는 시간",
+          "value": "약 17시간",
+          "source": "nasa-moon-janus"
+        },
+        {
+          "label": "궤도를 나누는 짝",
+          "value": "에피메테우스",
+          "source": "nasa-moon-janus"
+        },
+        {
+          "label": "안팎 궤도를 바꾸는 간격",
+          "value": "약 4년",
+          "source": "nasa-moon-janus",
+          "detail": true
+        },
+        {
+          "label": "두 달의 크기 비교",
+          "value": "야누스가 에피메테우스보다 커요",
+          "source": "nasa-moon-janus",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "nasa-moon-janus",
+        "kasi-moon-names-20261201",
+        "kasi-saturn-moon-names-20261201"
+      ]
+    },
+    {
+      "id": "epimetheus",
+      "name": "에피메테우스",
+      "en": "Epimetheus",
+      "aliases": [
+        "Saturn XI"
+      ],
+      "category": "moon",
+      "region": "outer-planets",
+      "intro": "에피메테우스는 야누스보다 작은 토성의 달이에요. 울퉁불퉁한 표면에 돌이 부딪친 자국이 많이 남아 있어요.",
+      "prompt": "확대 사진에서 작은 충돌구 위에 겹쳐 생긴 다른 충돌구를 찾아볼까요?",
+      "facts": [
+        {
+          "label": "세 방향으로 잰 크기",
+          "value": "약 135 × 108 × 105 km",
+          "source": "nasa-moon-epimetheus"
+        },
+        {
+          "label": "토성을 한 바퀴 도는 시간",
+          "value": "약 17시간",
+          "source": "nasa-moon-epimetheus"
+        },
+        {
+          "label": "궤도를 나누는 짝",
+          "value": "야누스",
+          "source": "nasa-moon-epimetheus"
+        },
+        {
+          "label": "안팎 궤도를 바꾸는 간격",
+          "value": "약 4년",
+          "source": "nasa-moon-epimetheus",
+          "detail": true
+        },
+        {
+          "label": "토성 중심까지의 궤도 거리",
+          "value": "약 151,000 km",
+          "source": "nasa-moon-epimetheus",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "nasa-moon-epimetheus",
+        "kasi-moon-names-20261201",
+        "kasi-saturn-moon-names-20261201"
+      ]
+    },
+    {
+      "id": "ariel",
+      "name": "아리엘",
+      "en": "Ariel",
+      "aliases": [
+        "Uranus I"
+      ],
+      "category": "moon",
+      "region": "outer-planets",
+      "intro": "아리엘은 천왕성을 도는 얼음과 암석의 달이에요. 겉면에는 서로 가로지르는 긴 골짜기가 있어요.",
+      "prompt": "사진에서 동그란 충돌구와 길게 뻗은 골짜기를 하나씩 찾아볼까요?",
+      "facts": [
+        {
+          "label": "지름",
+          "value": "약 1,200 km",
+          "source": "nasa-pia00041-ariel"
+        },
+        {
+          "label": "눈에 띄는 지형",
+          "value": "길게 이어지는 골짜기와 단층",
+          "source": "nasa-moon-ariel"
+        },
+        {
+          "label": "발견된 해",
+          "value": "1851년",
+          "source": "nasa-moon-ariel"
+        },
+        {
+          "label": "얼음과 암석",
+          "value": "큰 천왕성 위성들처럼 물얼음과 암석이 많이 섞여 있을 것으로 봐요",
+          "source": "nasa-moon-ariel",
+          "detail": true
+        },
+        {
+          "label": "천왕성을 향하는 면",
+          "value": "공전하는 동안 거의 같은 면을 천왕성으로 향해요",
+          "source": "nasa-moon-ariel",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "nasa-moon-ariel",
+        "kasi-moon-names-20261201",
+        "nasa-pia00041-ariel"
+      ]
+    },
+    {
+      "id": "proteus",
+      "name": "프로테우스",
+      "en": "Proteus",
+      "aliases": [
+        "프로테우스 위성",
+        "Neptune VIII",
+        "S/1989 N 1"
+      ],
+      "category": "moon",
+      "region": "outer-planets",
+      "intro": "프로테우스는 해왕성을 도는 어두운 달이에요. 둥근 공처럼 매끈하지 않고 각진 부분이 있어요.",
+      "prompt": "보이저 사진에서 밝은 부분의 가장자리가 매끈한 원인지 살펴볼까요?",
+      "facts": [
+        {
+          "label": "평균 반지름",
+          "value": "약 200 km",
+          "source": "nasa-pia00055-proteus"
+        },
+        {
+          "label": "해왕성을 한 바퀴 도는 시간",
+          "value": "약 27시간",
+          "source": "nasa-moon-proteus"
+        },
+        {
+          "label": "발견한 탐사선",
+          "value": "1989년의 보이저 2호",
+          "source": "nasa-moon-proteus"
+        },
+        {
+          "label": "도는 방향",
+          "value": "해왕성이 자전하는 방향과 같은 쪽이에요",
+          "source": "nasa-moon-proteus",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "nasa-moon-proteus",
+        "kasi-moon-names-20261201",
+        "nasa-pia00055-proteus"
+      ]
+    },
+    {
+      "id": "pan",
+      "name": "판",
+      "en": "Pan",
+      "aliases": [
+        "Saturn XVIII"
+      ],
+      "category": "moon",
+      "region": "outer-planets",
+      "intro": "판은 토성 고리의 좁은 틈 안을 도는 작은 달이에요. 가운데가 볼록하고 둘레가 솟아 있어 만두처럼 보여요.",
+      "prompt": "두 사진에서 몸통 둘레를 감싼 얇은 산등성이를 찾아볼까요?",
+      "facts": [
+        {
+          "label": "평균 반지름",
+          "value": "약 14.1 km",
+          "source": "nasa-moon-pan"
+        },
+        {
+          "label": "토성을 한 바퀴 도는 시간",
+          "value": "약 13.8시간",
+          "source": "nasa-moon-pan"
+        },
+        {
+          "label": "고리 속 위치",
+          "value": "A 고리의 엔케 간극 안",
+          "source": "nasa-moon-pan"
+        },
+        {
+          "label": "고리와의 작용",
+          "value": "중력으로 고리 입자를 밀고 당겨 틈을 유지해요",
+          "source": "nasa-moon-pan",
+          "detail": true
+        },
+        {
+          "label": "토성 중심까지의 궤도 거리",
+          "value": "약 134,000 km",
+          "source": "nasa-moon-pan",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "nasa-moon-pan",
+        "kasi-moon-names-20261201",
+        "kasi-saturn-moon-names-20261201"
+      ]
+    },
+    {
+      "id": "atlas",
+      "name": "아틀라스",
+      "en": "Atlas",
+      "aliases": [
+        "Saturn XV"
+      ],
+      "category": "moon",
+      "region": "outer-planets",
+      "intro": "아틀라스는 토성의 A 고리 바깥 가장자리 가까이를 도는 달이에요. 허리 둘레가 넓게 솟아 접시 같은 모양이에요.",
+      "prompt": "가운데 몸통과 그 둘레의 넓은 테두리를 구분해 볼까요?",
+      "facts": [
+        {
+          "label": "평균 반지름",
+          "value": "약 15.1 km",
+          "source": "nasa-moon-atlas"
+        },
+        {
+          "label": "토성을 한 바퀴 도는 시간",
+          "value": "약 14.4시간",
+          "source": "nasa-moon-atlas"
+        },
+        {
+          "label": "고리와의 위치",
+          "value": "A 고리 바깥 가장자리 부근",
+          "source": "nasa-moon-atlas"
+        },
+        {
+          "label": "토성 중심까지의 궤도 거리",
+          "value": "약 137,670 km",
+          "source": "nasa-moon-atlas",
+          "detail": true
+        },
+        {
+          "label": "눈에 띄는 지형",
+          "value": "적도 둘레로 솟은 넓은 산등성이",
+          "source": "nasa-moon-atlas",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "nasa-moon-atlas",
+        "kasi-moon-names-20261201",
+        "kasi-saturn-moon-names-20261201"
+      ]
+    },
+    {
+      "id": "prometheus",
+      "name": "프로메테우스",
+      "en": "Prometheus",
+      "aliases": [
+        "Saturn XVI"
+      ],
+      "category": "moon",
+      "region": "outer-planets",
+      "intro": "프로메테우스는 토성의 가느다란 F 고리 가까이를 도는 달이에요. 중력으로 고리 입자를 끌어당겨 길쭉한 무늬를 만들어요.",
+      "prompt": "추가 사진에서 달 옆으로 길게 끌려 나온 고리의 줄을 찾아볼까요?",
+      "facts": [
+        {
+          "label": "평균 반지름",
+          "value": "약 43.1 km",
+          "source": "nasa-moon-prometheus"
+        },
+        {
+          "label": "토성을 한 바퀴 도는 시간",
+          "value": "약 14.7시간",
+          "source": "nasa-moon-prometheus"
+        },
+        {
+          "label": "F 고리와의 위치",
+          "value": "고리 안쪽을 돌아요",
+          "source": "nasa-moon-prometheus"
+        },
+        {
+          "label": "토성 중심까지의 궤도 거리",
+          "value": "약 139,000 km",
+          "source": "nasa-moon-prometheus",
+          "detail": true
+        },
+        {
+          "label": "몸의 모습",
+          "value": "길쭉하고 울퉁불퉁하며 충돌구가 있어요",
+          "source": "nasa-moon-prometheus",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "nasa-moon-prometheus",
+        "kasi-moon-names-20261201",
+        "nasa-pia08303-prometheus-ring",
+        "kasi-saturn-moon-names-20261201"
+      ]
+    },
+    {
+      "id": "pandora",
+      "name": "판도라",
+      "en": "Pandora",
+      "aliases": [
+        "Saturn XVII"
+      ],
+      "category": "moon",
+      "region": "outer-planets",
+      "intro": "판도라는 토성의 F 고리 가까이에서 도는 작은 달이에요. 표면과 충돌구가 고운 얼음 알갱이로 덮여 있어요.",
+      "prompt": "사진에서 울퉁불퉁한 윤곽과 완만하게 덮인 충돌구를 찾아볼까요?",
+      "facts": [
+        {
+          "label": "평균 반지름",
+          "value": "약 40.7 km",
+          "source": "nasa-moon-pandora"
+        },
+        {
+          "label": "토성을 한 바퀴 도는 시간",
+          "value": "약 15.1시간",
+          "source": "nasa-moon-pandora"
+        },
+        {
+          "label": "표면의 덮개",
+          "value": "먼지 크기의 고운 얼음 알갱이",
+          "source": "nasa-moon-pandora"
+        },
+        {
+          "label": "토성 중심까지의 궤도 거리",
+          "value": "약 142,000 km",
+          "source": "nasa-moon-pandora",
+          "detail": true
+        },
+        {
+          "label": "고리와의 작용",
+          "value": "F 고리 입자들의 움직임을 흔들어요",
+          "source": "nasa-moon-pandora",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "nasa-moon-pandora",
+        "kasi-moon-names-20261201",
+        "kasi-saturn-moon-names-20261201"
+      ]
+    },
+    {
+      "id": "helene",
+      "name": "헬레네",
+      "en": "Helene",
+      "aliases": [
+        "Dione B",
+        "Saturn XII"
+      ],
+      "category": "moon",
+      "region": "outer-planets",
+      "intro": "헬레네는 큰 달 디오네와 같은 길을 따라 토성을 돌아요. 디오네 앞쪽에 자리 잡은 작은 길동무예요.",
+      "prompt": "헬레네가 디오네를 도는지, 토성을 도는지 관계 버튼에서 확인해 볼까요?",
+      "facts": [
+        {
+          "label": "평균 반지름",
+          "value": "약 17.6 km",
+          "source": "nasa-moon-helene"
+        },
+        {
+          "label": "토성을 한 바퀴 도는 시간",
+          "value": "약 2.7일",
+          "source": "nasa-moon-helene"
+        },
+        {
+          "label": "디오네와의 관계",
+          "value": "같은 궤도를 앞서 도는 트로이 위성이에요",
+          "source": "nasa-moon-helene"
+        },
+        {
+          "label": "디오네보다 앞선 각도",
+          "value": "약 60°",
+          "source": "nasa-pia12653-helene-orbit",
+          "detail": true
+        },
+        {
+          "label": "토성 중심까지의 궤도 거리",
+          "value": "약 377,400 km",
+          "source": "nasa-moon-helene",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "nasa-moon-helene",
+        "kasi-moon-names-20261201",
+        "nasa-pia12653-helene-orbit",
+        "kasi-saturn-moon-names-20261201"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "jupiter",
+      "to": "amalthea",
+      "forward": "목성의 위성",
+      "reverse": "이 위성이 도는 행성"
+    },
+    {
+      "from": "saturn",
+      "to": "hyperion",
+      "forward": "토성의 위성",
+      "reverse": "이 위성이 도는 행성"
+    },
+    {
+      "from": "saturn",
+      "to": "phoebe",
+      "forward": "토성의 위성",
+      "reverse": "이 위성이 도는 행성"
+    },
+    {
+      "from": "saturn",
+      "to": "janus",
+      "forward": "토성의 위성",
+      "reverse": "이 위성이 도는 행성"
+    },
+    {
+      "from": "saturn",
+      "to": "epimetheus",
+      "forward": "토성의 위성",
+      "reverse": "이 위성이 도는 행성"
+    },
+    {
+      "from": "uranus",
+      "to": "ariel",
+      "forward": "천왕성의 위성",
+      "reverse": "이 위성이 도는 행성"
+    },
+    {
+      "from": "neptune",
+      "to": "proteus",
+      "forward": "해왕성의 위성",
+      "reverse": "이 위성이 도는 행성"
+    },
+    {
+      "from": "saturn",
+      "to": "pan",
+      "forward": "토성의 위성",
+      "reverse": "이 위성이 도는 행성"
+    },
+    {
+      "from": "saturn",
+      "to": "atlas",
+      "forward": "토성의 위성",
+      "reverse": "이 위성이 도는 행성"
+    },
+    {
+      "from": "saturn",
+      "to": "prometheus",
+      "forward": "토성의 위성",
+      "reverse": "이 위성이 도는 행성"
+    },
+    {
+      "from": "saturn",
+      "to": "pandora",
+      "forward": "토성의 위성",
+      "reverse": "이 위성이 도는 행성"
+    },
+    {
+      "from": "saturn",
+      "to": "helene",
+      "forward": "토성의 위성",
+      "reverse": "이 위성이 도는 행성"
+    },
+    {
+      "from": "janus",
+      "to": "epimetheus",
+      "forward": "안팎 궤도를 번갈아 쓰는 달",
+      "reverse": "안팎 궤도를 번갈아 쓰는 달"
+    },
+    {
+      "from": "titan",
+      "to": "hyperion",
+      "forward": "타이탄의 중력이 궤도와 회전에 영향을 주는 달",
+      "reverse": "이 달의 궤도와 회전에 영향을 주는 타이탄"
+    },
+    {
+      "from": "dione",
+      "to": "helene",
+      "forward": "같은 궤도를 앞서 도는 트로이 위성",
+      "reverse": "같은 궤도를 뒤따르는 큰 달"
+    }
+  ],
+  "sources": {
+    "kasi-moon-names-20261201": {
+      "name": "한국천문연구원 · 위성비교와 한글 표기",
+      "url": "https://astro.kasi.re.kr/learning/pageView/5118"
+    },
+    "kasi-saturn-moon-names-20261201": {
+      "name": "한국천문연구원 · 토성의 위성",
+      "url": "https://astro.kasi.re.kr/learning/pageView/5155"
+    },
+    "nasa-pia00041-ariel": {
+      "name": "NASA Photojournal · 보이저 2호의 아리엘 컬러 합성",
+      "url": "https://science.nasa.gov/photojournal/ariel-highest-resolution-color-picture/"
+    },
+    "nasa-pia00055-proteus": {
+      "name": "NASA Photojournal · 프로테우스 1989N1",
+      "url": "https://science.nasa.gov/photojournal/1989n1/"
+    },
+    "nasa-moon-amalthea": {
+      "name": "NASA Science · Amalthea",
+      "url": "https://science.nasa.gov/jupiter/jupiter-moons/amalthea/"
+    },
+    "nasa-moon-hyperion": {
+      "name": "NASA Science · Hyperion",
+      "url": "https://science.nasa.gov/saturn/moons/hyperion/"
+    },
+    "nasa-moon-phoebe": {
+      "name": "NASA Science · Phoebe",
+      "url": "https://science.nasa.gov/saturn/moons/phoebe/"
+    },
+    "nasa-moon-janus": {
+      "name": "NASA Science · Janus",
+      "url": "https://science.nasa.gov/saturn/moons/janus/"
+    },
+    "nasa-moon-epimetheus": {
+      "name": "NASA Science · Epimetheus",
+      "url": "https://science.nasa.gov/saturn/moons/epimetheus/"
+    },
+    "nasa-moon-ariel": {
+      "name": "NASA Science · Ariel",
+      "url": "https://science.nasa.gov/uranus/moons/ariel/"
+    },
+    "nasa-moon-proteus": {
+      "name": "NASA Science · Proteus",
+      "url": "https://science.nasa.gov/neptune/moons/proteus/"
+    },
+    "nasa-moon-pan": {
+      "name": "NASA Science · Pan",
+      "url": "https://science.nasa.gov/saturn/moons/pan/"
+    },
+    "nasa-moon-atlas": {
+      "name": "NASA Science · Atlas",
+      "url": "https://science.nasa.gov/saturn/moons/atlas/"
+    },
+    "nasa-moon-prometheus": {
+      "name": "NASA Science · Prometheus",
+      "url": "https://science.nasa.gov/saturn/moons/prometheus/"
+    },
+    "nasa-moon-pandora": {
+      "name": "NASA Science · Pandora",
+      "url": "https://science.nasa.gov/saturn/moons/pandora/"
+    },
+    "nasa-moon-helene": {
+      "name": "NASA Science · Helene",
+      "url": "https://science.nasa.gov/saturn/moons/helene/"
+    },
+    "nasa-pia12653-helene-orbit": {
+      "name": "NASA Photojournal · 헬레네가 디오네보다 약 60° 앞선 궤도",
+      "url": "https://science.nasa.gov/photojournal/closest-view-of-helene/"
+    },
+    "nasa-pia08303-prometheus-ring": {
+      "name": "NASA Photojournal · 프로메테우스가 F 고리에서 끌어낸 입자",
+      "url": "https://science.nasa.gov/photojournal/the-hand-of-prometheus/"
+    }
+  }
+}

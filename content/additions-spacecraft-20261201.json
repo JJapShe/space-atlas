@@ -1,0 +1,495 @@
+{
+  "objects": [
+    {
+      "id": "galileo",
+      "name": "갈릴레오",
+      "en": "Galileo",
+      "aliases": [
+        "갈릴레오 탐사선",
+        "Galileo orbiter"
+      ],
+      "category": "spacecraft",
+      "intro": "목성 둘레를 돌며 구름과 위성들을 자세히 살펴본 탐사선이에요. 가는 길에는 소행성도 가까이에서 찍었어요.",
+      "prompt": "사진에서 우주왕복선의 짐칸을 떠나는 탐사선을 찾아볼까요?",
+      "facts": [
+        {
+          "label": "주로 탐사한 곳",
+          "value": "목성과 그 위성들",
+          "source": "dec26-craft-galileo"
+        },
+        {
+          "label": "목성 둘레를 돌기 시작한 해",
+          "value": "1995년",
+          "source": "dec26-craft-galileo"
+        },
+        {
+          "label": "지구에서 떠난 날",
+          "value": "1989년 10월 18일",
+          "source": "dec26-craft-galileo",
+          "detail": true
+        },
+        {
+          "label": "목성 둘레를 돈 횟수",
+          "value": "임무가 끝날 때까지 34바퀴를 돌았어요.",
+          "source": "dec26-craft-galileo",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec26-craft-galileo",
+        "dec26-craft-galileo-deploy",
+        "dec26-craft-galileo-launch",
+        "dec26-craft-galileo-gaspra"
+      ]
+    },
+    {
+      "id": "near-shoemaker",
+      "name": "니어 슈메이커",
+      "en": "NEAR Shoemaker",
+      "aliases": [
+        "NEAR",
+        "니어 탐사선",
+        "니어-슈메이커",
+        "Near Earth Asteroid Rendezvous"
+      ],
+      "category": "spacecraft",
+      "intro": "소행성 에로스 둘레를 돌며 표면을 살펴본 탐사선이에요. 관측을 마친 뒤에는 에로스 땅에도 내려앉았어요.",
+      "prompt": "상상도에서 태양빛을 받는 넓은 판 네 장을 찾아볼까요?",
+      "facts": [
+        {
+          "label": "주로 탐사한 소행성",
+          "value": "에로스",
+          "source": "dec26-craft-near"
+        },
+        {
+          "label": "에로스에 내려앉은 해",
+          "value": "2001년",
+          "source": "dec26-craft-near"
+        },
+        {
+          "label": "지구에서 떠난 날",
+          "value": "1996년 2월 17일",
+          "source": "dec26-craft-near",
+          "detail": true
+        },
+        {
+          "label": "먼저 지나간 다른 소행성",
+          "value": "1997년에 마틸데를 가까이 지나며 관측했어요.",
+          "source": "dec26-craft-near",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec26-craft-near",
+        "dec26-craft-near-art",
+        "dec26-craft-near-boulders",
+        "dec26-craft-near-landing"
+      ]
+    },
+    {
+      "id": "deep-impact",
+      "name": "딥 임팩트",
+      "en": "Deep Impact",
+      "aliases": [
+        "딥임팩트",
+        "EPOXI",
+        "에폭시",
+        "Deep Impact flyby spacecraft"
+      ],
+      "category": "spacecraft",
+      "intro": "작은 충돌체를 혜성에 보내 속의 물질을 살펴본 탐사선이에요. 나머지 본체는 곁을 지나며 충돌 모습을 카메라로 지켜봤어요.",
+      "prompt": "작은 충돌체와 사진을 찍는 본체는 왜 서로 떨어져야 했을까요?",
+      "facts": [
+        {
+          "label": "충돌체를 보낸 혜성",
+          "value": "템펠 1",
+          "source": "dec26-craft-deep-impact"
+        },
+        {
+          "label": "충돌을 관측한 해",
+          "value": "2005년",
+          "source": "dec26-craft-deep-impact"
+        },
+        {
+          "label": "지구에서 떠난 날",
+          "value": "2005년 1월 12일",
+          "source": "dec26-craft-deep-impact",
+          "detail": true
+        },
+        {
+          "label": "나중에 가까이 지나간 혜성",
+          "value": "본체는 2010년 하틀리 2도 가까이서 관측했어요.",
+          "source": "dec26-craft-deep-impact",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec26-craft-deep-impact",
+        "dec26-craft-deep-build",
+        "dec26-craft-deep-separate",
+        "dec26-craft-deep-flash"
+      ]
+    },
+    {
+      "id": "stardust",
+      "name": "스타더스트",
+      "en": "Stardust",
+      "aliases": [
+        "스타더스트 탐사선",
+        "Stardust-NExT",
+        "스타더스트 넥스트"
+      ],
+      "category": "spacecraft",
+      "intro": "혜성 곁을 지나며 먼지 알갱이를 모은 탐사선이에요. 모은 먼지는 작은 귀환 캡슐에 담아 지구로 보냈어요.",
+      "prompt": "아주 작은 혜성 먼지를 지구로 가져오면 무엇으로 자세히 볼 수 있을까요?",
+      "facts": [
+        {
+          "label": "먼지를 모은 혜성",
+          "value": "빌트 2",
+          "source": "dec26-craft-stardust"
+        },
+        {
+          "label": "표본이 지구로 돌아온 해",
+          "value": "2006년",
+          "source": "dec26-craft-stardust"
+        },
+        {
+          "label": "지구에서 떠난 날",
+          "value": "1999년 2월 7일",
+          "source": "dec26-craft-stardust",
+          "detail": true
+        },
+        {
+          "label": "다음으로 관측한 혜성",
+          "value": "연장 임무에서 2011년 템펠 1을 가까이 지나갔어요.",
+          "source": "dec26-craft-stardust",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec26-craft-stardust",
+        "dec26-craft-stardust-art",
+        "dec26-craft-stardust-jets",
+        "dec26-craft-stardust-grain"
+      ]
+    },
+    {
+      "id": "hayabusa",
+      "name": "하야부사",
+      "en": "Hayabusa",
+      "aliases": [
+        "하야부사 1호",
+        "하야부사 탐사선",
+        "MUSES-C",
+        "はやぶさ"
+      ],
+      "category": "spacecraft",
+      "intro": "소행성 이토카와에 다녀온 일본의 탐사선이에요. 표면에서 얻은 아주 작은 알갱이들을 캡슐에 담아 지구로 보냈어요.",
+      "prompt": "상상도의 탐사선 아래에 있는 길쭉한 관은 소행성의 어디에 닿아야 할까요?",
+      "facts": [
+        {
+          "label": "표본을 모은 소행성",
+          "value": "이토카와",
+          "source": "dec26-craft-hayabusa"
+        },
+        {
+          "label": "표본이 돌아온 해",
+          "value": "2010년",
+          "source": "dec26-craft-hayabusa"
+        },
+        {
+          "label": "지구에서 떠난 날",
+          "value": "2003년 5월 9일",
+          "source": "dec26-craft-hayabusa",
+          "detail": true
+        },
+        {
+          "label": "탐사 방식",
+          "value": "소행성 가까이에 머물며 표면에 내려갔다 다시 떠올랐어요.",
+          "source": "dec26-craft-hayabusa",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec26-craft-hayabusa",
+        "dec26-craft-hayabusa-art",
+        "dec26-craft-hayabusa-rocks",
+        "dec26-craft-hayabusa-shape"
+      ]
+    },
+    {
+      "id": "hayabusa2",
+      "name": "하야부사 2호",
+      "en": "Hayabusa2",
+      "aliases": [
+        "하야부사2",
+        "Hayabusa 2",
+        "はやぶさ2"
+      ],
+      "category": "spacecraft",
+      "intro": "소행성 류구의 표면과 그 아래에서 표본을 모은 일본의 탐사선이에요. 작은 로버도 보내어 바위 땅을 살펴보았어요.",
+      "prompt": "탐사선에서 내려보낸 작은 로버는 류구에서 어떤 땅을 보았을까요?",
+      "facts": [
+        {
+          "label": "표본을 모은 소행성",
+          "value": "류구",
+          "source": "dec26-craft-hayabusa2"
+        },
+        {
+          "label": "표본이 지구로 돌아온 해",
+          "value": "2020년",
+          "source": "dec26-craft-hayabusa2"
+        },
+        {
+          "label": "지구에서 떠난 날",
+          "value": "2014년 12월 3일",
+          "source": "dec26-craft-hayabusa2",
+          "detail": true
+        },
+        {
+          "label": "류구 표면에 내려간 횟수",
+          "value": "2019년에 표본 채집을 위해 두 차례 내려갔어요.",
+          "source": "dec26-craft-hayabusa2",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec26-craft-hayabusa2",
+        "dec26-craft-hayabusa2-hardware",
+        "dec26-craft-hayabusa2-ryugu",
+        "dec26-craft-hayabusa2-rover"
+      ]
+    },
+    {
+      "id": "psyche-spacecraft",
+      "name": "사이키 탐사선",
+      "en": "Psyche Spacecraft",
+      "aliases": [
+        "프시케 탐사선",
+        "Psyche mission",
+        "사이키 미션"
+      ],
+      "category": "spacecraft",
+      "intro": "금속 성분이 많은 소행성 사이키를 연구하러 가는 탐사선이에요. 큰 태양 전지판에서 얻은 전기로 추진 장치를 움직여요.",
+      "prompt": "상상도에서 태양빛을 모으는 넓은 판과 푸른 추진 장치의 빛을 찾아볼까요?",
+      "facts": [
+        {
+          "label": "목표로 하는 소행성",
+          "value": "사이키 · 아직 도착 전인 탐사 목표예요.",
+          "source": "dec26-craft-psyche"
+        },
+        {
+          "label": "지구에서 떠난 날",
+          "value": "2023년 10월 13일",
+          "source": "dec26-craft-psyche"
+        },
+        {
+          "label": "도착 예정 시기",
+          "value": "NASA가 2026년에 안내하는 계획은 2029년 8월이에요.",
+          "source": "dec26-craft-psyche",
+          "detail": true
+        },
+        {
+          "label": "알아보려는 것",
+          "value": "소행성의 사진과 지도를 만들고 어떤 물질로 이루어졌는지 조사할 계획이에요.",
+          "source": "dec26-craft-psyche",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec26-craft-psyche",
+        "dec26-craft-psyche-hardware",
+        "dec26-craft-psyche-electric",
+        "dec26-craft-psyche-camera"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "galileo",
+      "to": "jupiter",
+      "forward": "둘레를 돌며 탐사한 행성",
+      "reverse": "이 행성을 궤도에서 탐사한 탐사선"
+    },
+    {
+      "from": "galileo",
+      "to": "gaspra",
+      "forward": "가까이 지나며 촬영한 소행성",
+      "reverse": "이 소행성을 가까이서 촬영한 탐사선"
+    },
+    {
+      "from": "galileo",
+      "to": "ida",
+      "forward": "가까이 지나며 촬영한 소행성",
+      "reverse": "이 소행성을 가까이서 촬영한 탐사선"
+    },
+    {
+      "from": "near-shoemaker",
+      "to": "eros",
+      "forward": "둘레를 돌고 착륙한 소행성",
+      "reverse": "이 소행성을 돌다가 착륙한 탐사선"
+    },
+    {
+      "from": "near-shoemaker",
+      "to": "mathilde",
+      "forward": "가는 길에 가까이 지나간 소행성",
+      "reverse": "이 소행성을 가까이서 관측한 탐사선"
+    },
+    {
+      "from": "deep-impact",
+      "to": "tempel-1",
+      "forward": "충돌체를 보내 내부를 연구한 혜성",
+      "reverse": "이 혜성에 충돌체를 보낸 탐사선"
+    },
+    {
+      "from": "deep-impact",
+      "to": "comet-hartley-2",
+      "forward": "연장 임무에서 가까이 관측한 혜성",
+      "reverse": "이 혜성을 가까이 관측한 탐사선"
+    },
+    {
+      "from": "stardust",
+      "to": "wild-2",
+      "forward": "먼지를 모아 지구로 보낸 혜성",
+      "reverse": "이 혜성의 먼지를 채집한 탐사선"
+    },
+    {
+      "from": "stardust",
+      "to": "tempel-1",
+      "forward": "연장 임무에서 가까이 관측한 혜성",
+      "reverse": "이 혜성을 다시 살펴본 탐사선"
+    },
+    {
+      "from": "hayabusa",
+      "to": "itokawa",
+      "forward": "표본을 채집한 소행성",
+      "reverse": "이 소행성의 표본을 가져온 탐사선"
+    },
+    {
+      "from": "hayabusa2",
+      "to": "ryugu",
+      "forward": "표본을 채집한 소행성",
+      "reverse": "이 소행성의 표본을 가져온 탐사선"
+    },
+    {
+      "from": "psyche-spacecraft",
+      "to": "psyche",
+      "forward": "탐사를 목표로 하는 소행성",
+      "reverse": "이 소행성으로 가는 탐사선"
+    }
+  ],
+  "sources": {
+    "dec26-craft-galileo": {
+      "name": "NASA — Galileo 임무와 완료된 탐사 기록",
+      "url": "https://science.nasa.gov/mission/galileo/"
+    },
+    "dec26-craft-galileo-deploy": {
+      "name": "NASA Photojournal — Galileo와 IUS의 분리",
+      "url": "https://science.nasa.gov/photojournal/deployment-of-galileo-and-the-ius/"
+    },
+    "dec26-craft-galileo-launch": {
+      "name": "NASA Photojournal — Galileo를 실은 STS-34의 발사",
+      "url": "https://science.nasa.gov/photojournal/launch-of-galileo-on-sts-34-atlantis/"
+    },
+    "dec26-craft-galileo-gaspra": {
+      "name": "NASA Photojournal — 갈릴레오가 촬영한 가스프라",
+      "url": "https://science.nasa.gov/photojournal/gaspra-highest-resolution-mosaic/"
+    },
+    "dec26-craft-near": {
+      "name": "NASA — NEAR Shoemaker 임무와 착륙 기록",
+      "url": "https://science.nasa.gov/mission/near-shoemaker/"
+    },
+    "dec26-craft-near-art": {
+      "name": "NASA Photojournal — NEAR와 에로스의 만남 상상도",
+      "url": "https://science.nasa.gov/photojournal/nasas-near-spacecrafts-rendezvous-with-asteroid-eros-artists-concept/"
+    },
+    "dec26-craft-near-boulders": {
+      "name": "JPL — NEAR가 관측한 에로스의 큰 바위",
+      "url": "https://www.jpl.nasa.gov/images/pia02496-boulders-boulders-boulders/"
+    },
+    "dec26-craft-near-landing": {
+      "name": "JPL — NEAR의 착륙 직전 사진",
+      "url": "https://www.jpl.nasa.gov/images/pia03147-final-eros-images-range-250-meters-820-feet/"
+    },
+    "dec26-craft-deep-impact": {
+      "name": "NASA — Deep Impact와 EPOXI 임무 기록",
+      "url": "https://science.nasa.gov/mission/deep-impact-epoxi/"
+    },
+    "dec26-craft-deep-build": {
+      "name": "NASA Photojournal — Deep Impact 조립",
+      "url": "https://science.nasa.gov/photojournal/the-making-of-deep-impact/"
+    },
+    "dec26-craft-deep-separate": {
+      "name": "NASA Photojournal — Deep Impact 충돌체 분리 사진",
+      "url": "https://science.nasa.gov/photojournal/separation-anxiety-over-for-deep-impact/"
+    },
+    "dec26-craft-deep-flash": {
+      "name": "JPL — 템펠 1 충돌 후의 밝은 먼지",
+      "url": "https://www.jpl.nasa.gov/images/pia02137-tempel-alive-with-light/"
+    },
+    "dec26-craft-stardust": {
+      "name": "NASA — Stardust와 Stardust-NExT의 표본 귀환 기록",
+      "url": "https://science.nasa.gov/mission/stardust/"
+    },
+    "dec26-craft-stardust-art": {
+      "name": "NASA Photojournal — Stardust 탐사선 상상도",
+      "url": "https://science.nasa.gov/photojournal/stardust-spacecraft-artists-concept/"
+    },
+    "dec26-craft-stardust-jets": {
+      "name": "JPL — Stardust가 본 빌트 2의 먼지줄기",
+      "url": "https://www.jpl.nasa.gov/images/pia05578-comet-wild-2-jet-release/"
+    },
+    "dec26-craft-stardust-grain": {
+      "name": "JPL — Stardust가 가져온 혜성 먼지",
+      "url": "https://www.jpl.nasa.gov/images/pia02190-piece-of-a-comet/"
+    },
+    "dec26-craft-hayabusa": {
+      "name": "NASA — Hayabusa 표본 귀환 임무",
+      "url": "https://science.nasa.gov/mission/hayabusa/"
+    },
+    "dec26-craft-hayabusa-art": {
+      "name": "ISAS/JAXA — Hayabusa 소행성 채집 상상도",
+      "url": "https://cosmos.isas.jaxa.jp/a-rebel-alliance-the-small-mission-collaboration-between-esa-and-isas/"
+    },
+    "dec26-craft-hayabusa-rocks": {
+      "name": "ESO/JAXA — Hayabusa가 촬영한 이토카와의 표면",
+      "url": "https://www.eso.org/public/images/eso1405b/"
+    },
+    "dec26-craft-hayabusa-shape": {
+      "name": "ESO/JAXA — Hayabusa가 촬영한 이토카와의 모양",
+      "url": "https://www.eso.org/public/images/eso1405c/"
+    },
+    "dec26-craft-hayabusa2": {
+      "name": "ISAS/JAXA — Hayabusa2와 표본 귀환 임무",
+      "url": "https://www.isas.jaxa.jp/en/missions/spacecraft/current/hayabusa2.html"
+    },
+    "dec26-craft-hayabusa2-hardware": {
+      "name": "JAXA/ISAS 사진 — Hayabusa2 실물의 Planetary Society 배포본",
+      "url": "https://www.planetary.org/space-images/hayabusa-2-spacecraft-1"
+    },
+    "dec26-craft-hayabusa2-ryugu": {
+      "name": "ISAS/JAXA — Hayabusa2의 류구 관측",
+      "url": "https://www.isas.jaxa.jp/en/gallery/feature/ryugu/0023.html"
+    },
+    "dec26-craft-hayabusa2-rover": {
+      "name": "ISAS/JAXA — 함께 실어 보낸 로버 1B의 사진",
+      "url": "https://www.isas.jaxa.jp/en/gallery/feature/ryugu/0055.html"
+    },
+    "dec26-craft-psyche": {
+      "name": "NASA — Psyche 탐사선의 발사와 탐사 계획",
+      "url": "https://science.nasa.gov/mission/psyche/"
+    },
+    "dec26-craft-psyche-hardware": {
+      "name": "NASA Photojournal — Psyche 발사 준비",
+      "url": "https://science.nasa.gov/photojournal/psyche-ramping-up-to-launch/"
+    },
+    "dec26-craft-psyche-electric": {
+      "name": "NASA — 전기 추진 중인 Psyche 상상도",
+      "url": "https://science.nasa.gov/image-detail/pia25138/"
+    },
+    "dec26-craft-psyche-camera": {
+      "name": "NASA Photojournal — Psyche의 다중 파장 카메라 조립",
+      "url": "https://science.nasa.gov/photojournal/psyches-imager-in-progress/"
+    }
+  }
+}

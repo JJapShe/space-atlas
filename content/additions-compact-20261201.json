@@ -1,0 +1,548 @@
+{
+  "objects": [
+    {
+      "id": "sn-1987a-remnant",
+      "name": "SN 1987A 잔해",
+      "en": "SN 1987A Remnant",
+      "aliases": [
+        "초신성 1987A 잔해",
+        "Supernova 1987A",
+        "SN1987A"
+      ],
+      "category": "remnant",
+      "intro": "1987년에 빛이 도착한 별의 큰 폭발이 남긴 흔적이에요. 밝은 고리 안쪽에는 폭발로 흩어진 가스와 먼지가 모여 있어요.",
+      "prompt": "고리처럼 빛나는 부분과 가운데의 어두운 부분을 찾아볼까요?",
+      "facts": [
+        {
+          "label": "어느 은하에 있을까요?",
+          "value": "대마젤란은하에 있어요.",
+          "source": "dec26-compact-sn1987-webb"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 16만 8천 광년",
+          "source": "dec26-compact-sn1987-webb",
+          "estimated": true
+        },
+        {
+          "label": "고리가 빛나는 까닭",
+          "value": "폭발 전에 별이 내보낸 물질에 폭발의 충격파가 부딪치며 밝아져요.",
+          "source": "dec26-compact-sn1987-webb",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec26-compact-sn1987-webb",
+        "dec26-compact-sn1987-chandra"
+      ]
+    },
+    {
+      "id": "tycho-remnant",
+      "name": "티코 초신성 잔해",
+      "en": "Tycho's Supernova Remnant",
+      "aliases": [
+        "Tycho SNR",
+        "SN 1572",
+        "G120.1+01.4",
+        "티코의 초신성 잔해"
+      ],
+      "category": "remnant",
+      "intro": "오래전 별이 폭발하며 내보낸 물질이 둥근 구름처럼 퍼지고 있어요. 엑스선으로 보면 울퉁불퉁한 덩어리와 가느다란 줄무늬가 드러나요.",
+      "prompt": "둥근 가장자리 안쪽에 밝은 덩어리들이 어떻게 모여 있나요?",
+      "facts": [
+        {
+          "label": "폭발의 빛을 본 해",
+          "value": "1572년",
+          "source": "dec26-compact-tycho-stripes"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 1만 3천 광년",
+          "source": "dec26-compact-tycho-2019",
+          "estimated": true
+        },
+        {
+          "label": "폭발한 별의 종류",
+          "value": "백색왜성의 폭발로 만들어진 Ia형 초신성의 잔해예요.",
+          "source": "dec26-compact-tycho-stripes",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec26-compact-tycho-2019",
+        "dec26-compact-tycho-2019-images",
+        "dec26-compact-tycho-stripes",
+        "dec26-compact-tycho-diagram"
+      ]
+    },
+    {
+      "id": "kepler-remnant",
+      "name": "케플러 초신성 잔해",
+      "en": "Kepler's Supernova Remnant",
+      "aliases": [
+        "Kepler SNR",
+        "SN 1604",
+        "G004.5+06.8",
+        "케플러의 초신성 잔해"
+      ],
+      "category": "remnant",
+      "intro": "1604년에 사람들이 보았던 별의 폭발이 남긴 구름이에요. 여러 해 동안 찍은 엑스선 사진을 비교하면 물질이 바깥으로 움직이는 모습을 알 수 있어요.",
+      "prompt": "2000년과 2014년 사진에서 밝은 가스 덩어리의 위치를 비교해 볼까요?",
+      "facts": [
+        {
+          "label": "폭발의 빛을 본 해",
+          "value": "1604년",
+          "source": "dec26-compact-kepler-2026"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 1만 7천 광년 · 2026년 찬드라 자료 기준",
+          "source": "dec26-compact-kepler-2026",
+          "estimated": true
+        },
+        {
+          "label": "움직임을 보는 방법",
+          "value": "같은 잔해를 여러 해에 걸쳐 다시 관측해 가스 덩어리가 얼마나 이동했는지 비교해요.",
+          "source": "dec26-compact-kepler-motion",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec26-compact-kepler-2026",
+        "dec26-compact-kepler-motion"
+      ]
+    },
+    {
+      "id": "puppis-a",
+      "name": "고물자리 A 잔해",
+      "en": "Puppis A",
+      "aliases": [
+        "퍼피스 A",
+        "퍼피스 에이",
+        "고물자리 A",
+        "G260.4-3.4"
+      ],
+      "category": "remnant",
+      "intro": "별의 폭발이 남긴 구름이 주변 가스와 부딪치고 있어요. 뜨거운 가스는 엑스선으로, 따뜻해진 먼지는 적외선으로 살펴봐요.",
+      "prompt": "전체 구름 사진과 가까이 본 가스 구름 사진은 어떻게 다른가요?",
+      "facts": [
+        {
+          "label": "어떻게 만들어졌을까요?",
+          "value": "별의 초신성 폭발이 남긴 가스 구름이에요.",
+          "source": "dec26-compact-puppis-2014"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 7천 광년",
+          "source": "dec26-compact-puppis-2014",
+          "estimated": true
+        },
+        {
+          "label": "충격파와 가스 구름",
+          "value": "밖으로 퍼지는 충격파가 주변 구름을 만나면 구름을 흐트러뜨리고 가열할 수 있어요.",
+          "source": "dec26-compact-puppis-2006",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec26-compact-puppis-2014",
+        "dec26-compact-puppis-2006",
+        "dec26-compact-puppis-multi"
+      ]
+    },
+    {
+      "id": "n49",
+      "name": "N49 잔해",
+      "en": "N49",
+      "aliases": [
+        "LMC N49",
+        "N 49",
+        "DEM L190",
+        "엔49"
+      ],
+      "category": "remnant",
+      "intro": "대마젤란은하에서 별이 폭발한 뒤 남은 구름이에요. 서로 다른 빛으로 보면 뜨거운 내부와 실처럼 얽힌 가스가 따로 드러나요.",
+      "prompt": "파란 엑스선 구름과 허블 사진의 가느다란 가스 줄기를 비교해 볼까요?",
+      "facts": [
+        {
+          "label": "어느 은하에 있을까요?",
+          "value": "대마젤란은하에 있어요.",
+          "source": "dec26-compact-n49"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 16만 광년",
+          "source": "dec26-compact-n49",
+          "estimated": true
+        },
+        {
+          "label": "사진 속 잔해의 나이",
+          "value": "약 5천 년 된 모습으로 추정해요. 빛이 지구까지 오는 데 걸린 시간과는 달라요.",
+          "source": "dec26-compact-n49",
+          "detail": true,
+          "estimated": true
+        }
+      ],
+      "sources": [
+        "dec26-compact-n49",
+        "dec26-compact-n49-images"
+      ]
+    },
+    {
+      "id": "snr-0509-675",
+      "name": "SNR 0509-67.5",
+      "en": "SNR 0509-67.5",
+      "aliases": [
+        "SNR B0509-67.5",
+        "SNR 0509",
+        "0509-67.5",
+        "B0509"
+      ],
+      "category": "remnant",
+      "intro": "별이 폭발하며 주변 가스를 밀어내 만든 얇은 껍질이에요. 허블로 보면 분홍빛 고리처럼, 엑스선으로 보면 뜨거운 내부까지 보여요.",
+      "prompt": "허블 사진의 얇은 껍질과 엑스선 사진의 안쪽을 비교해 볼까요?",
+      "facts": [
+        {
+          "label": "어느 은하에 있을까요?",
+          "value": "대마젤란은하에 있어요.",
+          "source": "dec26-compact-snr0509-hubble"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 16만 광년 · 채택한 자료의 본문 기준",
+          "source": "dec26-compact-snr0509",
+          "estimated": true
+        },
+        {
+          "label": "빛나는 가스 껍질의 지름",
+          "value": "약 23광년 · 2010년 허블 관측 소개 기준",
+          "source": "dec26-compact-snr0509-hubble",
+          "detail": true,
+          "estimated": true
+        }
+      ],
+      "sources": [
+        "dec26-compact-snr0509",
+        "dec26-compact-snr0509-xray",
+        "dec26-compact-snr0509-hubble"
+      ]
+    },
+    {
+      "id": "v404-cygni",
+      "name": "백조자리 V404",
+      "en": "V404 Cygni",
+      "aliases": [
+        "V404 Cyg",
+        "V404 백조자리",
+        "GS 2023+338",
+        "브이404 시그니"
+      ],
+      "category": "black-hole",
+      "intro": "블랙홀과 별이 함께 도는 계예요. 블랙홀 가까이의 뜨거운 물질이 낸 엑스선이 먼지 구름에 부딪쳐 둥근 빛의 메아리를 만들었어요.",
+      "prompt": "관측 사진의 고리들과 상상도에서 별을 도는 길은 어떻게 다른가요?",
+      "facts": [
+        {
+          "label": "어떤 계일까요?",
+          "value": "블랙홀이 가까운 짝별의 물질을 끌어오는 엑스선 쌍성계예요.",
+          "source": "dec26-compact-v404"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 7,800광년",
+          "source": "dec26-compact-v404",
+          "estimated": true
+        },
+        {
+          "label": "관측 사진의 고리",
+          "value": "고리는 엑스선이 우리와 천체 사이의 먼지에 흩어져 도착한 빛의 메아리예요. 블랙홀 자체의 테두리는 아니에요.",
+          "source": "dec26-compact-v404-nasa",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec26-compact-v404",
+        "dec26-compact-v404-images",
+        "dec26-compact-v404-swift",
+        "dec26-compact-v404-nasa",
+        "dec26-compact-v404-svs"
+      ]
+    },
+    {
+      "id": "sn-1006-remnant",
+      "name": "SN 1006 잔해",
+      "en": "SN 1006 Remnant",
+      "aliases": [
+        "SN1006",
+        "초신성 1006 잔해",
+        "SNR G327.6+14.6"
+      ],
+      "category": "remnant",
+      "intro": "1006년에 지구에서 아주 밝게 보였던 별의 폭발 흔적이에요. 전체를 보면 둥글게 펼쳐지고, 가장자리를 확대하면 얇은 가스 줄기가 보여요.",
+      "prompt": "전체 구름의 둥근 모양과 확대 사진의 가느다란 가장자리를 비교해 볼까요?",
+      "facts": [
+        {
+          "label": "폭발의 빛을 본 해",
+          "value": "1006년",
+          "source": "dec26-compact-sn1006-hubble"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 7천 광년 · 본문과 찬드라 자료 기준",
+          "source": "dec26-compact-sn1006",
+          "estimated": true
+        },
+        {
+          "label": "서로 다른 빛의 역할",
+          "value": "전파와 엑스선, 가시광선을 함께 관측하면 충격파와 가스의 서로 다른 부분을 살펴볼 수 있어요.",
+          "source": "dec26-compact-sn1006-eso",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec26-compact-sn1006",
+        "dec26-compact-sn1006-hubble",
+        "dec26-compact-sn1006-eso"
+      ]
+    },
+    {
+      "id": "g292-01-18",
+      "name": "G292.0+1.8 잔해",
+      "en": "G292.0+1.8",
+      "aliases": [
+        "G292",
+        "G292.0 + 1.8",
+        "MSH 11-54"
+      ],
+      "category": "remnant",
+      "intro": "큰 별이 폭발한 뒤 남긴 구름 안에 작고 조밀한 펄서가 있어요. 두 시기의 관측을 비교해 펄서가 어디로 움직이는지 알아냈어요.",
+      "prompt": "2006년과 2016년 비교 사진에서 작은 밝은 점의 위치를 찾아볼까요?",
+      "facts": [
+        {
+          "label": "잔해 안에 남은 작은 천체",
+          "value": "빠르게 회전하는 중성자별인 펄서가 있어요.",
+          "source": "dec26-compact-g292"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 2만 광년",
+          "source": "dec26-compact-g292",
+          "estimated": true
+        },
+        {
+          "label": "잔해의 나이를 추정하는 방법",
+          "value": "펄서의 위치를 과거로 되짚어 약 2천 년 전 폭발한 모습으로 추정했어요.",
+          "source": "dec26-compact-g292",
+          "detail": true,
+          "estimated": true
+        }
+      ],
+      "sources": [
+        "dec26-compact-g292",
+        "dec26-compact-g292-images",
+        "dec26-compact-g292-2007"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "chandra",
+      "to": "sn-1987a-remnant",
+      "forward": "찬드라가 관측한 천체",
+      "reverse": "이 천체를 엑스선으로 관측한 망원경"
+    },
+    {
+      "from": "chandra",
+      "to": "tycho-remnant",
+      "forward": "찬드라가 관측한 천체",
+      "reverse": "이 천체를 엑스선으로 관측한 망원경"
+    },
+    {
+      "from": "chandra",
+      "to": "kepler-remnant",
+      "forward": "찬드라가 관측한 천체",
+      "reverse": "이 천체를 엑스선으로 관측한 망원경"
+    },
+    {
+      "from": "chandra",
+      "to": "puppis-a",
+      "forward": "찬드라가 관측한 천체",
+      "reverse": "이 천체를 엑스선으로 관측한 망원경"
+    },
+    {
+      "from": "chandra",
+      "to": "n49",
+      "forward": "찬드라가 관측한 천체",
+      "reverse": "이 천체를 엑스선으로 관측한 망원경"
+    },
+    {
+      "from": "chandra",
+      "to": "snr-0509-675",
+      "forward": "찬드라가 관측한 천체",
+      "reverse": "이 천체를 엑스선으로 관측한 망원경"
+    },
+    {
+      "from": "chandra",
+      "to": "v404-cygni",
+      "forward": "찬드라가 관측한 천체",
+      "reverse": "이 천체를 엑스선으로 관측한 망원경"
+    },
+    {
+      "from": "chandra",
+      "to": "sn-1006-remnant",
+      "forward": "찬드라가 관측한 천체",
+      "reverse": "이 천체를 엑스선으로 관측한 망원경"
+    },
+    {
+      "from": "chandra",
+      "to": "g292-01-18",
+      "forward": "찬드라가 관측한 천체",
+      "reverse": "이 천체를 엑스선으로 관측한 망원경"
+    },
+    {
+      "from": "large-magellanic-cloud",
+      "to": "sn-1987a-remnant",
+      "forward": "이 은하의 초신성 잔해",
+      "reverse": "이 잔해가 속한 은하"
+    },
+    {
+      "from": "large-magellanic-cloud",
+      "to": "n49",
+      "forward": "이 은하의 초신성 잔해",
+      "reverse": "이 잔해가 속한 은하"
+    },
+    {
+      "from": "large-magellanic-cloud",
+      "to": "snr-0509-675",
+      "forward": "이 은하의 초신성 잔해",
+      "reverse": "이 잔해가 속한 은하"
+    },
+    {
+      "from": "milky-way",
+      "to": "tycho-remnant",
+      "forward": "우리 은하의 초신성 잔해",
+      "reverse": "이 잔해가 속한 은하"
+    },
+    {
+      "from": "milky-way",
+      "to": "kepler-remnant",
+      "forward": "우리 은하의 초신성 잔해",
+      "reverse": "이 잔해가 속한 은하"
+    },
+    {
+      "from": "milky-way",
+      "to": "sn-1006-remnant",
+      "forward": "우리 은하의 초신성 잔해",
+      "reverse": "이 잔해가 속한 은하"
+    }
+  ],
+  "sources": {
+    "dec26-compact-sn1987-webb": {
+      "name": "ESA/Webb — SN 1987A의 NIRCam 관측",
+      "url": "https://esawebb.org/images/SN1987a-1/"
+    },
+    "dec26-compact-sn1987-chandra": {
+      "name": "Chandra — SN 1987A의 엑스선·가시광선 관측 비교",
+      "url": "https://chandra.harvard.edu/photo/2017/sn1987a/more.html"
+    },
+    "dec26-compact-tycho-2019": {
+      "name": "Chandra — 티코 초신성 잔해의 울퉁불퉁한 구조",
+      "url": "https://chandra.harvard.edu/photo/2019/tycho/"
+    },
+    "dec26-compact-tycho-2019-images": {
+      "name": "Chandra — 티코 잔해의 엑스선 단독 관측",
+      "url": "https://chandra.harvard.edu/photo/2019/tycho/more.html"
+    },
+    "dec26-compact-tycho-stripes": {
+      "name": "Chandra — 티코 잔해의 엑스선 줄무늬",
+      "url": "https://chandra.harvard.edu/photo/2011/tycho/"
+    },
+    "dec26-compact-tycho-diagram": {
+      "name": "Chandra — 티코의 고에너지 관측과 설명도",
+      "url": "https://chandra.harvard.edu/photo/2011/tycho/more.html"
+    },
+    "dec26-compact-kepler-2026": {
+      "name": "Chandra — 2026년 케플러 초신성 잔해 관측 소개",
+      "url": "https://chandra.harvard.edu/photo/2026/kepler/"
+    },
+    "dec26-compact-kepler-motion": {
+      "name": "Chandra — 케플러 잔해의 2000·2014년 관측과 운동 설명도",
+      "url": "https://chandra.harvard.edu/photo/2020/kepler/more.html"
+    },
+    "dec26-compact-puppis-2014": {
+      "name": "Chandra — 퍼피스 A의 엑스선 모자이크",
+      "url": "https://chandra.harvard.edu/photo/2014/puppisa/"
+    },
+    "dec26-compact-puppis-2006": {
+      "name": "Chandra — 퍼피스 A 충격파가 구름을 흐트러뜨리는 장면",
+      "url": "https://chandra.harvard.edu/photo/2006/puppisa/"
+    },
+    "dec26-compact-puppis-multi": {
+      "name": "Chandra — 퍼피스 A의 적외선과 엑스선 비교",
+      "url": "https://chandra.harvard.edu/photo/2014/puppisa/more.html"
+    },
+    "dec26-compact-n49": {
+      "name": "Chandra — 대마젤란은하의 N49 초신성 잔해",
+      "url": "https://chandra.harvard.edu/photo/2010/n49/"
+    },
+    "dec26-compact-n49-images": {
+      "name": "Chandra — N49 엑스선·허블 가시광선 관측",
+      "url": "https://chandra.harvard.edu/photo/2010/n49/more.html"
+    },
+    "dec26-compact-snr0509": {
+      "name": "Chandra — SNR 0509-67.5의 뜨거운 내부와 바깥 껍질",
+      "url": "https://chandra.harvard.edu/photo/2010/snr0509/"
+    },
+    "dec26-compact-snr0509-xray": {
+      "name": "Chandra — SNR 0509-67.5 엑스선 단독 관측",
+      "url": "https://chandra.harvard.edu/photo/2010/snr0509/more.html"
+    },
+    "dec26-compact-snr0509-hubble": {
+      "name": "ESA/Hubble — SNR 0509-67.5의 가스 껍질",
+      "url": "https://esahubble.org/images/heic1018a/"
+    },
+    "dec26-compact-v404": {
+      "name": "Chandra — V404 Cygni의 엑스선 빛 메아리",
+      "url": "https://chandra.harvard.edu/photo/2021/v404cyg/"
+    },
+    "dec26-compact-v404-images": {
+      "name": "Chandra — V404 Cygni의 엑스선 단독 관측",
+      "url": "https://chandra.harvard.edu/photo/2021/v404cyg/more.html"
+    },
+    "dec26-compact-v404-swift": {
+      "name": "UK Swift Science Data Centre — V404 Cygni의 2015년 엑스선 관측",
+      "url": "https://www.swift.ac.uk/about/V404Cyg.php"
+    },
+    "dec26-compact-v404-nasa": {
+      "name": "NASA — 스위프트가 관측한 V404 Cygni의 빛 메아리",
+      "url": "https://www.nasa.gov/universe/nasas-swift-reveals-a-black-hole-bulls-eye/"
+    },
+    "dec26-compact-v404-svs": {
+      "name": "NASA SVS — 블랙홀과 짝별의 근접 시각화",
+      "url": "https://svs.gsfc.nasa.gov/4997/"
+    },
+    "dec26-compact-sn1006": {
+      "name": "Chandra — 천 년 된 SN 1006 잔해의 엑스선 관측",
+      "url": "https://chandra.harvard.edu/photo/2013/sn1006/"
+    },
+    "dec26-compact-sn1006-hubble": {
+      "name": "ESA/Hubble — SN 1006 충격파의 가느다란 가스 줄기",
+      "url": "https://esahubble.org/images/opo0822a/"
+    },
+    "dec26-compact-sn1006-eso": {
+      "name": "ESO — SN 1006의 전파·엑스선·가시광선 비교",
+      "url": "https://www.eso.org/public/images/eso1308b/"
+    },
+    "dec26-compact-g292": {
+      "name": "Chandra — G292.0+1.8 안에서 움직이는 펄서",
+      "url": "https://chandra.harvard.edu/photo/2022/g292/"
+    },
+    "dec26-compact-g292-images": {
+      "name": "Chandra — G292.0+1.8의 2006·2016년 펄서 위치 비교",
+      "url": "https://chandra.harvard.edu/photo/2022/g292/more.html"
+    },
+    "dec26-compact-g292-2007": {
+      "name": "Chandra — G292.0+1.8의 원소별 엑스선 관측",
+      "url": "https://chandra.harvard.edu/photo/2007/g292/"
+    }
+  }
+}

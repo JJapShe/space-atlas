@@ -1,0 +1,784 @@
+{
+  "objects": [
+    {
+      "id": "messier-4",
+      "name": "메시에 4",
+      "en": "Messier 4",
+      "aliases": [
+        "M4",
+        "M 4",
+        "NGC 6121",
+        "메시에4"
+      ],
+      "category": "cluster",
+      "intro": "많은 별이 공처럼 모인 구상성단이에요. 그 안에는 오래된 별이 남긴 작은 백색왜성도 있어요.",
+      "prompt": "하나의 별과 여러 별이 모인 성단은 어떻게 다를까요?",
+      "facts": [
+        {
+          "label": "어떤 무리일까요?",
+          "value": "수많은 별이 둥글게 모인 구상성단이에요.",
+          "source": "dec01-cs-m4-catalog"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 5,500광년",
+          "source": "dec01-cs-m4-catalog",
+          "estimated": true
+        },
+        {
+          "label": "별이 얼마나 많을까요?",
+          "value": "10만 개가 넘는 별이 있어요.",
+          "source": "dec01-cs-m4-catalog",
+          "detail": true
+        },
+        {
+          "label": "오래된 별의 흔적",
+          "value": "겉부분을 잃고 작은 중심핵이 남은 백색왜성을 연구해요.",
+          "source": "dec01-cs-m4-catalog",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec01-cs-m4-catalog",
+        "dec01-cs-potw1236a",
+        "dec01-cs-opo0210b",
+        "dec01-cs-opo0319d"
+      ]
+    },
+    {
+      "id": "messier-5",
+      "name": "메시에 5",
+      "en": "Messier 5",
+      "aliases": [
+        "M5",
+        "M 5",
+        "NGC 5904",
+        "메시에5"
+      ],
+      "category": "cluster",
+      "intro": "아주 오래전에 태어난 별들이 모여 있어요. 그런데 그 사이에는 더 젊어 보이는 푸른 별도 있어요.",
+      "prompt": "아주 오래된 성단에서 젊어 보이는 별이 생긴 까닭은 무엇일까요?",
+      "facts": [
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 2만 5천 광년",
+          "source": "dec01-cs-m5-catalog",
+          "estimated": true
+        },
+        {
+          "label": "대부분의 별이 태어난 때",
+          "value": "120억 년보다 오래전이에요.",
+          "source": "dec01-cs-m5-catalog",
+          "estimated": true
+        },
+        {
+          "label": "푸른 별은 왜 보일까요?",
+          "value": "별끼리 부딪치거나 물질을 주고받아 젊어 보이는 별이 생겼을 것으로 생각해요.",
+          "source": "dec01-cs-m5-catalog",
+          "detail": true,
+          "estimated": true
+        },
+        {
+          "label": "처음 발견한 해",
+          "value": "1702년",
+          "source": "dec01-cs-m5-catalog",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec01-cs-m5-catalog",
+        "dec01-cs-potw1416a",
+        "dec01-cs-potw1118a",
+        "dec01-cs-m5-uv"
+      ]
+    },
+    {
+      "id": "messier-15",
+      "name": "메시에 15",
+      "en": "Messier 15",
+      "aliases": [
+        "M15",
+        "M 15",
+        "NGC 7078",
+        "메시에15"
+      ],
+      "category": "cluster",
+      "intro": "오래된 별들이 중심으로 빽빽하게 모여 있어요. 별이 내보낸 가스 껍질인 피스 1도 이 성단에 있어요.",
+      "prompt": "별이 가장 빽빽하게 모인 곳을 찾아볼까요?",
+      "facts": [
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 3만 5천 광년",
+          "source": "dec01-cs-potw1107a",
+          "estimated": true
+        },
+        {
+          "label": "별들의 나이",
+          "value": "약 130억 년",
+          "source": "dec01-cs-potw1107a",
+          "estimated": true
+        },
+        {
+          "label": "성단 속의 가스 껍질",
+          "value": "별이 겉부분을 내보내 만든 행성상성운 피스 1이 있어요.",
+          "source": "dec01-cs-potw1107a",
+          "detail": true
+        },
+        {
+          "label": "우리 은하 어디에 있을까요?",
+          "value": "은하 중심을 둘러싼 바깥 영역인 헤일로에 있어요.",
+          "source": "dec01-cs-potw1107a",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec01-cs-potw1107a",
+        "dec01-cs-heic1321b",
+        "dec01-cs-opo9506b"
+      ]
+    },
+    {
+      "id": "messier-22",
+      "name": "메시에 22",
+      "en": "Messier 22",
+      "aliases": [
+        "M22",
+        "M 22",
+        "NGC 6656",
+        "메시에22"
+      ],
+      "category": "cluster",
+      "intro": "둥근 별 무리의 빛이 우주 먼지를 지나 우리에게 와요. 먼지 때문에 원래보다 어둡게 보여요.",
+      "prompt": "별과 우리 사이에 먼지가 많아지면 별빛은 어떻게 보일까요?",
+      "facts": [
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 1만 광년",
+          "source": "dec01-cs-potw1514a",
+          "estimated": true
+        },
+        {
+          "label": "어떤 무리일까요?",
+          "value": "우리 은하에 있는 구상성단이에요.",
+          "source": "dec01-cs-potw1514a"
+        },
+        {
+          "label": "성단의 지름",
+          "value": "약 70광년",
+          "source": "dec01-cs-potw1514a",
+          "detail": true,
+          "estimated": true
+        },
+        {
+          "label": "처음 발견한 해",
+          "value": "1665년",
+          "source": "dec01-cs-potw1514a",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec01-cs-potw1514a",
+        "dec01-cs-heic0107b",
+        "dec01-cs-heic0107c"
+      ]
+    },
+    {
+      "id": "47-tucanae",
+      "name": "큰부리새자리 47",
+      "en": "47 Tucanae",
+      "aliases": [
+        "NGC 104",
+        "47 Tuc",
+        "47 투카나이",
+        "47투카나이",
+        "47 Tucanae",
+        "투카나 47",
+        "큰부리새자리 47 성단"
+      ],
+      "category": "cluster",
+      "intro": "수많은 별이 커다란 공처럼 모인 성단이에요. 넓은 모습과 빽빽한 중심을 서로 다른 망원경으로 볼 수 있어요.",
+      "prompt": "넓게 찍은 사진과 중심을 자세히 찍은 사진은 어떻게 다를까요?",
+      "facts": [
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 1만 5천 광년",
+          "source": "dec01-cs-eso1302a",
+          "estimated": true
+        },
+        {
+          "label": "별이 얼마나 많을까요?",
+          "value": "수백만 개의 별이 모여 있어요.",
+          "source": "dec01-cs-eso1302a",
+          "estimated": true
+        },
+        {
+          "label": "VISTA는 어떤 빛을 봤을까요?",
+          "value": "눈에 보이지 않는 적외선을 관측했어요.",
+          "source": "dec01-cs-eso1302a",
+          "detail": true
+        },
+        {
+          "label": "성단의 다른 이름",
+          "value": "NGC 104",
+          "source": "dec01-cs-eso1302a",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec01-cs-eso1302a",
+        "dec01-cs-eso0620a",
+        "dec01-cs-eso1302c"
+      ]
+    },
+    {
+      "id": "ngc-6397",
+      "name": "NGC 6397",
+      "en": "NGC 6397",
+      "aliases": [
+        "Caldwell 86",
+        "콜드웰 86"
+      ],
+      "category": "cluster",
+      "intro": "우리와 비교적 가까운 오래된 구상성단이에요. 별들의 위치 변화를 아주 정밀하게 재서 거리를 알아냈어요.",
+      "prompt": "이 성단의 사진에서 서로 다른 빛깔의 별을 찾아볼까요?",
+      "facts": [
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 7,800광년",
+          "source": "dec01-cs-ngc6397-parallax",
+          "estimated": true
+        },
+        {
+          "label": "별이 얼마나 많을까요?",
+          "value": "수십만 개의 별이 있어요.",
+          "source": "dec01-cs-ngc6397-parallax",
+          "estimated": true
+        },
+        {
+          "label": "거리는 어떻게 쟀을까요?",
+          "value": "허블로 별들의 위치를 정밀하게 재서 성단까지의 거리를 구했어요.",
+          "source": "dec01-cs-ngc6397-parallax",
+          "detail": true
+        },
+        {
+          "label": "붉은빛은 어디에서 올까요?",
+          "value": "수소 연료를 쓰고 크게 부푼 적색거성들이 붉은빛을 더해요.",
+          "source": "dec01-cs-opo1824a",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec01-cs-ngc6397-parallax",
+        "dec01-cs-opo1824a",
+        "dec01-cs-opo9441d",
+        "dec01-cs-opo0742b"
+      ]
+    },
+    {
+      "id": "ngc-6752",
+      "name": "NGC 6752",
+      "en": "NGC 6752",
+      "aliases": [
+        "Caldwell 93",
+        "콜드웰 93"
+      ],
+      "category": "cluster",
+      "intro": "아주 오래된 별들이 모인 성단이에요. 그 별들 뒤쪽에는 우연히 함께 찍힌 훨씬 먼 은하도 숨어 있어요.",
+      "prompt": "한 사진에 보이는 천체들이 모두 같은 거리에 있을까요?",
+      "facts": [
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 1만 4천 광년",
+          "source": "dec01-cs-ngc6752-distance",
+          "estimated": true
+        },
+        {
+          "label": "어떤 무리일까요?",
+          "value": "우리 은하의 구상성단이에요.",
+          "source": "dec01-cs-ngc6752-distance"
+        },
+        {
+          "label": "별 무리의 나이",
+          "value": "100억 년이 넘는 오래된 성단이에요.",
+          "source": "dec01-cs-potw1205a",
+          "detail": true,
+          "estimated": true
+        },
+        {
+          "label": "성단 뒤에 보이는 것은?",
+          "value": "사진의 일부에는 더 멀리 있는 은하 베딘 1이 함께 찍혔어요.",
+          "source": "dec01-cs-heic1903c",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec01-cs-ngc6752-distance",
+        "dec01-cs-potw1205a",
+        "dec01-cs-eso1323a",
+        "dec01-cs-heic1903c"
+      ]
+    },
+    {
+      "id": "ngc-3603",
+      "name": "NGC 3603 성단",
+      "en": "NGC 3603",
+      "aliases": [
+        "NGC3603",
+        "NGC 3603 young cluster"
+      ],
+      "category": "cluster",
+      "intro": "가스 구름에서 태어난 젊은 별들이 모여 있어요. 뜨거운 별의 빛과 바람이 주변 구름에 큰 구멍을 만들었어요.",
+      "prompt": "밝은 별 무리 옆에서 구름이 비어 보이는 곳을 찾아볼까요?",
+      "facts": [
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 2만 광년",
+          "source": "dec01-cs-heic0715a",
+          "estimated": true
+        },
+        {
+          "label": "별들이 태어난 때",
+          "value": "약 100만 년 전에 많은 별이 태어났어요.",
+          "source": "dec01-cs-heic0715a",
+          "estimated": true
+        },
+        {
+          "label": "구름을 미는 것은?",
+          "value": "뜨거운 별이 내보내는 강한 빛과 별의 바람이에요.",
+          "source": "dec01-cs-opo1022a",
+          "detail": true
+        },
+        {
+          "label": "별의 움직임 조사",
+          "value": "여러 해 간격의 허블 관측을 비교해 개별 별의 움직임을 조사했어요.",
+          "source": "dec01-cs-heic1009a",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec01-cs-heic0715a",
+        "dec01-cs-opo1022a",
+        "dec01-cs-heic1009a"
+      ]
+    },
+    {
+      "id": "westerlund-1",
+      "name": "웨스터룬드 1",
+      "en": "Westerlund 1",
+      "aliases": [
+        "Westerlund1",
+        "Wd 1",
+        "웨스테르룬드 1"
+      ],
+      "category": "cluster",
+      "intro": "태양보다 훨씬 무거운 별들이 모인 젊은 성단이에요. 가스와 먼지 뒤에 숨어 있어 적외선 망원경으로 자세히 살펴봐요.",
+      "prompt": "먼지 뒤에 숨은 별을 찾을 때 어떤 빛을 이용했을까요?",
+      "facts": [
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 1만 2천 광년",
+          "source": "dec01-cs-potm2409a",
+          "estimated": true
+        },
+        {
+          "label": "성단의 나이",
+          "value": "약 350만~500만 년",
+          "source": "dec01-cs-potm2409a",
+          "estimated": true
+        },
+        {
+          "label": "성단 전체의 질량",
+          "value": "태양 질량의 약 5만~10만 배로 추정해요.",
+          "source": "dec01-cs-potm2409a",
+          "detail": true,
+          "estimated": true
+        },
+        {
+          "label": "어떤 별들이 있을까요?",
+          "value": "거대한 별과 아주 밝은 별 등 다양한 무거운 별이 모여 있어요.",
+          "source": "dec01-cs-potm2409a",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec01-cs-potm2409a",
+        "dec01-cs-potw1710a",
+        "dec01-cs-eso1034c"
+      ]
+    },
+    {
+      "id": "westerlund-2",
+      "name": "웨스터룬드 2",
+      "en": "Westerlund 2",
+      "aliases": [
+        "Westerlund2",
+        "Wd 2",
+        "웨스테르룬드 2"
+      ],
+      "category": "cluster",
+      "intro": "약 3천 개의 별이 구름 속에서 함께 빛나요. 적외선과 X선으로 보면 먼지에 숨은 별들도 찾을 수 있어요.",
+      "prompt": "사진마다 별과 구름의 모습이 달라 보이는 까닭은 무엇일까요?",
+      "facts": [
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 2만 광년",
+          "source": "dec01-cs-heic1509c",
+          "estimated": true
+        },
+        {
+          "label": "별이 얼마나 많을까요?",
+          "value": "약 3천 개",
+          "source": "dec01-cs-heic1509c",
+          "estimated": true
+        },
+        {
+          "label": "별들의 나이",
+          "value": "약 100만~200만 년인 어린 별들이에요.",
+          "source": "dec01-cs-westerlund2-xray",
+          "detail": true,
+          "estimated": true
+        },
+        {
+          "label": "적외선으로 살펴보기",
+          "value": "먼지에 가려진 중심의 별들을 더 또렷하게 조사할 수 있어요.",
+          "source": "dec01-cs-heic1509c",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec01-cs-heic1509c",
+        "dec01-cs-heic1509b",
+        "dec01-cs-westerlund2-xray"
+      ]
+    },
+    {
+      "id": "ngc-602",
+      "name": "NGC 602",
+      "en": "NGC 602",
+      "aliases": [
+        "N90",
+        "N 90",
+        "NGC602"
+      ],
+      "category": "cluster",
+      "intro": "우리 은하 밖에서 태어난 어린 별 무리예요. 별의 강한 빛이 둘레의 구름을 안쪽에서 밀어내요.",
+      "prompt": "별 무리를 감싼 구름에서 산처럼 솟은 부분을 찾아볼까요?",
+      "facts": [
+        {
+          "label": "어느 은하에 있을까요?",
+          "value": "소마젤란은하의 바깥쪽 날개 영역에 있어요.",
+          "source": "dec01-cs-weic2425c"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 20만 광년",
+          "source": "dec01-cs-weic2425c",
+          "estimated": true
+        },
+        {
+          "label": "구름의 빈 공간",
+          "value": "어린 별들이 내보낸 강한 빛이 구름의 안쪽을 깎고 있어요.",
+          "source": "dec01-cs-heic0702a",
+          "detail": true
+        },
+        {
+          "label": "서로 다른 빛으로 관찰",
+          "value": "가시광선·적외선·X선으로 어린 별들의 모습을 함께 조사해요.",
+          "source": "dec01-cs-ngc602",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec01-cs-weic2425c",
+        "dec01-cs-heic0702a",
+        "dec01-cs-ngc602"
+      ]
+    },
+    {
+      "id": "eta-carinae",
+      "name": "용골자리 에타",
+      "en": "Eta Carinae",
+      "aliases": [
+        "에타 카리나이",
+        "에타 카리나",
+        "Eta Car",
+        "η Carinae",
+        "용골자리 에타 쌍성"
+      ],
+      "category": "star",
+      "intro": "아주 무거운 두 별이 서로 돌며 가스를 내뿜어요. 별이 내보낸 물질은 두 덩어리의 커다란 구름을 만들었어요.",
+      "prompt": "별을 둘러싼 구름이 몇 덩어리로 크게 부풀어 있는지 살펴볼까요?",
+      "facts": [
+        {
+          "label": "몇 개의 별일까요?",
+          "value": "무거운 두 별이 서로 도는 쌍성계예요.",
+          "source": "dec01-cs-eta-carinae-system"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 7,500광년",
+          "source": "dec01-cs-heic1912a",
+          "estimated": true
+        },
+        {
+          "label": "큰 분출을 본 시기",
+          "value": "19세기에 큰 분출이 관측되었어요.",
+          "source": "dec01-cs-heic1912a",
+          "detail": true
+        },
+        {
+          "label": "별 사이에서는?",
+          "value": "두 별이 내보내는 빠른 바람이 서로 부딪쳐요.",
+          "source": "dec01-cs-eta-carinae-system",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec01-cs-eta-carinae-system",
+        "dec01-cs-heic1912a",
+        "dec01-cs-opo9623a",
+        "dec01-cs-eso1637a"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "messier-4",
+      "to": "milky-way",
+      "forward": "이 성단이 속한 은하",
+      "reverse": "이 은하에 속한 성단"
+    },
+    {
+      "from": "messier-5",
+      "to": "milky-way",
+      "forward": "이 성단이 속한 은하",
+      "reverse": "이 은하에 속한 성단"
+    },
+    {
+      "from": "messier-15",
+      "to": "milky-way",
+      "forward": "이 성단이 속한 은하",
+      "reverse": "이 은하에 속한 성단"
+    },
+    {
+      "from": "messier-22",
+      "to": "milky-way",
+      "forward": "이 성단이 속한 은하",
+      "reverse": "이 은하에 속한 성단"
+    },
+    {
+      "from": "47-tucanae",
+      "to": "milky-way",
+      "forward": "이 성단이 속한 은하",
+      "reverse": "이 은하에 속한 성단"
+    },
+    {
+      "from": "ngc-6397",
+      "to": "milky-way",
+      "forward": "이 성단이 속한 은하",
+      "reverse": "이 은하에 속한 성단"
+    },
+    {
+      "from": "ngc-6752",
+      "to": "milky-way",
+      "forward": "이 성단이 속한 은하",
+      "reverse": "이 은하에 속한 성단"
+    },
+    {
+      "from": "ngc-3603",
+      "to": "milky-way",
+      "forward": "이 성단이 속한 은하",
+      "reverse": "이 은하에 속한 성단"
+    },
+    {
+      "from": "westerlund-1",
+      "to": "milky-way",
+      "forward": "이 성단이 속한 은하",
+      "reverse": "이 은하에 속한 성단"
+    },
+    {
+      "from": "westerlund-2",
+      "to": "milky-way",
+      "forward": "이 성단이 속한 은하",
+      "reverse": "이 은하에 속한 성단"
+    },
+    {
+      "from": "ngc-602",
+      "to": "small-magellanic-cloud",
+      "forward": "이 성단이 속한 은하",
+      "reverse": "이 은하에 속한 성단"
+    },
+    {
+      "from": "eta-carinae",
+      "to": "carina-nebula",
+      "forward": "이 별들이 있는 성운",
+      "reverse": "이 성운 안의 쌍성계"
+    }
+  ],
+  "sources": {
+    "dec01-cs-m4-catalog": {
+      "name": "NASA Hubble — Messier 4",
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-4/"
+    },
+    "dec01-cs-potw1236a": {
+      "name": "ESA/Hubble — potw1236a",
+      "url": "https://esahubble.org/images/potw1236a/"
+    },
+    "dec01-cs-opo0210b": {
+      "name": "ESA/Hubble — opo0210b",
+      "url": "https://esahubble.org/images/opo0210b/"
+    },
+    "dec01-cs-opo0319d": {
+      "name": "ESA/Hubble — opo0319d",
+      "url": "https://esahubble.org/images/opo0319d/"
+    },
+    "dec01-cs-m5-catalog": {
+      "name": "NASA Hubble — Messier 5",
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-5/"
+    },
+    "dec01-cs-potw1416a": {
+      "name": "ESA/Hubble — potw1416a",
+      "url": "https://esahubble.org/images/potw1416a/"
+    },
+    "dec01-cs-potw1118a": {
+      "name": "ESA/Hubble — potw1118a",
+      "url": "https://esahubble.org/images/potw1118a/"
+    },
+    "dec01-cs-m5-uv": {
+      "name": "NASA Hubble — m5-uv",
+      "url": "https://science.nasa.gov/mission/hubble/science/explore-the-night-sky/hubble-messier-catalog/messier-5/"
+    },
+    "dec01-cs-potw1107a": {
+      "name": "ESA/Hubble — potw1107a",
+      "url": "https://esahubble.org/images/potw1107a/"
+    },
+    "dec01-cs-heic1321b": {
+      "name": "ESA/Hubble — heic1321b",
+      "url": "https://esahubble.org/images/heic1321b/"
+    },
+    "dec01-cs-opo9506b": {
+      "name": "ESA/Hubble — opo9506b",
+      "url": "https://esahubble.org/images/opo9506b/"
+    },
+    "dec01-cs-potw1514a": {
+      "name": "ESA/Hubble — potw1514a",
+      "url": "https://esahubble.org/images/potw1514a/"
+    },
+    "dec01-cs-heic0107b": {
+      "name": "ESA/Hubble — heic0107b",
+      "url": "https://esahubble.org/images/heic0107b/"
+    },
+    "dec01-cs-heic0107c": {
+      "name": "ESA/Hubble — heic0107c",
+      "url": "https://esahubble.org/images/heic0107c/"
+    },
+    "dec01-cs-eso1302a": {
+      "name": "ESO — eso1302a",
+      "url": "https://www.eso.org/public/images/eso1302a/"
+    },
+    "dec01-cs-eso0620a": {
+      "name": "ESO — eso0620a",
+      "url": "https://www.eso.org/public/images/eso0620a/"
+    },
+    "dec01-cs-eso1302c": {
+      "name": "ESO — eso1302c",
+      "url": "https://www.eso.org/public/images/eso1302c/"
+    },
+    "dec01-cs-opo1824a": {
+      "name": "ESA/Hubble — opo1824a",
+      "url": "https://esahubble.org/images/opo1824a/"
+    },
+    "dec01-cs-opo9441d": {
+      "name": "ESA/Hubble — opo9441d",
+      "url": "https://esahubble.org/images/opo9441d/"
+    },
+    "dec01-cs-opo0742b": {
+      "name": "ESA/Hubble — opo0742b",
+      "url": "https://esahubble.org/images/opo0742b/"
+    },
+    "dec01-cs-ngc6397-parallax": {
+      "name": "NASA Hubble — NGC 6397의 시차 거리 측정",
+      "url": "https://science.nasa.gov/missions/hubble/hubble-makes-the-first-precise-distance-measurement-to-an-ancient-globular-star-cluster/"
+    },
+    "dec01-cs-potw1205a": {
+      "name": "ESA/Hubble — potw1205a",
+      "url": "https://esahubble.org/images/potw1205a/"
+    },
+    "dec01-cs-eso1323a": {
+      "name": "ESO — eso1323a",
+      "url": "https://www.eso.org/public/images/eso1323a/"
+    },
+    "dec01-cs-heic1903c": {
+      "name": "ESA/Hubble — heic1903c",
+      "url": "https://esahubble.org/images/heic1903c/"
+    },
+    "dec01-cs-ngc6752-distance": {
+      "name": "ESO — NGC 6752의 넓은 관측과 거리",
+      "url": "https://www.eso.org/public/images/eso1323a/"
+    },
+    "dec01-cs-heic0715a": {
+      "name": "ESA/Hubble — heic0715a",
+      "url": "https://esahubble.org/images/heic0715a/"
+    },
+    "dec01-cs-opo1022a": {
+      "name": "ESA/Hubble — opo1022a",
+      "url": "https://esahubble.org/images/opo1022a/"
+    },
+    "dec01-cs-heic1009a": {
+      "name": "ESA/Hubble — heic1009a",
+      "url": "https://esahubble.org/images/heic1009a/"
+    },
+    "dec01-cs-potm2409a": {
+      "name": "ESA/Webb — potm2409a",
+      "url": "https://esawebb.org/images/potm2409a/"
+    },
+    "dec01-cs-potw1710a": {
+      "name": "ESA/Hubble — potw1710a",
+      "url": "https://esahubble.org/images/potw1710a/"
+    },
+    "dec01-cs-eso1034c": {
+      "name": "ESO — eso1034c",
+      "url": "https://www.eso.org/public/images/eso1034c/"
+    },
+    "dec01-cs-heic1509c": {
+      "name": "ESA/Hubble — heic1509c",
+      "url": "https://esahubble.org/images/heic1509c/"
+    },
+    "dec01-cs-heic1509b": {
+      "name": "ESA/Hubble — heic1509b",
+      "url": "https://esahubble.org/images/heic1509b/"
+    },
+    "dec01-cs-westerlund2-xray": {
+      "name": "Chandra — westerlund2-xray",
+      "url": "https://chandra.harvard.edu/photo/2016/archives/more.html"
+    },
+    "dec01-cs-weic2425c": {
+      "name": "ESA/Webb — weic2425c",
+      "url": "https://esawebb.org/images/weic2425c/"
+    },
+    "dec01-cs-heic0702a": {
+      "name": "ESA/Hubble — heic0702a",
+      "url": "https://esahubble.org/images/heic0702a/"
+    },
+    "dec01-cs-ngc602": {
+      "name": "ESA/Hubble — ngc602",
+      "url": "https://esahubble.org/images/ngc602/"
+    },
+    "dec01-cs-eta-carinae-system": {
+      "name": "ESO — 용골자리 에타 쌍성계",
+      "url": "https://www.eso.org/public/news/eso1637/"
+    },
+    "dec01-cs-heic1912a": {
+      "name": "ESA/Hubble — heic1912a",
+      "url": "https://esahubble.org/images/heic1912a/"
+    },
+    "dec01-cs-opo9623a": {
+      "name": "ESA/Hubble — opo9623a",
+      "url": "https://esahubble.org/images/opo9623a/"
+    },
+    "dec01-cs-eso1637a": {
+      "name": "ESO — eso1637a",
+      "url": "https://www.eso.org/public/images/eso1637a/"
+    }
+  }
+}

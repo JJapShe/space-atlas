@@ -1,0 +1,634 @@
+{
+  "objects": [
+    {
+      "id": "r-doradus",
+      "name": "황새치자리 R",
+      "en": "R Doradus",
+      "aliases": [
+        "R Dor",
+        "R도라두스"
+      ],
+      "category": "star",
+      "intro": "나이가 들어 크게 부푼 붉은 별이에요. 표면의 커다란 가스 덩어리가 올라왔다 내려가는 모습을 망원경으로 살펴보았어요.",
+      "prompt": "날짜가 다른 세 관측에서 별의 표면 무늬가 어떻게 달라졌는지 찾아볼까요?",
+      "facts": [
+        {
+          "label": "어떤 별일까요?",
+          "value": "크게 부푼 붉은 거성이에요.",
+          "source": "dec26-star-rdor-news"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 180광년",
+          "source": "dec26-star-rdor-news",
+          "estimated": true
+        },
+        {
+          "label": "태양과 지름 비교",
+          "value": "태양 지름의 약 350배예요.",
+          "source": "dec26-star-rdor-news",
+          "detail": true,
+          "estimated": true
+        },
+        {
+          "label": "움직이는 가스 무늬",
+          "value": "ALMA는 약 한 달 동안 표면의 뜨거운 가스 덩어리 움직임을 관측했어요.",
+          "source": "dec26-star-rdor-news",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec26-star-rdor-news",
+        "dec26-star-eso2412a",
+        "dec26-star-eso2412d",
+        "dec26-star-eso2412c"
+      ]
+    },
+    {
+      "id": "mira",
+      "name": "미라 A",
+      "en": "Mira A",
+      "aliases": [
+        "Mira",
+        "미라",
+        "Omicron Ceti",
+        "고래자리 오미크론"
+      ],
+      "category": "star",
+      "intro": "밝기가 달라지는 늙은 붉은 별이에요. 바깥으로 내보낸 가스가 주변에 복잡한 무늬를 만들어요.",
+      "prompt": "별 표면 가까이에 길게 휘어진 가스 고리를 찾아볼까요?",
+      "facts": [
+        {
+          "label": "어떤 별일까요?",
+          "value": "생애 후반에 부풀어 오른 붉은 거성이에요.",
+          "source": "dec26-star-potw2647a"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 330광년 · 2026년 ESO 자료 기준",
+          "source": "dec26-star-potw2647a",
+          "estimated": true
+        },
+        {
+          "label": "곁의 작은 별",
+          "value": "미라 B라는 뜨겁고 조밀한 백색왜성과 함께 쌍성계를 이루어요.",
+          "source": "dec26-star-potw1447a",
+          "detail": true
+        },
+        {
+          "label": "길게 뻗은 가스",
+          "value": "2026년 공개 관측에서 가스 고리는 별 표면으로부터 약 10천문단위까지 뻗었어요.",
+          "source": "dec26-star-potw2647a",
+          "detail": true,
+          "estimated": true
+        }
+      ],
+      "sources": [
+        "dec26-star-potw2647a",
+        "dec26-star-potw1447a",
+        "dec26-star-eso1212d"
+      ]
+    },
+    {
+      "id": "r-aquarii",
+      "name": "물병자리 R",
+      "en": "R Aquarii",
+      "aliases": [
+        "R Aqr",
+        "R아쿠아리"
+      ],
+      "category": "star",
+      "intro": "큰 붉은 별과 작고 조밀한 별이 짝을 이루어요. 둘 사이에서 오가는 물질이 길게 뻗은 가스 줄기를 만들어요.",
+      "prompt": "가운데 밝은 쌍성계에서 바깥으로 뻗는 가스 줄기를 찾아볼까요?",
+      "facts": [
+        {
+          "label": "몇 개의 별이 있을까요?",
+          "value": "붉은 거성과 백색왜성 두 별이 쌍을 이루어요.",
+          "source": "dec26-star-raqr-news"
+        },
+        {
+          "label": "주변에 보이는 것",
+          "value": "별들이 내보낸 가스로 된 성운과 가늘게 뻗은 물질 줄기가 있어요.",
+          "source": "dec26-star-raqr-news"
+        },
+        {
+          "label": "두 별 사이의 물질 이동",
+          "value": "작고 뜨거운 백색왜성이 붉은 거성의 바깥 물질을 끌어당겨요.",
+          "source": "dec26-star-raqr-news",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec26-star-raqr-news",
+        "dec26-star-eso1840a",
+        "dec26-star-potw1850a",
+        "dec26-star-potw1850b"
+      ]
+    },
+    {
+      "id": "vy-canis-majoris",
+      "name": "큰개자리 VY",
+      "en": "VY Canis Majoris",
+      "aliases": [
+        "VY CMa",
+        "VY CanisMajoris",
+        "브이와이 큰개자리"
+      ],
+      "category": "star",
+      "intro": "우리 은하 안에서 아주 크게 부풀어 오른 붉은 별이에요. 별이 내보낸 가스와 먼지가 별 주변을 감싸요.",
+      "prompt": "별빛을 가린 가운데와 그 주위를 둘러싼 밝은 먼지 구름을 찾아볼까요?",
+      "facts": [
+        {
+          "label": "어떤 별일까요?",
+          "value": "매우 크게 부푼 붉은 극대거성이에요.",
+          "source": "dec26-star-vycma-news"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 4000광년 · ESO 관측 이미지 자료 기준",
+          "source": "dec26-star-eso1546c",
+          "estimated": true
+        },
+        {
+          "label": "먼지가 밖으로 나가는 까닭",
+          "value": "큰 먼지 알갱이가 강한 별빛을 받아 바깥으로 밀려나는 과정을 연구했어요.",
+          "source": "dec26-star-vycma-news",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec26-star-vycma-news",
+        "dec26-star-eso1546a",
+        "dec26-star-eso1546b",
+        "dec26-star-eso1546c"
+      ]
+    },
+    {
+      "id": "r-sculptoris",
+      "name": "조각가자리 R",
+      "en": "R Sculptoris",
+      "aliases": [
+        "R Scl",
+        "R스쿨프토리스"
+      ],
+      "category": "star",
+      "intro": "나이가 들며 가스와 먼지를 내보내는 붉은 별이에요. 별 주위에는 둥근 껍질과 나선처럼 감긴 물질이 있어요.",
+      "prompt": "ALMA 자료에서 둥근 바깥 고리와 안쪽의 나선 무늬를 따로 찾아볼까요?",
+      "facts": [
+        {
+          "label": "어떤 별일까요?",
+          "value": "탄소가 풍부한 붉은 거성이에요.",
+          "source": "dec26-star-potw1807a"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 1200광년 · 2018년 ESO 자료 기준",
+          "source": "dec26-star-potw1807a",
+          "estimated": true
+        },
+        {
+          "label": "나선 모양을 만든 단서",
+          "value": "별 주위 물질의 나선 구조는 보이지 않는 짝별의 영향일 가능성이 있어요.",
+          "source": "dec26-star-eso1239a",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec26-star-potw1807a",
+        "dec26-star-eso1239a",
+        "dec26-star-eso1239c"
+      ]
+    },
+    {
+      "id": "woh-g64",
+      "name": "WOH G64",
+      "en": "WOH G64",
+      "aliases": [
+        "WOHG64",
+        "대마젤란은하의 WOH G64"
+      ],
+      "category": "star",
+      "intro": "다른 은하 속에서 크게 자란 무거운 별이에요. 망원경은 이 별을 감싸고 있는 타원형 먼지 구름을 자세히 보았어요.",
+      "prompt": "실제 관측에서 밝은 타원형 먼지 구름을 찾아보고 상상도와 비교해 볼까요?",
+      "facts": [
+        {
+          "label": "어느 은하에 있을까요?",
+          "value": "대마젤란은하 안에 있어요.",
+          "source": "dec26-star-eso2417a"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 16만 광년",
+          "source": "dec26-star-eso2417a",
+          "estimated": true
+        },
+        {
+          "label": "2024년에 공개한 관측 모습",
+          "value": "VLTI의 GRAVITY 장비는 별을 감싼 타원형 먼지 구름을 가까이 관측했어요.",
+          "source": "dec26-star-eso2417a",
+          "detail": true
+        },
+        {
+          "label": "먼지 고리의 확인",
+          "value": "더 희미한 바깥 고리가 정말 있는지와 정확한 모양은 추가 관측이 필요해요.",
+          "source": "dec26-star-eso2417a",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec26-star-eso2417a",
+        "dec26-star-eso2417c",
+        "dec26-star-eso2417d"
+      ]
+    },
+    {
+      "id": "hl-tauri",
+      "name": "황소자리 HL",
+      "en": "HL Tauri",
+      "aliases": [
+        "HL Tau",
+        "HL타우리",
+        "황소자리 에이치엘"
+      ],
+      "category": "star",
+      "intro": "태어난 지 오래되지 않은 별이에요. 별 주변을 도는 먼지 원반에는 밝은 고리와 어두운 틈이 보여요.",
+      "prompt": "별 주위를 둘러싼 여러 고리를 세어보고 파랗게 표시한 수증기도 찾아볼까요?",
+      "facts": [
+        {
+          "label": "어떤 별일까요?",
+          "value": "가스와 먼지 원반에 둘러싸인 어린 별이에요.",
+          "source": "dec26-star-eso1436a"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 450광년",
+          "source": "dec26-star-hl-water-news",
+          "estimated": true
+        },
+        {
+          "label": "원반에서 찾은 물",
+          "value": "ALMA는 행성이 생길 수 있는 원반 영역에서 수증기가 어디에 있는지 관측했어요.",
+          "source": "dec26-star-hl-water-news",
+          "detail": true
+        },
+        {
+          "label": "어두운 틈의 뜻",
+          "value": "틈 주변에서 행성이 형성될 가능성을 연구하고 있어요. 행성의 존재는 여러 관측을 함께 검증해 확인해요.",
+          "source": "dec26-star-eso1436a",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec26-star-hl-water-news",
+        "dec26-star-eso1436a",
+        "dec26-star-eso2404a",
+        "dec26-star-eso1436g"
+      ]
+    },
+    {
+      "id": "tw-hydrae",
+      "name": "바다뱀자리 TW",
+      "en": "TW Hydrae",
+      "aliases": [
+        "TW Hya",
+        "TW히드라",
+        "큰물뱀자리 TW"
+      ],
+      "category": "star",
+      "intro": "아주 어린 별 주변에 가스와 먼지가 넓게 퍼져 있어요. 원반을 위에서 보는 방향이라 고리와 그림자를 살펴보기 좋아요.",
+      "prompt": "날짜가 다른 허블 관측에서 원반의 어두운 그림자가 어떻게 달라졌는지 찾아볼까요?",
+      "facts": [
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 200광년 · 2023년 허블 자료 기준",
+          "source": "dec26-star-tw-shadow-news",
+          "estimated": true
+        },
+        {
+          "label": "별의 나이",
+          "value": "1000만 년보다 어린 별이에요.",
+          "source": "dec26-star-tw-shadow-news",
+          "estimated": true
+        },
+        {
+          "label": "원반에 드리운 그림자",
+          "value": "기울어진 안쪽 원반이 별빛을 가려 바깥 원반에 그림자를 만드는 것으로 해석해요.",
+          "source": "dec26-star-tw-shadow-news",
+          "detail": true
+        },
+        {
+          "label": "행성을 찾는 단서",
+          "value": "원반의 기울기와 그림자가 행성 형성과 관련 있는지 연구하고 있어요.",
+          "source": "dec26-star-tw-shadow-news",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec26-star-tw-shadow-news",
+        "dec26-star-eso1611a",
+        "dec26-star-heic2305c",
+        "dec26-star-eso1619a"
+      ]
+    },
+    {
+      "id": "fomalhaut",
+      "name": "포말하우트",
+      "en": "Fomalhaut",
+      "aliases": [
+        "Alpha Piscis Austrini",
+        "남쪽물고기자리 알파",
+        "포말하우트 A"
+      ],
+      "category": "star",
+      "intro": "비교적 가까운 밝은 별이에요. 별 주변에 작은 천체들이 남긴 먼지가 여러 겹의 띠처럼 퍼져 있어요.",
+      "prompt": "웹의 적외선 사진에서 바깥 먼지 고리와 그 안쪽 띠들을 찾아볼까요?",
+      "facts": [
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 25광년",
+          "source": "dec26-star-weic2312a",
+          "estimated": true
+        },
+        {
+          "label": "별 주위를 둘러싼 것",
+          "value": "작은 천체들의 부스러기가 만든 먼지 원반이 있어요.",
+          "source": "dec26-star-potw1721a"
+        },
+        {
+          "label": "웹이 새로 본 구조",
+          "value": "MIRI 적외선 관측에서 안쪽까지 포함해 세 겹의 먼지 띠가 드러났어요.",
+          "source": "dec26-star-weic2312a",
+          "detail": true
+        },
+        {
+          "label": "가운데 검은 부분",
+          "value": "웹 사진 가운데의 검은 자국은 관측 자료가 없는 영역이에요.",
+          "source": "dec26-star-weic2312a",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec26-star-weic2312a",
+        "dec26-star-potw1721a",
+        "dec26-star-eso1216c"
+      ]
+    },
+    {
+      "id": "ab-aurigae",
+      "name": "마차부자리 AB",
+      "en": "AB Aurigae",
+      "aliases": [
+        "AB Aur",
+        "AB아우리게",
+        "마부자리 AB"
+      ],
+      "category": "star",
+      "intro": "태어난 지 오래되지 않은 별 주변에 소용돌이치는 원반이 있어요. 과학자들은 나선 무늬와 그림자를 살피며 행성이 생기는 과정을 연구해요.",
+      "prompt": "원반에 휘어진 나선 무늬와 어두운 그림자를 찾아볼까요?",
+      "facts": [
+        {
+          "label": "어떤 별일까요?",
+          "value": "행성이 만들어질 수 있는 가스와 먼지 원반을 가진 어린 별이에요.",
+          "source": "dec26-star-potw2622a"
+        },
+        {
+          "label": "지구에서 얼마나 멀까요?",
+          "value": "약 520광년",
+          "source": "dec26-star-abaur-rotation",
+          "estimated": true
+        },
+        {
+          "label": "시간이 지나며 본 모습",
+          "value": "4년에 걸친 관측을 비교해 별 주변 원반이 회전하는 모습을 살폈어요.",
+          "source": "dec26-star-potw2622a",
+          "detail": true
+        },
+        {
+          "label": "원반의 나선 무늬",
+          "value": "물질이 휘어진 곳은 행성 형성을 찾는 단서예요. 사진에는 원반 물질이 별빛을 반사하는 모습이 담겼어요.",
+          "source": "dec26-star-eso2008a",
+          "detail": true
+        }
+      ],
+      "sources": [
+        "dec26-star-abaur-news",
+        "dec26-star-abaur-rotation",
+        "dec26-star-eso2008a",
+        "dec26-star-potw2622a",
+        "dec26-star-eso2008f"
+      ]
+    }
+  ],
+  "relations": [
+    {
+      "from": "r-doradus",
+      "to": "milky-way",
+      "forward": "이 별이 속한 은하",
+      "reverse": "이 은하에 있는 별"
+    },
+    {
+      "from": "mira",
+      "to": "milky-way",
+      "forward": "이 별이 속한 은하",
+      "reverse": "이 은하에 있는 별"
+    },
+    {
+      "from": "r-aquarii",
+      "to": "milky-way",
+      "forward": "이 별이 속한 은하",
+      "reverse": "이 은하에 있는 별"
+    },
+    {
+      "from": "vy-canis-majoris",
+      "to": "milky-way",
+      "forward": "이 별이 속한 은하",
+      "reverse": "이 은하에 있는 별"
+    },
+    {
+      "from": "r-sculptoris",
+      "to": "milky-way",
+      "forward": "이 별이 속한 은하",
+      "reverse": "이 은하에 있는 별"
+    },
+    {
+      "from": "woh-g64",
+      "to": "large-magellanic-cloud",
+      "forward": "이 별이 속한 은하",
+      "reverse": "이 은하에 있는 별"
+    },
+    {
+      "from": "hl-tauri",
+      "to": "milky-way",
+      "forward": "이 별이 속한 은하",
+      "reverse": "이 은하에 있는 별"
+    },
+    {
+      "from": "tw-hydrae",
+      "to": "milky-way",
+      "forward": "이 별이 속한 은하",
+      "reverse": "이 은하에 있는 별"
+    },
+    {
+      "from": "fomalhaut",
+      "to": "milky-way",
+      "forward": "이 별이 속한 은하",
+      "reverse": "이 은하에 있는 별"
+    },
+    {
+      "from": "ab-aurigae",
+      "to": "milky-way",
+      "forward": "이 별이 속한 은하",
+      "reverse": "이 은하에 있는 별"
+    }
+  ],
+  "sources": {
+    "dec26-star-rdor-news": {
+      "name": "ESO — 황새치자리 R의 표면 대류 관측",
+      "url": "https://www.eso.org/public/news/eso2412/"
+    },
+    "dec26-star-raqr-news": {
+      "name": "ESO — 물병자리 R 쌍성계",
+      "url": "https://www.eso.org/public/news/eso1840/"
+    },
+    "dec26-star-vycma-news": {
+      "name": "ESO — 큰개자리 VY의 물질 방출",
+      "url": "https://www.eso.org/public/news/eso1546/"
+    },
+    "dec26-star-hl-water-news": {
+      "name": "ESO — 황소자리 HL의 물 수증기 관측",
+      "url": "https://www.eso.org/public/news/eso2404/"
+    },
+    "dec26-star-tw-shadow-news": {
+      "name": "ESA/Hubble — 바다뱀자리 TW의 원반 그림자",
+      "url": "https://esahubble.org/news/heic2305/"
+    },
+    "dec26-star-abaur-news": {
+      "name": "ESO — 마차부자리 AB의 원반과 행성 형성 단서",
+      "url": "https://www.eso.org/public/news/eso2008/"
+    },
+    "dec26-star-abaur-rotation": {
+      "name": "ESO — 마차부자리 AB 원반의 회전",
+      "url": "https://www.eso.org/public/videos/potw2622a/"
+    },
+    "dec26-star-eso2412a": {
+      "name": "ESO — eso2412a",
+      "url": "https://www.eso.org/public/images/eso2412a/"
+    },
+    "dec26-star-eso2412d": {
+      "name": "ESO — eso2412d",
+      "url": "https://www.eso.org/public/images/eso2412d/"
+    },
+    "dec26-star-eso2412c": {
+      "name": "ESO — eso2412c",
+      "url": "https://www.eso.org/public/images/eso2412c/"
+    },
+    "dec26-star-potw2647a": {
+      "name": "ESO — potw2647a",
+      "url": "https://www.eso.org/public/images/potw2647a/"
+    },
+    "dec26-star-potw1447a": {
+      "name": "ESO — potw1447a",
+      "url": "https://www.eso.org/public/images/potw1447a/"
+    },
+    "dec26-star-eso1212d": {
+      "name": "ESO — eso1212d",
+      "url": "https://www.eso.org/public/images/eso1212d/"
+    },
+    "dec26-star-eso1840a": {
+      "name": "ESO — eso1840a",
+      "url": "https://www.eso.org/public/images/eso1840a/"
+    },
+    "dec26-star-potw1850a": {
+      "name": "ESO — potw1850a",
+      "url": "https://www.eso.org/public/images/potw1850a/"
+    },
+    "dec26-star-potw1850b": {
+      "name": "ESO — potw1850b",
+      "url": "https://www.eso.org/public/images/potw1850b/"
+    },
+    "dec26-star-eso1546a": {
+      "name": "ESO — eso1546a",
+      "url": "https://www.eso.org/public/images/eso1546a/"
+    },
+    "dec26-star-eso1546c": {
+      "name": "ESO — eso1546c",
+      "url": "https://www.eso.org/public/images/eso1546c/"
+    },
+    "dec26-star-eso1546b": {
+      "name": "ESO — eso1546b",
+      "url": "https://www.eso.org/public/images/eso1546b/"
+    },
+    "dec26-star-potw1807a": {
+      "name": "ESO — potw1807a",
+      "url": "https://www.eso.org/public/images/potw1807a/"
+    },
+    "dec26-star-eso1239a": {
+      "name": "ESO — eso1239a",
+      "url": "https://www.eso.org/public/images/eso1239a/"
+    },
+    "dec26-star-eso1239c": {
+      "name": "ESO — eso1239c",
+      "url": "https://www.eso.org/public/images/eso1239c/"
+    },
+    "dec26-star-eso2417a": {
+      "name": "ESO — eso2417a",
+      "url": "https://www.eso.org/public/images/eso2417a/"
+    },
+    "dec26-star-eso2417c": {
+      "name": "ESO — eso2417c",
+      "url": "https://www.eso.org/public/images/eso2417c/"
+    },
+    "dec26-star-eso2417d": {
+      "name": "ESO — eso2417d",
+      "url": "https://www.eso.org/public/images/eso2417d/"
+    },
+    "dec26-star-eso1436a": {
+      "name": "ESO — eso1436a",
+      "url": "https://www.eso.org/public/images/eso1436a/"
+    },
+    "dec26-star-eso2404a": {
+      "name": "ESO — eso2404a",
+      "url": "https://www.eso.org/public/images/eso2404a/"
+    },
+    "dec26-star-eso1436g": {
+      "name": "ESO — eso1436g",
+      "url": "https://www.eso.org/public/images/eso1436g/"
+    },
+    "dec26-star-eso1611a": {
+      "name": "ESO — eso1611a",
+      "url": "https://www.eso.org/public/images/eso1611a/"
+    },
+    "dec26-star-heic2305c": {
+      "name": "ESA/Hubble — heic2305c",
+      "url": "https://esahubble.org/images/heic2305c/"
+    },
+    "dec26-star-eso1619a": {
+      "name": "ESO — eso1619a",
+      "url": "https://www.eso.org/public/images/eso1619a/"
+    },
+    "dec26-star-weic2312a": {
+      "name": "ESA/Webb — weic2312a",
+      "url": "https://esawebb.org/images/weic2312a/"
+    },
+    "dec26-star-potw1721a": {
+      "name": "ESO — potw1721a",
+      "url": "https://www.eso.org/public/images/potw1721a/"
+    },
+    "dec26-star-eso1216c": {
+      "name": "ESO — eso1216c",
+      "url": "https://www.eso.org/public/images/eso1216c/"
+    },
+    "dec26-star-eso2008a": {
+      "name": "ESO — eso2008a",
+      "url": "https://www.eso.org/public/images/eso2008a/"
+    },
+    "dec26-star-potw2622a": {
+      "name": "ESO — potw2622a",
+      "url": "https://www.eso.org/public/images/potw2622a/"
+    },
+    "dec26-star-eso2008f": {
+      "name": "ESO — eso2008f",
+      "url": "https://www.eso.org/public/images/eso2008f/"
+    }
+  }
+}
