@@ -319,7 +319,7 @@ function solarView(current) {
 }
 
 function lookup(id) {
-  for (const [type, index] of [['object', catalog], ['category', categories], ['region', regions], ['phenomenon', phenomena]]) {
+  for (const [type, index] of [['object', catalog], ['phenomenon', phenomena], ['category', categories], ['region', regions]]) {
     const entry = index.get(id);
     if (entry) return { type, entry };
   }

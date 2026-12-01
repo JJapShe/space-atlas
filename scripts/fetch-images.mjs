@@ -35,7 +35,11 @@ async function fetchImage(address) {
     try {
       const mime = response.headers.get('content-type')?.split(';')[0].trim().toLowerCase();
       const format = Object.hasOwn(imageTypes, mime) ? imageTypes[mime] : null;
-      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      if (!response.ok) {
+        const error = new Error(`HTTP ${response.status}`);
+        error.status = response.status;
+        throw error;
+      }
       if (!format) throw new Error(`지원하지 않는 이미지 형식: ${mime || '없음'}`);
       if (Number(response.headers.get('content-length')) > maxBytes) throw new Error('이미지가 8 MiB를 넘습니다.');
       if (!response.body) throw new Error('이미지 내용이 없습니다.');
@@ -57,6 +61,21 @@ async function fetchImage(address) {
     }
   }
   throw new Error('리디렉션이 너무 많습니다.');
+}
+
+async function fetchImageWithRetry(address) {
+  const networkCodes = new Set(['ECONNRESET', 'ECONNREFUSED', 'ETIMEDOUT', 'EAI_AGAIN',
+    'ENETUNREACH', 'UND_ERR_CONNECT_TIMEOUT', 'UND_ERR_HEADERS_TIMEOUT', 'UND_ERR_SOCKET']);
+  for (let attempt = 0; attempt < 3; attempt += 1) {
+    try {
+      return await fetchImage(address);
+    } catch (error) {
+      const retryable = error.status === 429 || (error.status >= 500 && error.status <= 599)
+        || error.name === 'TimeoutError' || networkCodes.has(error.cause?.code || error.code);
+      if (!retryable || attempt === 2) throw error;
+      await new Promise(resolve => setTimeout(resolve, (attempt + 1) * 1000));
+    }
+  }
 }
 
 async function readManifest(name) {
@@ -84,7 +103,7 @@ async function prepareManifest(manifest, records, usedFiles, downloaded) {
       const address = image.file;
       let file = downloaded.get(address);
       if (!file) {
-        const { bytes, extension } = await fetchImage(address);
+        const { bytes, extension } = await fetchImageWithRetry(address);
         const suffix = usedFiles.has(`assets/objects/${basename}.${extension}`)
           ? `-${createHash('sha256').update(bytes).digest('hex').slice(0, 12)}`
           : '';
