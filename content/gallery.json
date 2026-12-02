@@ -8944,17 +8944,17 @@
       "alt": "푸른 배경에서 혜성의 밝은 중심 양옆으로 흐릿한 먼지 구조가 펼쳐진다."
     },
     {
-      "file": "https://photojournal.jpl.nasa.gov/jpeg/PIA23792.jpg",
-      "kind": "processed",
-      "caption": "2020년 3월 27일 적외선 발견 사진. 빨간 점들은 시간차로 찍힌 같은 혜성이에요.",
-      "credit": "NASA/JPL-Caltech",
-      "sourceUrl": "https://science.nasa.gov/photojournal/comet-neowise-discovery-images/",
-      "originalUrl": "https://photojournal.jpl.nasa.gov/jpeg/PIA23792.jpg",
-      "license": "JPL image use policy",
-      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
-      "changes": "원본에서 제공한 화면용 파일 사용. 별도 내용 변경 없음.",
+      "file": "https://eol.jsc.nasa.gov/DatabaseImages/ESC/large/ISS063/ISS063-E-39888.JPG",
+      "kind": "photo",
+      "caption": "2020년 7월 5일 국제우주정거장에서 찍은 혜성. 지구의 밝아오는 가장자리 위로 작은 머리와 꼬리가 보여요.",
+      "credit": "NASA, ISS Expedition 63",
+      "sourceUrl": "https://science.nasa.gov/image-article/apod-2020-july-10-comet-neowise-from-the-iss/",
+      "originalUrl": "https://eol.jsc.nasa.gov/DatabaseImages/ESC/large/ISS063/ISS063-E-39888.JPG",
+      "license": "NASA media usage guidelines",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "changes": "NASA가 제공한 관측 사진 사용. 별도 내용 변경 없음.",
       "checkedAt": "2026-12-02",
-      "alt": "별 배경 위에 같은 혜성의 위치가 흐릿한 빨간 점 여러 개로 이어진다."
+      "alt": "둥글게 휜 지구의 밝은 가장자리 위로 작은 혜성과 꼬리가 보이고 오른쪽에는 밝은 금성이 빛난다."
     }
   ],
   "siding-spring": [
@@ -9015,12 +9015,12 @@
   ],
   "bernardinelli-bernstein": [
     {
-      "file": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Comet_Bernardinelli-Bernstein_annotated_-_noirlab2119b.jpg",
+      "file": "https://storage.noirlab.edu/media/archives/images/large/noirlab2119b.jpg",
       "kind": "processed",
       "caption": "2017년 10월 DES 발견 자료를 합친 관측. 표시된 작은 빛이 혜성이며 몸통 표면은 보이지 않아요.",
       "credit": "Dark Energy Survey/DOE/FNAL/DECam/CTIO/NOIRLab/NSF/AURA/P. Bernardinelli & G. Bernstein (UPenn)/DESI Legacy Imaging Surveys; Acknowledgments: T.A. Rector (University of Alaska Anchorage/NSF’s NOIRLab), M. Zamani (NSF’s NOIRLab) & J. Miller (NSF’s NOIRLab)",
       "sourceUrl": "https://noirlab.edu/public/images/noirlab2119b/",
-      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Comet_Bernardinelli-Bernstein_annotated_-_noirlab2119b.jpg",
+      "originalUrl": "https://storage.noirlab.edu/media/archives/images/large/noirlab2119b.jpg",
       "license": "CC BY 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "changes": "원본에서 제공한 화면용 파일 사용. 별도 내용 변경 없음.",
