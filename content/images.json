@@ -2860,16 +2860,16 @@
     "alt": "울퉁불퉁한 큰 딘키네시 뒤에 작은 셀람이 보이는 사진"
   },
   "selam": {
-    "file": "https://upload.wikimedia.org/wikipedia/commons/0/02/Dinkinesh-family-portrait-2.png",
+    "file": "https://science.nasa.gov/wp-content/uploads/2023/11/dinkinesh-family-portrait-2.png",
     "kind": "processed",
     "caption": "루시가 멀어지며 본 딘키네시와 셀람이에요. 오른쪽 셀람은 작은 두 덩어리가 맞닿아 있어요.",
     "credit": "NASA/Goddard/SwRI/Johns Hopkins APL",
     "sourceUrl": "https://science.nasa.gov/missions/lucy/nasas-lucy-surprises-again-observes-1st-ever-contact-binary-orbiting-asteroid/",
-    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Dinkinesh-family-portrait-2.png",
+    "originalUrl": "https://science.nasa.gov/wp-content/uploads/2023/11/dinkinesh-family-portrait-2.png",
     "license": "기관 미디어 이용 지침에 따른 교육용 이용 · 지정 크레딧 표시",
     "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-    "changes": "NASA 공식 관측 이미지의 위키미디어 보존 사본 사용.",
-    "checkedAt": "2026-12-01",
+    "changes": "NASA가 제공한 L’LORRI 공식 관측 PNG 사용. 별도 편집 없음.",
+    "checkedAt": "2026-12-03",
     "alt": "왼쪽의 큰 딘키네시와 오른쪽의 두 덩어리가 붙은 셀람"
   },
   "comet-borrelly": {

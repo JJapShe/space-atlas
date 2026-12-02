@@ -25,6 +25,19 @@
       "changes": "NASA가 제공한 긴 변 최대 1024px 웹용 JPEG 사용. 원본 비율 유지.",
       "checkedAt": "2026-11-28",
       "alt": "밝은 태양 한쪽을 커다랗고 까만 달이 가린 모습"
+    },
+    {
+      "file": "https://svs.gsfc.nasa.gov/vis/a010000/a012700/a012704/36670875426_39d028e28a_o.jpg",
+      "kind": "photo",
+      "caption": "2017년 8월 21일 지상에서 본 개기일식이에요. 달이 태양의 밝은 면을 가리자 가장자리의 바깥 대기가 하얗게 빛났어요.",
+      "credit": "NASA/Joel Kowsky",
+      "sourceUrl": "https://svs.gsfc.nasa.gov/12704/",
+      "originalUrl": "https://svs.gsfc.nasa.gov/vis/a010000/a012700/a012704/36670875426_39d028e28a_o.jpg",
+      "license": "NASA media usage guidelines",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "changes": "기관 제공 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "태양 앞을 가린 달의 검은 원 둘레에 하얀 코로나가 펼쳐진다."
     }
   ],
   "mercury": [
@@ -161,6 +174,19 @@
       "changes": "기관이 제공한 파일 사용 · 앱에서 추가 편집 없음",
       "checkedAt": "2026-11-15",
       "alt": "왼쪽의 회색 달 지평선과 오른쪽의 밝은 지구"
+    },
+    {
+      "file": "https://svs.gsfc.nasa.gov/vis/a030000/a031200/a031205/epic_1b_20211204075803_print.jpg",
+      "kind": "processed",
+      "caption": "디스커버 위성이 2021년 12월 4일에 찍은 지구예요. 남극에 비친 달의 그림자를 찾아봐요.",
+      "credit": "NASA",
+      "sourceUrl": "https://svs.gsfc.nasa.gov/31205/",
+      "originalUrl": "https://svs.gsfc.nasa.gov/vis/a030000/a031200/a031205/epic_1b_20211204075803_print.jpg",
+      "license": "NASA media usage guidelines",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "changes": "기관에서 제공한 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "구름이 덮인 둥근 지구의 남극 쪽에 짙은 달 그림자가 보인다."
     }
   ],
   "mars": [
@@ -433,6 +459,32 @@
       "changes": "기관 공개 파일 사용 · 관측 기반 3차원 지형과 물질 분포를 함께 표시",
       "checkedAt": "2026-11-15",
       "alt": "세레스의 회색 평원 위에 홀로 솟은 산과 물질 분포를 색으로 표시한 작은 그림들"
+    },
+    {
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia21/pia21221/PIA21221.jpg?crop=faces%2Cfocalpoint&fit=clip&h=1024&w=1024",
+      "kind": "photo",
+      "caption": "던이 찍은 세레스의 옥소 충돌구예요. 둥근 자국 안에 유난히 밝은 곳이 보여요.",
+      "credit": "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA",
+      "sourceUrl": "https://science.nasa.gov/photojournal/dawn-xmo2-image-1/",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia21/pia21221/PIA21221.jpg?crop=faces%2Cfocalpoint&fit=clip&h=1024&w=1024",
+      "license": "JPL image use policy",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관에서 제공한 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "세레스 표면의 작은 옥소 충돌구에 밝은 물질이 보인다."
+    },
+    {
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia22/pia22769/PIA22769.jpg?fit=clip&h=1024&w=1024",
+      "kind": "photo",
+      "caption": "던이 임무를 마치기 전 멀리서 찍은 세레스예요. 주변에 둥근 자국이 난 땅과 홀로 솟은 아후나산이 보여요.",
+      "credit": "NASA/JPL-Caltech/UCLA/MPS/DLR/IDA",
+      "sourceUrl": "https://science.nasa.gov/photojournal/last-look-ahuna-mons-on-ceres/",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia22/pia22769/PIA22769.jpg?fit=clip&h=1024&w=1024",
+      "license": "JPL image use policy",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관에서 제공한 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "충돌구가 많은 세레스에서 아후나산이 밝은 햇빛을 받고 있다."
     }
   ],
   "pluto": [
@@ -461,6 +513,19 @@
       "changes": "기관이 제공한 파일 사용 · 앱에서 추가 편집 없음",
       "checkedAt": "2026-11-15",
       "alt": "검은 명왕성 가장자리를 얇고 파랗게 둘러싼 안개층"
+    },
+    {
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia19/pia19955/PIA19955.jpg?fit=clip&h=968&w=1536",
+      "kind": "processed",
+      "caption": "뉴허라이즌스가 찍은 명왕성 표면에 색 관측 자료를 겹쳤어요. 울퉁불퉁한 산 옆의 넓은 평원을 찾아봐요.",
+      "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute",
+      "sourceUrl": "https://science.nasa.gov/photojournal/from-plutos-mountains-to-its-plains/",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia19/pia19955/PIA19955.jpg?fit=clip&h=968&w=1536",
+      "license": "JPL image use policy",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관에서 제공한 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "명왕성의 얼음 산과 충돌 자국, 매끄러운 평원이 이어져 있다."
     }
   ],
   "haumea": [
@@ -641,6 +706,19 @@
       "changes": "기관 공개 파일 사용 · 앱에서 추가 편집 없음",
       "checkedAt": "2026-11-16",
       "alt": "이오 남쪽의 밝은 땅과 검고 붉은 얼룩"
+    },
+    {
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia25/pia25698/PIA25698.jpg?fit=clip&h=1120&w=1123",
+      "kind": "processed",
+      "caption": "주노가 적외선으로 본 이오예요. 밝은 점들은 주변보다 뜨거운 화산 지역이에요.",
+      "credit": "Image data: NASA/JPL-Caltech/SwRI/ASI/INAF/JIRAM",
+      "sourceUrl": "https://science.nasa.gov/photojournal/jupiters-moon-io-seen-in-infrared-light/",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia25/pia25698/PIA25698.jpg?fit=clip&h=1120&w=1123",
+      "license": "JPL image use policy",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관에서 제공한 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "적외선으로 표현한 이오에 뜨거운 화산 지역들이 밝은 점으로 보인다."
     }
   ],
   "europa": [
@@ -669,6 +747,19 @@
       "changes": "기관이 제공한 파일 사용 · 앱에서 추가 편집 없음",
       "checkedAt": "2026-11-15",
       "alt": "밝은 곳과 어두운 곳의 경계에 굽어진 능선과 골짜기가 보이는 유로파 얼음 지형"
+    },
+    {
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia01/pia01211/PIA01211.jpg?fit=clip&h=1293&w=1017",
+      "kind": "processed",
+      "caption": "갈릴레오 관측 사진을 합쳐 유로파의 퓌윌 충돌구를 크게 보여 줘요. 가운데 둥근 자국과 바깥으로 퍼진 물질을 찾아봐요.",
+      "credit": "NASA/JPL/University of Arizona",
+      "sourceUrl": "https://science.nasa.gov/photojournal/pj-pwyll-crater-on-europa/",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia01/pia01211/PIA01211.jpg?fit=clip&h=1293&w=1017",
+      "license": "JPL image use policy",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관에서 제공한 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "유로파의 둥근 퓌윌 충돌구와 주변 얼음 표면이 보인다."
     }
   ],
   "titan": [
@@ -697,6 +788,19 @@
       "changes": "기관 공개 파일 사용 · 앱에서 추가 편집 없음",
       "checkedAt": "2026-11-16",
       "alt": "지문처럼 굽은 어두운 줄무늬로 보이는 긴 모래 언덕"
+    },
+    {
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia14/pia14584/PIA14584.jpg?crop=faces%2Cfocalpoint&fit=clip&h=1016&w=1016",
+      "kind": "photo",
+      "caption": "카시니가 적외선으로 타이탄의 북쪽을 바라봤어요. 위쪽에 보이는 검은 부분은 크라켄 바다예요.",
+      "credit": "NASA/JPL-Caltech/Space Science Institute",
+      "sourceUrl": "https://science.nasa.gov/photojournal/titans-kraken-mare/",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia14/pia14584/PIA14584.jpg?crop=faces%2Cfocalpoint&fit=clip&h=1016&w=1016",
+      "license": "JPL image use policy",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관에서 제공한 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "타이탄의 밝은 쪽 위에 크라켄 바다가 검게 보인다."
     }
   ],
   "enceladus": [
@@ -725,6 +829,19 @@
       "changes": "기관 공개 파일 사용 · 가시광선과 적외선 관측으로 제작",
       "checkedAt": "2026-11-15",
       "alt": "엔셀라두스 남극의 검고 길쭉한 갈라진 틈들이 줄지어 보이는 모습"
+    },
+    {
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia08/pia08954/PIA08954.jpg?crop=faces%2Cfocalpoint&fit=clip&h=1001&w=801",
+      "kind": "photo",
+      "caption": "카시니가 초승달처럼 보이는 엔셀라두스를 찍었어요. 남극에서 얼음 알갱이가 뿜어져 나와요.",
+      "credit": "NASA/JPL/Space Science Institute",
+      "sourceUrl": "https://science.nasa.gov/photojournal/icy-emanations/",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia08/pia08954/PIA08954.jpg?crop=faces%2Cfocalpoint&fit=clip&h=1001&w=801",
+      "license": "JPL image use policy",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관에서 제공한 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "어두운 엔셀라두스의 밝은 가장자리 너머로 얼음 분출이 보인다."
     }
   ],
   "charon": [
@@ -753,6 +870,19 @@
       "changes": "기관 공개 파일 사용 · 앱에서 추가 편집 없음",
       "checkedAt": "2026-11-16",
       "alt": "카론 위쪽의 촘촘한 충돌 자국과 가운데의 골짜기, 아래쪽의 평원"
+    },
+    {
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia11/pia11708/PIA11708.jpg?fit=clip&h=1272&w=1058",
+      "kind": "processed",
+      "caption": "뉴허라이즌스가 카론의 밤 쪽을 봤어요. 오른쪽 가느다란 부분은 햇빛, 가운데 어렴풋한 부분은 명왕성에 반사된 빛을 받아요.",
+      "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute",
+      "sourceUrl": "https://science.nasa.gov/photojournal/charon-in-plutoshine/",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia11/pia11708/PIA11708.jpg?fit=clip&h=1272&w=1058",
+      "license": "JPL image use policy",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관에서 제공한 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "카론이 별 사이에서 어슴푸레 보이고 오른쪽 가장자리만 초승달처럼 밝다."
     }
   ],
   "bennu": [
@@ -781,6 +911,19 @@
       "changes": "NASA가 제공한 긴 변 최대 1024px 웹용 JPEG 사용. 원본 비율 유지.",
       "checkedAt": "2026-11-28",
       "alt": "높은 곳에서 내려다본 베누의 둥근 충돌구 속 바위밭"
+    },
+    {
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia23/pia23554/PIA23554.jpg?fit=clip&h=398&w=535",
+      "kind": "processed",
+      "caption": "오시리스 렉스가 찍은 사진 두 장을 합쳤어요. 베누 표면에서 작은 알갱이들이 튀어나가는 모습이에요.",
+      "credit": "NASA/Goddard/University of Arizona/Lockheed Martin",
+      "sourceUrl": "https://science.nasa.gov/photojournal/asteroid-bennu-particles/",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia23/pia23554/PIA23554.jpg?fit=clip&h=398&w=535",
+      "license": "JPL image use policy",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관에서 제공한 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "베누의 밝은 부분 주위에 작은 알갱이가 흩어져 나가고 있다."
     }
   ],
   "arrokoth": [
@@ -808,6 +951,19 @@
       "alt": "붉은 갈색의 납작한 두 덩어리가 좁고 밝은 부분에서 이어진 아로코트 AI 상상도",
       "generator": "OpenAI ImageGen",
       "generationPrompt": "Create a single wide 3:2 scientific artist's impression for a children's astronomy atlas of Kuiper Belt object Arrokoth, informed by NASA New Horizons imaging: two joined reddish-brown flattened lobes, the larger noticeably wider and more flattened, the smaller a rounded flattened lobe, joined at one narrow lighter neck. Oblique viewing angle makes the flattening recognizable. Muted red-brown with subdued, softly lit, broadly smooth terrain and subtle tonal variation, no invented prominent canyons, no sharp jagged peaks, no octopus-like features. Isolated against a near-black background with comfortable margins. No labels, text, spacecraft, ring, atmosphere or moons. A restrained artist's reconstruction, not a photograph."
+    },
+    {
+      "file": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/u/UT_Stereo_BlueRed_030619-1.png",
+      "kind": "processed",
+      "caption": "뉴허라이즌스가 조금 다른 방향에서 찍은 사진을 빨강과 파랑으로 합쳤어요. 색이 겹쳐진 가장자리에서 두 덩어리 모양을 살펴봐요.",
+      "credit": "NASA/Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute/National Optical Astronomy Observatory",
+      "sourceUrl": "https://science.nasa.gov/resource/arrokoth-2014-mu69-in-stereo/",
+      "originalUrl": "https://assets.science.nasa.gov/content/dam/science/psd/solar/2023/09/u/UT_Stereo_BlueRed_030619-1.png",
+      "license": "NASA media usage guidelines",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "changes": "기관에서 제공한 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "아로코트의 두 덩어리 모습에 빨강과 파랑으로 두 관측이 겹쳐 있다."
     }
   ],
   "halley": [
@@ -1013,6 +1169,19 @@
       "changes": "기관이 공개한 화면용 JPEG 사용. 앱에서 별도 편집하지 않음.",
       "checkedAt": "2026-12-01",
       "alt": "밝은 갈색왜성의 왼쪽 아래에 아주 희미한 동반체가 보이는 관측 이미지"
+    },
+    {
+      "file": "https://cdn.eso.org/images/screen/eso0515c.jpg",
+      "kind": "illustration",
+      "caption": "어린 갈색왜성과 그 주위를 도는 행성을 그린 상상도예요. 먼지 원반에 둘러싸인 쪽은 갈색왜성이에요.",
+      "credit": "ESO",
+      "sourceUrl": "https://www.eso.org/public/images/eso0515c/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso0515c.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "기관 제공 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "먼지 원반이 있는 갈색왜성과 이웃 행성의 상상도다."
     }
   ],
   "proxima-centauri": [
@@ -1069,6 +1238,32 @@
       "changes": "기관 제공 JPEG 사용",
       "checkedAt": "2026-11-16",
       "alt": "트라피스트-1을 중심으로 일곱 행성의 궤도를 포개 그린 그림"
+    },
+    {
+      "file": "https://cdn.eso.org/images/screen/eso1706e.jpg",
+      "kind": "diagram",
+      "caption": "여러 행성이 트라피스트-1 앞을 지나는 동안 별빛이 잠깐씩 약해졌어요. 밝기가 내려간 곳의 아래쪽에 어떤 행성이 지나갔는지 표시했어요.",
+      "credit": "ESO/M. Gillon et al.",
+      "sourceUrl": "https://www.eso.org/public/images/eso1706e/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso1706e.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "기관 제공 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "약 20일 동안의 별빛 기록에서 밝기가 잠시 줄어드는 때와 그때의 행성을 보여 준다."
+    },
+    {
+      "file": "https://cdn.eso.org/images/screen/eso1615d.jpg",
+      "kind": "diagram",
+      "caption": "물병자리의 별자리 지도예요. 붉은 원이 작고 어두운 별 트라피스트-1이 있는 방향을 알려 줘요.",
+      "credit": "ESO/IAU and Sky & Telescope",
+      "sourceUrl": "https://www.eso.org/public/images/eso1615d/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso1615d.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "기관 제공 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "물병자리 별자리 지도에서 트라피스트-1이 붉은 원으로 표시되어 있다."
     }
   ],
   "betelgeuse": [
@@ -1110,6 +1305,19 @@
       "changes": "공식 공개 영상의 색 표현과 구성을 유지하며 별도 편집하지 않음.",
       "checkedAt": "2026-12-01",
       "alt": "붉은 별의 원반 주위로 희미한 물질이 퍼진 관측"
+    },
+    {
+      "file": "https://cdn.eso.org/images/screen/eso0927e.jpg",
+      "kind": "processed",
+      "caption": "지상에서 찍은 하늘 사진들을 합쳤어요. 넓게 바라보면 베텔게우스 주변에 다른 별들도 잔뜩 보여요.",
+      "credit": "ESO/Digitized Sky Survey 2. Acknowledgment: Davide De Martin.",
+      "sourceUrl": "https://www.eso.org/public/images/eso0927e/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso0927e.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "기관 제공 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "베텔게우스 주변의 별들이 담긴 넓은 하늘의 가시광선 합성 사진이다."
     }
   ],
   "2m1207": [
@@ -1151,6 +1359,19 @@
       "changes": "기관이 공개한 화면용 JPEG 사용. 앱에서 별도 편집하지 않음.",
       "checkedAt": "2026-12-01",
       "alt": "밝은 갈색왜성의 왼쪽 아래에 아주 희미한 동반체가 보이는 관측 이미지"
+    },
+    {
+      "file": "https://cdn.eso.org/images/screen/eso0515b.jpg",
+      "kind": "diagram",
+      "caption": "갈색왜성과 동반 행성을 세 번 관측해 두 천체가 하늘에서 함께 움직이는지 비교했어요. 관측점이 붉은 선 가까이에 모여 있어요.",
+      "credit": "ESO",
+      "sourceUrl": "https://www.eso.org/public/images/eso0515b/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso0515b.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "기관 제공 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "2004년과 2005년의 두 천체 위치 관계를 비교한 그래프다."
     }
   ],
   "sirius-b": [
@@ -1248,6 +1469,32 @@
       "changes": "NASA가 제공한 긴 변 최대 1024px 웹용 JPEG 사용. 원본 비율 유지.",
       "checkedAt": "2026-11-28",
       "alt": "검은 그림자 위아래로 휘어 보이는 주황빛 가스 원반의 시뮬레이션"
+    },
+    {
+      "file": "https://cdn.eso.org/images/screen/eso2612c.jpg",
+      "kind": "processed",
+      "caption": "여러 시기에 망원경으로 찍은 별들을 비교했어요. 선은 별 S301이 블랙홀 둘레를 도는 길이에요.",
+      "credit": "ESO/GRAVITY collaboration",
+      "sourceUrl": "https://www.eso.org/public/images/eso2612c/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso2612c.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "공식 배포 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "여러 시기의 관측 사진에 별의 움직임을 나타낸 화살표와 타원 궤도가 그려져 있다."
+    },
+    {
+      "file": "https://cdn.eso.org/images/screen/eso1151a.jpg",
+      "kind": "illustration",
+      "caption": "블랙홀 가까이 지나가는 가스 구름이 어떻게 늘어날 수 있는지 계산해 그렸어요.",
+      "credit": "ESO/MPE/Marc Schartmann",
+      "sourceUrl": "https://www.eso.org/public/images/eso1151a/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso1151a.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "공식 배포 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "붉은 가스 구름과 주변 별들의 푸른 궤적을 그린 모의실험 그림이다."
     }
   ],
   "m87-star": [
@@ -1330,6 +1577,32 @@
       "changes": "기관 공식 웹용 파일 사용",
       "checkedAt": "2026-11-15",
       "alt": "어두운 배경에 꼬리가 달린 작은 원반 세 개"
+    },
+    {
+      "file": "https://cdn.eso.org/images/screen/eso1625a.jpg",
+      "kind": "processed",
+      "caption": "칠레의 대형망원경이 적외선으로 찍었어요. 먼지에 가려 어둡게 보이던 작은 별빛까지 드러나요.",
+      "credit": "ESO/H. Drass et al.",
+      "sourceUrl": "https://www.eso.org/public/images/eso1625a/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso1625a.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "공식 배포 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "밝은 성운 구름 사이에 작은 별빛이 촘촘하다."
+    },
+    {
+      "file": "https://cdn.eso.org/images/screen/eso1103a.jpg",
+      "kind": "processed",
+      "caption": "칠레 라 시야에서 다섯 가지 빛으로 오리온성운을 찍었어요. 수소 기체가 빛나는 곳은 붉게 나타냈어요.",
+      "credit": "ESO/Igor Chekalin",
+      "sourceUrl": "https://www.eso.org/public/images/eso1103a/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso1103a.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "공식 배포 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "아주 밝은 별들 주변으로 분홍빛과 보랏빛의 가스 구름이 펼쳐진다."
     }
   ],
   "crab-nebula": [
@@ -1414,6 +1687,19 @@
       "changes": "기관 공식 웹용 파일 사용",
       "checkedAt": "2026-11-16",
       "alt": "플레이아데스의 밝은 별들 위에 허블 망원경의 좁은 관측 범위를 겹쳐 표시한 그림"
+    },
+    {
+      "file": "https://www.spitzer.caltech.edu/system/avm_images/binaries/1766/larger/ssc2007-07b.jpg?1603784338=",
+      "kind": "processed",
+      "caption": "스피처가 적외선으로 찍은 플레이아데스예요. 별 무리 사이 먼지가 가는 실처럼 얽혀 있어요.",
+      "credit": "NASA/JPL-Caltech/J. Stauffer (SSC-Caltech)",
+      "sourceUrl": "https://www.spitzer.caltech.edu/image/ssc2007-07b-pink-pleiades",
+      "originalUrl": "https://www.spitzer.caltech.edu/system/avm_images/binaries/1766/larger/ssc2007-07b.jpg?1603784338=",
+      "license": "Spitzer image use policy",
+      "licenseUrl": "https://www.spitzer.caltech.edu/page/image-use-policy",
+      "changes": "공식 배포 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "여러 밝은 별과 사이사이에 퍼진 붉고 노란 먼지 띠가 보인다."
     }
   ],
   "milky-way": [
@@ -1470,6 +1756,32 @@
       "changes": "기관 공식 웹용 파일 사용",
       "checkedAt": "2026-11-15",
       "alt": "가운데 안드로메다은하 주위에 표시된 작은 은하들과 오른쪽의 확대 사진 네 장"
+    },
+    {
+      "file": "https://chandra.harvard.edu/photo/2007/m31/m31_xray.jpg",
+      "kind": "processed",
+      "caption": "찬드라가 엑스선으로 찍은 안드로메다은하의 중심부예요. 빛나는 작은 점들을 살펴봐요.",
+      "credit": "NASA/CXC/MPE/W.Pietsch et al",
+      "sourceUrl": "https://chandra.harvard.edu/photo/2007/m31/",
+      "originalUrl": "https://chandra.harvard.edu/photo/2007/m31/m31_xray.jpg",
+      "license": "Chandra public permissions",
+      "licenseUrl": "https://chandra.harvard.edu/photo/image_use.html",
+      "changes": "공식 배포 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "검은 하늘에 안드로메다은하 중심 근처의 엑스선 점들이 모여 있다."
+    },
+    {
+      "file": "https://www.spitzer.caltech.edu/system/avm_images/binaries/30/larger/M31_IRAC-MIPS.jpg?1715280207=",
+      "kind": "processed",
+      "caption": "스피처가 적외선으로 찍은 안드로메다은하예요. 가운데를 감싼 먼지 띠가 잘 보여요.",
+      "credit": "NASA/JPL-Caltech",
+      "sourceUrl": "https://www.spitzer.caltech.edu/image/ssc2024-02a-the-infrared-face-of-the-andromeda-galaxy",
+      "originalUrl": "https://www.spitzer.caltech.edu/system/avm_images/binaries/30/larger/M31_IRAC-MIPS.jpg?1715280207=",
+      "license": "Spitzer image use policy",
+      "licenseUrl": "https://www.spitzer.caltech.edu/page/image-use-policy",
+      "changes": "공식 배포 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "길쭉한 은하의 밝은 중심 주위에 여러 겹의 먼지 띠가 있다."
     }
   ],
   "hubble": [
@@ -1850,6 +2162,19 @@
       "changes": "기관 공개 파일 사용 · 앱에서 추가 편집 없음",
       "checkedAt": "2026-11-16",
       "alt": "동그란 자국들 사이로 뻗은 밝고 어두운 골"
+    },
+    {
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia02/pia02281/PIA02281.jpg?fit=clip&h=797&w=1536",
+      "kind": "processed",
+      "caption": "보이저 2호가 서로 다른 거리에서 찍은 가니메데예요. 둥근 충돌 자국 사이로 난 긴 줄을 찾아봐요.",
+      "credit": "NASA/JPL",
+      "sourceUrl": "https://science.nasa.gov/photojournal/ganymede-surface/",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia02/pia02281/PIA02281.jpg?fit=clip&h=797&w=1536",
+      "license": "JPL image use policy",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관에서 제공한 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "가니메데의 두 표면 사진에 충돌구와 평행하게 뻗은 골이 보인다."
     }
   ],
   "callisto": [
@@ -1878,6 +2203,19 @@
       "changes": "기관 공개 파일 사용 · 앱에서 추가 편집 없음",
       "checkedAt": "2026-11-16",
       "alt": "크고 작은 둥근 자국들이 보이는 칼리스토의 회색 표면"
+    },
+    {
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia01/pia01100/PIA01100.jpg?crop=faces%2Cfocalpoint&fit=clip&h=800&w=317",
+      "kind": "processed",
+      "caption": "갈릴레오가 적외선으로 본 칼리스토예요. 색은 표면의 차이가 잘 보이도록 입혔어요.",
+      "credit": "NASA/JPL/University of Arizona",
+      "sourceUrl": "https://science.nasa.gov/photojournal/the-asgard-hemisphere-of-callisto/",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia01/pia01100/PIA01100.jpg?crop=faces%2Cfocalpoint&fit=clip&h=800&w=317",
+      "license": "JPL image use policy",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관에서 제공한 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "칼리스토의 아스가르드 쪽에 원형 충돌구들이 색을 입힌 모습으로 보인다."
     }
   ],
   "mimas": [
@@ -1906,6 +2244,19 @@
       "changes": "기관 공개 파일 사용 · 앱에서 추가 편집 없음",
       "checkedAt": "2026-11-16",
       "alt": "가느다랗게 빛나는 미마스 가장자리에 길게 드리운 그림자"
+    },
+    {
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia09/pia09880/PIA09880.jpg?fit=clip&h=262&w=262",
+      "kind": "photo",
+      "caption": "카시니가 미마스의 북쪽을 내려다봤어요. 왼쪽 아래의 커다란 움푹한 자국이 허셜 충돌구예요.",
+      "credit": "NASA/JPL/Space Science Institute",
+      "sourceUrl": "https://science.nasa.gov/photojournal/high-above-mimas/",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia09/pia09880/PIA09880.jpg?fit=clip&h=262&w=262",
+      "license": "JPL image use policy",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관에서 제공한 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "충돌구가 가득한 미마스를 위에서 본 사진으로 왼쪽 아래 허셜 충돌구가 보인다."
     }
   ],
   "triton": [
@@ -2180,6 +2531,19 @@
       "changes": "기관 공식 웹용 파일 사용",
       "checkedAt": "2026-11-16",
       "alt": "푸른 나선팔이 돌고 있는 소용돌이은하와 한쪽에 나란히 보이는 작은 동반 은하"
+    },
+    {
+      "file": "https://chandra.harvard.edu/photo/2007/m51/m51_xray.jpg",
+      "kind": "processed",
+      "caption": "찬드라가 엑스선으로 본 소용돌이은하예요. 두 은하의 중심과 주변의 작은 빛들이 보여요.",
+      "credit": "NASA/CXC/Wesleyan Univ./R.Kilgard",
+      "sourceUrl": "https://chandra.harvard.edu/photo/2007/m51/",
+      "originalUrl": "https://chandra.harvard.edu/photo/2007/m51/m51_xray.jpg",
+      "license": "Chandra public permissions",
+      "licenseUrl": "https://chandra.harvard.edu/photo/image_use.html",
+      "changes": "공식 배포 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "어두운 배경에 두 은하의 밝은 중심과 여러 개의 작은 엑스선 점이 있다."
     }
   ],
   "sombrero-galaxy": [
@@ -2208,6 +2572,19 @@
       "changes": "기관 공식 웹용 파일 사용",
       "checkedAt": "2026-11-16",
       "alt": "밝은 중심을 가로지르는 솜브레로은하의 먼지 띠와 그 안의 울퉁불퉁한 부분"
+    },
+    {
+      "file": "https://www.spitzer.caltech.edu/system/avm_images/binaries/5135/larger/ssc2012-06a.jpg?1603796042=",
+      "kind": "processed",
+      "caption": "스피처가 적외선으로 본 솜브레로은하예요. 먼지와 별이 모인 바깥 고리를 붉게 나타냈어요.",
+      "credit": "NASA/JPL-Caltech",
+      "sourceUrl": "https://www.spitzer.caltech.edu/image/ssc2012-06a-the-sombrero-galaxys-split-personality",
+      "originalUrl": "https://www.spitzer.caltech.edu/system/avm_images/binaries/5135/larger/ssc2012-06a.jpg?1603796042=",
+      "license": "Spitzer image use policy",
+      "licenseUrl": "https://www.spitzer.caltech.edu/page/image-use-policy",
+      "changes": "공식 배포 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "큰 은하의 밝은 가운데를 붉고 납작한 타원형 띠가 둘러싼다."
     }
   ],
   "large-magellanic-cloud": [
@@ -2236,6 +2613,19 @@
       "changes": "기관 공식 웹용 파일 사용",
       "checkedAt": "2026-11-16",
       "alt": "대마젤란은하가 밝게 펼쳐진 부분과 그 둘레의 촘촘한 별을 담은 적외선 사진"
+    },
+    {
+      "file": "https://cdn.eso.org/images/screen/magellan-ch17-bardon-cc.jpg",
+      "kind": "photo",
+      "caption": "칠레 라 시야에서 카메라로 찍은 대마젤란은하예요. 별과 가스가 넓게 뒤섞여 보여요.",
+      "credit": "Zdeněk Bardon/ESO",
+      "sourceUrl": "https://www.eso.org/public/images/magellan-ch17-bardon-cc/",
+      "originalUrl": "https://cdn.eso.org/images/screen/magellan-ch17-bardon-cc.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "공식 배포 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "별이 빼곡한 하늘에 넓게 퍼진 은하와 분홍빛 가스 구름이 보인다."
     }
   ],
   "eagle-nebula": [
@@ -2264,6 +2654,19 @@
       "changes": "기관 공식 웹용 파일 사용",
       "checkedAt": "2026-11-16",
       "alt": "독수리 성운 전체에 가깝게 담긴 가스 구름과 가운데 어두운 기둥, 오른쪽 위의 별 무리"
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/heic1501b.jpg",
+      "kind": "processed",
+      "caption": "허블이 적외선으로 찍은 창조의 기둥이에요. 어두운 먼지 뒤의 별빛도 보여요.",
+      "credit": "NASA, ESA/Hubble and the Hubble Heritage Team",
+      "sourceUrl": "https://esahubble.org/images/heic1501b/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/heic1501b.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "공식 배포 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "가느다란 먼지 기둥 주변과 안쪽에 별빛이 가득하다."
     }
   ],
   "ring-nebula": [
@@ -2292,6 +2695,32 @@
       "changes": "기관 공식 웹용 파일 사용",
       "checkedAt": "2026-11-16",
       "alt": "푸른 중심과 그 둘레의 밝은 고리, 붉고 울퉁불퉁한 가장자리"
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/heic1310c.jpg",
+      "kind": "diagram",
+      "caption": "고리 성운을 옆에서 본다면 어떤 모양일지 그린 설명 그림이에요. 밝은 고리 바깥에도 가스가 퍼져 있어요.",
+      "credit": "NASA, ESA, and A. Feild (STScI)",
+      "sourceUrl": "https://esahubble.org/images/heic1310c/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/heic1310c.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "공식 배포 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "옆에서 본 성운의 고리와 양쪽으로 퍼지는 가스를 나타낸 도식이다."
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/heic1310d.jpg",
+      "kind": "processed",
+      "caption": "땅에서 넓게 찍은 하늘이에요. 별들 사이에 작은 고리 모양의 성운이 보여요.",
+      "credit": "NASA, ESA, Digitized Sky Survey 2",
+      "sourceUrl": "https://esahubble.org/images/heic1310d/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/heic1310d.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "공식 배포 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "별이 가득한 넓은 하늘에 작은 고리 성운이 있다."
     }
   ],
   "omega-centauri": [
@@ -2361,6 +2790,19 @@
       "changes": "기관 공식 웹용 파일 사용",
       "checkedAt": "2026-11-16",
       "alt": "찬드라 엑스선 사진 속 희미한 시리우스 A와 밝은 시리우스 B"
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/heic0516e.jpg",
+      "kind": "processed",
+      "caption": "지상 망원경으로 찍은 시리우스 주변이에요. 넓은 하늘 사진에서 시리우스가 아주 밝게 보여요.",
+      "credit": "ESA/Hubble and Digitized Sky Survey 2. Acknowledgements: Davide De Martin (ESA/Hubble)",
+      "sourceUrl": "https://esahubble.org/images/heic0516e/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/heic0516e.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "기관 제공 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "별들이 흩어진 하늘 한가운데 시리우스의 밝은 빛이 크게 퍼진다."
     }
   ],
   "polaris": [
@@ -2389,6 +2831,19 @@
       "changes": "기관 공식 웹용 파일 사용",
       "checkedAt": "2026-11-16",
       "alt": "북극성 가까운 한 점을 둘러싸며 둥글게 휘어진 별빛 자국"
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/opo0602e.jpg",
+      "kind": "illustration",
+      "caption": "북극성과 두 동반별을 그린 상상도예요. 밝은 북극성 바로 위와 그림 위쪽에 작은 동반별이 하나씩 있어요.",
+      "credit": "NASA, ESA, G. Bacon (STScI)",
+      "sourceUrl": "https://esahubble.org/images/opo0602e/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/opo0602e.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "기관 제공 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "밝은 북극성 위에 가까운 북극성 Ab가, 화면 위쪽에는 더 먼 북극성 B가 있다."
     }
   ],
   "tarantula-nebula": [
@@ -2417,6 +2872,32 @@
       "changes": "기관 공식 웹용 파일 사용",
       "checkedAt": "2026-11-16",
       "alt": "별이 가득한 하늘과 그 가운데 밝고 구불구불한 타란툴라 성운"
+    },
+    {
+      "file": "https://cdn.eso.org/images/screen/tarantula.jpg",
+      "kind": "processed",
+      "caption": "칠레 라 시야에서 여러 색의 빛으로 찍었어요. 밝은 별 무리 주변에 거미 다리처럼 가스가 뻗어요.",
+      "credit": "ESO/IDA/Danish 1.5 m/R. Gendler, C. C. Thöne, C. Féron, and J.-E. Ovaldsen",
+      "sourceUrl": "https://www.eso.org/public/images/tarantula/",
+      "originalUrl": "https://cdn.eso.org/images/screen/tarantula.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "공식 배포 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "밝은 별 무리와 주위로 가늘게 뻗은 가스가 보인다."
+    },
+    {
+      "file": "https://cdn.eso.org/images/screen/eso0005a.jpg",
+      "kind": "processed",
+      "caption": "2000년 초 대형망원경으로 찍은 사진이에요. 세 가지 색의 관측을 합쳐 별과 가스가 함께 보여요.",
+      "credit": "ESO",
+      "sourceUrl": "https://www.eso.org/public/images/eso0005a/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso0005a.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "공식 배포 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "별이 많은 배경에 붉고 푸르게 빛나는 가스가 퍼져 있다."
     }
   ],
   "artemis": [
@@ -2445,6 +2926,19 @@
       "changes": "NASA 공식 웹용 사진 사용. 별도 편집 없음.",
       "checkedAt": "2026-11-16",
       "alt": "지구로 돌아온 오리온 우주선과 태평양"
+    },
+    {
+      "file": "https://www.nasa.gov/wp-content/uploads/2023/07/nhq202211160203.jpg?w=985",
+      "kind": "photo",
+      "caption": "2022년 11월 16일, 아르테미스 1호의 로켓이 오리온 우주선을 싣고 밤하늘로 올라가요.",
+      "credit": "NASA/Bill Ingalls",
+      "sourceUrl": "https://www.nasa.gov/general/artemis-i-media-resources/",
+      "originalUrl": "https://www.nasa.gov/wp-content/uploads/2023/07/nhq202211160203.jpg?w=985",
+      "license": "NASA 미디어 이용 지침 적용",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "changes": "기관이 제공한 파일 사용. 별도 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "밤하늘 아래 발사대를 떠난 로켓이 길고 밝은 불꽃을 내뿜는다."
     }
   ],
   "voyager-program": [
@@ -2555,6 +3049,19 @@
       "changes": "X선과 가시광선 관측을 합친 기관 공식 이미지 사용.",
       "checkedAt": "2026-11-16",
       "alt": "빛나는 중심 주변에 겹겹이 둘러싸인 고양이 눈 성운"
+    },
+    {
+      "file": "https://chandra.harvard.edu/photo/2017/crab/crab_xray.jpg",
+      "kind": "processed",
+      "caption": "찬드라가 X선으로 본 게 성운이에요. 별이 폭발하고 남은 곳의 가운데가 X선으로 밝게 빛나요.",
+      "credit": "NASA/CXC/SAO",
+      "sourceUrl": "https://chandra.harvard.edu/photo/2017/crab/",
+      "originalUrl": "https://chandra.harvard.edu/photo/2017/crab/crab_xray.jpg",
+      "license": "찬드라 X선 센터 이미지 이용 조건",
+      "licenseUrl": "https://chandra.harvard.edu/photo/image_use.html",
+      "changes": "기관 제공 X선 단독 JPEG 사용. 별도 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "검은 배경 속 밝은 중심 둘레에 고리 모양 무늬와 구름이 보인다."
     }
   ],
   "voyager-1": [
@@ -2691,6 +3198,32 @@
       "changes": "기관 공식 파일 사용. 별도 편집 없음.",
       "checkedAt": "2026-11-16",
       "alt": "납작한 화성 바위 가운데에 뚫린 작고 둥근 구멍"
+    },
+    {
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia24/pia24542/PIA24542.jpg?fit=clip&h=941&w=1280",
+      "kind": "processed",
+      "caption": "퍼서비어런스가 로봇 팔 카메라로 찍어 이어 붙인 2021년 셀카예요. 바닥에 작은 헬리콥터 인저뉴어티가 있어요.",
+      "credit": "NASA/JPL-Caltech/MSSS",
+      "sourceUrl": "https://science.nasa.gov/photojournal/perseverances-selfie-with-ingenuity/",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia24/pia24542/PIA24542.jpg?fit=clip&h=941&w=1280",
+      "license": "NASA/JPL 이미지 이용 지침 적용",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관이 제공한 파일 사용. 별도 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "화성의 붉은 흙 위에 바퀴가 달린 탐사차와 작은 헬리콥터가 보인다."
+    },
+    {
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26752/PIA26752.png?fit=clip&h=1086&w=1280",
+      "kind": "processed",
+      "caption": "2026년 퍼서비어런스가 화성 바위에 하얗고 둥근 자국을 낸 뒤, 로봇 팔 카메라로 찍은 여러 컷을 이어 붙였어요.",
+      "credit": "NASA/JPL-Caltech/MSSS",
+      "sourceUrl": "https://science.nasa.gov/photojournal/nasas-perseverance-rover-snaps-westernmost-selfie/",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia26752/PIA26752.png?fit=clip&h=1086&w=1280",
+      "license": "NASA/JPL 이미지 이용 지침 적용",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관이 제공한 파일 사용. 별도 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "탐사차가 바위의 둥근 하얀 자국을 내려다보고 뒤로 붉은 평원이 펼쳐진다."
     }
   ],
   "cygnus-x-1": [
@@ -2857,6 +3390,32 @@
       "changes": "ESO에서 제공한 다중 필터 합성의 화면용 JPEG 사용",
       "checkedAt": "2026-11-16",
       "alt": "붉게 빛나는 가스 앞에서 말의 머리처럼 튀어나온 검은 먼지 구름"
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/heic1307a.jpg",
+      "kind": "processed",
+      "caption": "오리온자리 방향의 말머리 성운이에요. 허블이 적외선으로 본 먼지 구름은 말의 머리를 닮았어요.",
+      "credit": "NASA, ESA, and the Hubble Heritage Team (AURA/STScI)",
+      "sourceUrl": "https://esahubble.org/images/heic1307a/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/heic1307a.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "기관 제공 화면용 JPEG 사용. 별도 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "밝은 먼지 구름 위로 말 머리처럼 솟은 어두운 부분이 보인다."
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/heic0601a.jpg",
+      "kind": "processed",
+      "caption": "오리온자리 방향의 오리온 성운이에요. 허블과 지상 망원경의 사진을 이어 붙이면 가스 속에서 태어나는 별들이 보여요.",
+      "credit": "NASA, ESA, M. Robberto (Space Telescope Science Institute/ESA) and the Hubble Space Telescope Orion Treasury Project Team",
+      "sourceUrl": "https://esahubble.org/images/heic0601a/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/heic0601a.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "기관 제공 화면용 JPEG 사용. 별도 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "수많은 작은 별 사이로 밝고 어두운 가스 구름이 넓게 펼쳐진다."
     }
   ],
   "ursa-major": [
@@ -2885,6 +3444,32 @@
       "changes": "ESA/허블에서 제공한 관측 합성의 화면용 JPEG 사용",
       "checkedAt": "2026-11-16",
       "alt": "밝은 중심과 주위를 나선형으로 둘러싼 팔이 보이는 M81 은하"
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/opo0907h.jpg",
+      "kind": "processed",
+      "caption": "큰곰자리 방향에 있는 바람개비 은하 M101의 허블 사진이에요. 중심에서 감겨 나오는 팔을 찾아봐요.",
+      "credit": "NASA, ESA, CXC, SSC, and STScI",
+      "sourceUrl": "https://esahubble.org/images/opo0907h/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/opo0907h.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "기관 제공 화면용 JPEG 사용. 별도 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "은하의 밝은 중심을 둘러싼 나선팔에 밝은 별 무리가 이어진다."
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/heic0710k.jpg",
+      "kind": "processed",
+      "caption": "큰곰자리 방향에 나란히 보이는 두 은하 M81과 M82를 지상 망원경으로 넓게 찍었어요.",
+      "credit": "ESA/Hubble and Digitized Sky Survey 2. Acknowledgements: Davide De Martin (ESA/Hubble)",
+      "sourceUrl": "https://esahubble.org/images/heic0710k/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/heic0710k.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "기관 제공 화면용 JPEG 사용. 별도 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "여러 별 사이에 둥글게 퍼진 은하와 가늘고 긴 은하가 보인다."
     }
   ],
   "cassiopeia": [
@@ -2913,6 +3498,32 @@
       "changes": "기관이 적외선 관측을 색으로 표현한 화면용 JPEG 사용",
       "checkedAt": "2026-11-16",
       "alt": "별 폭발 뒤 남은 가스가 원을 따라 실타래처럼 엉킨 카시오페이아 A"
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/heic1608a.jpg",
+      "kind": "processed",
+      "caption": "카시오페이아자리 방향의 거품 성운이에요. 중심 근처의 별에서 나온 바람이 가스를 밀어 둥근 모양을 만들어요.",
+      "credit": "NASA, ESA, Hubble Heritage Team",
+      "sourceUrl": "https://esahubble.org/images/heic1608a/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/heic1608a.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "기관 제공 화면용 JPEG 사용. 별도 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "가스 구름 사이에서 동그란 거품처럼 빛나는 가장자리가 보인다."
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/heic1608b.jpg",
+      "kind": "processed",
+      "caption": "거품 성운 주위를 지상 망원경으로 넓게 찍었어요. 별이 가득한 배경 속 작은 고리를 찾아볼까요?",
+      "credit": "NASA, ESA, Digitized Sky Survey 2. Acknowledgement: Davide De Martin",
+      "sourceUrl": "https://esahubble.org/images/heic1608b/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/heic1608b.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "기관 제공 화면용 JPEG 사용. 별도 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "넓은 별밭과 가스 구름 사이에 작은 둥근 성운이 보인다."
     }
   ],
   "scorpius": [
@@ -2941,6 +3552,32 @@
       "changes": "ESO가 관측을 재구성한 화면용 JPEG 사용",
       "checkedAt": "2026-11-16",
       "alt": "밝기가 고르지 않은 둥근 원반으로 재구성한 안타레스 표면"
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/opo0319c.jpg",
+      "kind": "processed",
+      "caption": "전갈자리 방향에 보이는 별 무리 M4예요. 별이 모인 가운데와 바깥쪽을 비교해 봐요.",
+      "credit": "NOAO/AURA/NSF",
+      "sourceUrl": "https://esahubble.org/images/opo0319c/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/opo0319c.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "기관 제공 화면용 JPEG 사용. 별도 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "촘촘한 별 무리가 사진 가운데 밝게 모여 있고 바깥에는 별이 드문드문 보인다."
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/heic0910h.jpg",
+      "kind": "processed",
+      "caption": "전갈자리 방향의 나비 성운이에요. 별이 내보낸 가스가 양쪽으로 뻗어 날개처럼 보여요.",
+      "credit": "NASA, ESA and the Hubble SM4 ERO Team",
+      "sourceUrl": "https://esahubble.org/images/heic0910h/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/heic0910h.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "기관 제공 화면용 JPEG 사용. 별도 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "가운데의 어두운 띠 양쪽으로 밝은 가스가 나비 날개처럼 퍼진다."
     }
   ],
   "cygnus": [
@@ -2982,6 +3619,19 @@
       "changes": "기관 공개 파일 사용. 앱에서 추가 편집 없음.",
       "checkedAt": "2026-12-01",
       "alt": "백조자리 방향을 포함해 넓게 펼쳐진 은하수와 어두운 먼지 띠"
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/heic1520b.jpg",
+      "kind": "processed",
+      "caption": "백조자리 방향의 베일 성운을 지상 망원경으로 넓게 본 사진이에요. 별이 폭발한 뒤 남긴 가스가 가느다란 실처럼 휘어 보여요.",
+      "credit": "NASA, ESA, Digitized Sky Survey 2. Acknowledgement: Davide De Martin",
+      "sourceUrl": "https://esahubble.org/images/heic1520b/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/heic1520b.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "기관 제공 화면용 JPEG 사용. 별도 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "별이 가득한 배경에 가느다란 가스 띠가 크게 휘어 있다."
     }
   ],
   "andromeda-constellation": [
@@ -3010,6 +3660,32 @@
       "changes": "ESA/허블의 여러 필터 관측을 합친 화면용 JPEG 사용",
       "checkedAt": "2026-11-16",
       "alt": "중심의 별을 둥근 가스 껍질이 둘러싼 푸른 눈덩이 성운"
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/heic1502a.jpg",
+      "kind": "processed",
+      "caption": "안드로메다자리 방향의 안드로메다 은하 일부예요. 허블이 찍은 은하 원반 안에 작은 별이 빼곡해요.",
+      "credit": "NASA, ESA, J. Dalcanton (University of Washington, USA), B. F. Williams (University of Washington, USA), L. C. Johnson (University of Washington, USA), the PHAT team, and R. Gendler.",
+      "sourceUrl": "https://esahubble.org/images/heic1502a/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/heic1502a.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "기관 제공 화면용 JPEG 사용. 별도 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "은하의 밝은 중심 쪽에서 바깥으로 펼쳐진 원반에 점처럼 작은 별이 가득하다."
+    },
+    {
+      "file": "https://www.spitzer.caltech.edu/system/avm_images/binaries/30/larger/M31_IRAC-MIPS.jpg?1715280207=",
+      "kind": "processed",
+      "caption": "안드로메다자리 방향의 안드로메다 은하를 스피처가 적외선으로 본 모습이에요. 색으로 드러난 먼지 띠를 찾아봐요.",
+      "credit": "NASA/JPL-Caltech",
+      "sourceUrl": "https://www.spitzer.caltech.edu/image/ssc2024-02a-the-infrared-face-of-the-andromeda-galaxy",
+      "originalUrl": "https://www.spitzer.caltech.edu/system/avm_images/binaries/30/larger/M31_IRAC-MIPS.jpg?1715280207=",
+      "license": "NASA/JPL 이미지 이용 지침 적용",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관 제공 1024px JPEG 사용. 별도 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "가운데가 밝고 길쭉한 은하 원반에 붉은 먼지 띠가 휘어 있다."
     }
   ],
   "tethys": [
@@ -3038,6 +3714,19 @@
       "changes": "기관이 테티스를 두 배 밝게 처리한 관측본 사용",
       "checkedAt": "2026-11-22",
       "alt": "고리 너머 둥글게 보이는 테티스와 왼쪽 아래의 밝은 토성"
+    },
+    {
+      "file": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia07/pia07589/PIA07589.jpg",
+      "kind": "photo",
+      "caption": "카시니가 테티스의 오디세우스 충돌구를 옆에서 찍었어요. 동그란 테티스의 가장자리가 움푹 팬 것처럼 보여요.",
+      "credit": "NASA/JPL/Space Science Institute",
+      "sourceUrl": "https://science.nasa.gov/photojournal/profile-of-odysseus/",
+      "originalUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia07/pia07589/PIA07589.jpg",
+      "license": "JPL image use policy",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관에서 제공한 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "테티스의 둥근 가장자리에 오디세우스 충돌구의 낮은 윤곽이 보인다."
     }
   ],
   "dione": [
@@ -3066,6 +3755,19 @@
       "changes": "기관 제공 가시광선 흑백 촬영본 사용",
       "checkedAt": "2026-11-22",
       "alt": "디오네의 밝은 표면에 길게 휘어진 틈과 둥근 자국이 모인 모습"
+    },
+    {
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia11/pia11565/PIA11565.jpg?crop=faces%2Cfocalpoint&fit=clip&h=623&w=709",
+      "kind": "photo",
+      "caption": "카시니가 디오네의 북쪽에서 본 모습이에요. 둥근 자국 사이를 가로지르는 가느다란 틈을 찾아봐요.",
+      "credit": "NASA/JPL/Space Science Institute",
+      "sourceUrl": "https://science.nasa.gov/photojournal/above-diones-fractures/",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia11/pia11565/PIA11565.jpg?crop=faces%2Cfocalpoint&fit=clip&h=623&w=709",
+      "license": "JPL image use policy",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관에서 제공한 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "디오네 북극 쪽에서 가느다란 밝은 균열이 여러 방향으로 뻗어 있다."
     }
   ],
   "rhea": [
@@ -3094,6 +3796,19 @@
       "changes": "기관 제공 초록빛·적외선·자외선 등 관측 합성 및 색 강조본 사용",
       "checkedAt": "2026-11-22",
       "alt": "작은 레아와 크게 보이는 레아의 두 관측 모자이크"
+    },
+    {
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia06/pia06564/PIA06564.jpg?fit=clip&h=526&w=544",
+      "kind": "photo",
+      "caption": "카시니가 레아를 바라봤어요. 레아가 움직이는 방향을 향한 쪽에 크고 작은 충돌 자국이 가득해요.",
+      "credit": "NASA/JPL/Space Science Institute",
+      "sourceUrl": "https://science.nasa.gov/photojournal/rhea-and-her-craters/",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia06/pia06564/PIA06564.jpg?fit=clip&h=526&w=544",
+      "license": "JPL image use policy",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관에서 제공한 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "밝은 레아 표면에 동그란 충돌 자국이 빽빽하게 찍혀 있다."
     }
   ],
   "iapetus": [
@@ -3122,6 +3837,19 @@
       "changes": "기관 제공 적외선·초록빛·자외선 합성본. 원본의 두 배 확대 처리 유지",
       "checkedAt": "2026-11-22",
       "alt": "밝은 충돌 자국 사이로 갈색과 검은 줄무늬가 이어진 표면"
+    },
+    {
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia08/pia08372/PIA08372.jpg?fit=clip&h=1020&w=1020",
+      "kind": "photo",
+      "caption": "카시니가 가까이서 본 이아페투스예요. 한가운데를 따라 높은 산들이 길게 이어져 있어요.",
+      "credit": "NASA/JPL/Space Science Institute",
+      "sourceUrl": "https://science.nasa.gov/photojournal/the-himalayas-of-iapetus/",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia08/pia08372/PIA08372.jpg?fit=clip&h=1020&w=1020",
+      "license": "JPL image use policy",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관에서 제공한 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "이아페투스의 어두운 땅 위로 적도 산맥이 길게 이어진다."
     }
   ],
   "messier-13": [
@@ -3247,6 +3975,19 @@
       "changes": "기관 제공 세 적외선 파장의 관측 색상 합성본 사용",
       "checkedAt": "2026-11-22",
       "alt": "푸른 별빛과 붉은 먼지가 나선팔을 따라 퍼진 은하"
+    },
+    {
+      "file": "https://chandra.harvard.edu/photo/2008/m81/m81_xray.jpg",
+      "kind": "processed",
+      "caption": "찬드라가 엑스선으로 찍은 M81이에요. 은하 가운데에서 강한 빛이 나와요.",
+      "credit": "NASA/CXC/Wisconsin/D.Pooley & CfA/A.Zezas",
+      "sourceUrl": "https://chandra.harvard.edu/photo/2008/m81/more.html",
+      "originalUrl": "https://chandra.harvard.edu/photo/2008/m81/m81_xray.jpg",
+      "license": "Chandra public permissions",
+      "licenseUrl": "https://chandra.harvard.edu/photo/image_use.html",
+      "changes": "공식 배포 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "어두운 배경에 은하 중심의 강한 빛과 드문드문한 작은 엑스선 점이 보인다."
     }
   ],
   "helix-nebula": [
@@ -3275,6 +4016,32 @@
       "changes": "기관 제공 파랑·초록·빨강 필터 관측 합성 화면용 JPEG",
       "checkedAt": "2026-11-22",
       "alt": "가운데가 청록빛이고 바깥쪽은 붉게 빛나는 커다란 성운 고리"
+    },
+    {
+      "file": "https://www.spitzer.caltech.edu/system/avm_images/binaries/1531/larger/ssc2006-01a.jpg?1603791185=",
+      "kind": "processed",
+      "caption": "스피처가 적외선으로 찍었어요. 고리 안쪽에 꼬리 달린 작은 가스 덩어리도 보여요.",
+      "credit": "NASA/JPL-Caltech/J. Hora (Harvard-Smithsonian CfA)",
+      "sourceUrl": "https://www.spitzer.caltech.edu/image/ssc2006-01a-the-infrared-helix",
+      "originalUrl": "https://www.spitzer.caltech.edu/system/avm_images/binaries/1531/larger/ssc2006-01a.jpg?1603791185=",
+      "license": "Spitzer image use policy",
+      "licenseUrl": "https://www.spitzer.caltech.edu/page/image-use-policy",
+      "changes": "공식 배포 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "붉고 푸른 가스 고리 사이에 꼬리처럼 가는 무늬가 빽빽하다."
+    },
+    {
+      "file": "https://chandra.harvard.edu/photo/2025/helix/helix_astro_xray.jpg",
+      "kind": "processed",
+      "caption": "찬드라가 본 성운 중심의 엑스선이에요. 고리 한가운데서 이 빛을 찾아낼 수 있어요.",
+      "credit": "NASA/CXC/SAO/Univ Mexico/S. Estrada-Dorado et al.; Image Processing: NASA/CXC/SAO/K. Arcand",
+      "sourceUrl": "https://chandra.harvard.edu/photo/2025/helix/more.html",
+      "originalUrl": "https://chandra.harvard.edu/photo/2025/helix/helix_astro_xray.jpg",
+      "license": "Chandra public permissions",
+      "licenseUrl": "https://chandra.harvard.edu/photo/image_use.html",
+      "changes": "공식 배포 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "어두운 배경에 나선 성운 한가운데서 검출한 엑스선 빛이 보인다."
     }
   ],
   "cassiopeia-a": [
@@ -3303,6 +4070,32 @@
       "changes": "기관 제공 X선·가시광선·적외선 관측 색상 합성 JPEG 사용",
       "checkedAt": "2026-11-22",
       "alt": "주황빛 실과 푸른 가스, 초록빛 구조가 뒤섞인 둥근 폭발 흔적"
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/heic0609a.jpg",
+      "kind": "processed",
+      "caption": "허블이 별 폭발 뒤에 퍼지는 가스를 여러 색의 빛으로 찍어 합쳤어요.",
+      "credit": "NASA, ESA, and the Hubble Heritage (STScI/AURA)-ESA/Hubble Collaboration. Acknowledgement: Robert A. Fesen (Dartmouth College, USA) and James Long (ESA/Hubble)",
+      "sourceUrl": "https://esahubble.org/images/heic0609a/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/heic0609a.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "공식 배포 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "별이 터진 자리에 밝은 가스가 여러 색의 실처럼 뻗는다."
+    },
+    {
+      "file": "https://cdn.esawebb.org/archives/images/screen/weic2330a.jpg",
+      "kind": "processed",
+      "caption": "웹의 가까운 적외선 관측이에요. 충돌하며 빛나는 가스 껍질에 작은 덩어리들이 보여요.",
+      "credit": "NASA, ESA, CSA, STScI, D. Milisavljevic (Purdue University), T. Temim (Princeton University), I. De Looze (University of Gent)",
+      "sourceUrl": "https://esawebb.org/images/weic2330a/",
+      "originalUrl": "https://cdn.esawebb.org/archives/images/screen/weic2330a.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "공식 배포 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "밝은 주황빛 가스 덩어리들이 둥근 껍질의 가장자리에 흩어져 있다."
     }
   ],
   "geminga": [
@@ -3359,6 +4152,19 @@
       "changes": "변경 없이 NASA Science PNG 사용",
       "checkedAt": "2026-11-22",
       "alt": "베누 표면에 빼곡히 놓인 바위들과 그 너머의 검은 우주"
+    },
+    {
+      "file": "https://science.nasa.gov/wp-content/uploads/2018/07/osiris-rex-capsule-utah.jpg?w=1536",
+      "kind": "photo",
+      "caption": "소행성 베누에서 모은 돌과 먼지를 담은 캡슐이 2023년 미국 유타의 사막에 내려앉았어요.",
+      "credit": "NASA/Keegan Barber",
+      "sourceUrl": "https://science.nasa.gov/missions/osiris-rex/osirisrex-delivers-nasas-first-asteroid-sample-to-earth/",
+      "originalUrl": "https://science.nasa.gov/wp-content/uploads/2018/07/osiris-rex-capsule-utah.jpg?w=1536",
+      "license": "NASA 미디어 이용 지침 적용",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "changes": "기관이 제공한 파일 사용. 별도 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "풀이 듬성듬성 자란 사막에 검게 그을린 둥근 캡슐이 놓여 있다."
     }
   ],
   "dawn": [
@@ -3441,6 +4247,19 @@
       "changes": "기관 제공 관측 기반 속도 지도 화면용 JPEG 사용",
       "checkedAt": "2026-11-22",
       "alt": "붉은색과 푸른색 얼룩으로 가스의 움직임을 나타낸 별 지도"
+    },
+    {
+      "file": "https://cdn.eso.org/images/screen/eso1726d.jpg",
+      "kind": "diagram",
+      "caption": "전갈자리에서 안타레스가 있는 자리를 표시한 별자리 지도예요. 별자리를 이은 선을 따라 안타레스를 찾아봐요.",
+      "credit": "ESO, IAU and Sky & Telescope",
+      "sourceUrl": "https://www.eso.org/public/images/eso1726d/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso1726d.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "기관 제공 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "전갈자리 별을 이은 선과 안타레스의 위치를 표시한 지도다."
     }
   ],
   "vega": [
@@ -3566,6 +4385,19 @@
       "changes": "기관 제공 두 위성의 태양 통과 관측 비교본 사용",
       "checkedAt": "2026-11-22",
       "alt": "태양 앞을 지나는 작은 데이모스와 태양 가장자리를 가린 포보스를 나란히 보여 준 모습"
+    },
+    {
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia08/pia08667/PIA08667.jpg?fit=clip&h=345&w=460",
+      "kind": "processed",
+      "caption": "화성 글로벌 서베이어가 찍은 데이모스예요. 스위프트와 볼테르라는 충돌 자국에 이름을 붙여 두었어요.",
+      "credit": "NASA/JPL/Malin Space Science Systems",
+      "sourceUrl": "https://science.nasa.gov/photojournal/pj-deimos/",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia08/pia08667/PIA08667.jpg?fit=clip&h=345&w=460",
+      "license": "JPL image use policy",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관에서 제공한 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "작은 데이모스 사진에서 스위프트와 볼테르 충돌구 위치를 표시했다."
     }
   ],
   "titania": [
@@ -3678,6 +4510,19 @@
       "changes": "기관 제공 현미경 관측 및 눈금 표시본 사용",
       "checkedAt": "2026-11-22",
       "alt": "눈금과 함께 보이는 아주 작은 혜성 먼지 알갱이"
+    },
+    {
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia06/pia06283/PIA06283.jpg?crop=faces%2Cfocalpoint&fit=clip&h=864&w=1536",
+      "kind": "illustration",
+      "caption": "스타더스트가 빌트 2 곁을 지날 때 봤을 법한 모습을 그린 상상도예요. 혜성 여기저기서 가스와 먼지가 솟는 모습을 보여 줘요.",
+      "credit": "NASA/JPL-Caltech",
+      "sourceUrl": "https://science.nasa.gov/photojournal/wild-2-if-you-were-there/",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia06/pia06283/PIA06283.jpg?crop=faces%2Cfocalpoint&fit=clip&h=864&w=1536",
+      "license": "JPL image use policy",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관에서 제공한 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "둥글고 울퉁불퉁한 빌트 2에서 가스와 먼지줄기가 뻗는 상상도다."
     }
   ],
   "wise-0855": [
@@ -3749,16 +4594,16 @@
       "alt": "울퉁불퉁한 큰 딘키네시 뒤에 작은 셀람이 보이는 사진"
     },
     {
-      "file": "https://upload.wikimedia.org/wikipedia/commons/0/02/Dinkinesh-family-portrait-2.png",
+      "file": "https://science.nasa.gov/wp-content/uploads/2023/11/dinkinesh-family-portrait-2.png",
       "kind": "processed",
       "caption": "루시가 다른 방향에서 보자 딘키네시의 위성이 두 덩이가 붙은 모양임을 알 수 있었어요. 서로 다른 시점의 사진이 새 사실을 알려 줘요.",
       "credit": "NASA/Goddard/SwRI/Johns Hopkins APL",
       "sourceUrl": "https://science.nasa.gov/missions/lucy/nasas-lucy-surprises-again-observes-1st-ever-contact-binary-orbiting-asteroid/",
-      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Dinkinesh-family-portrait-2.png",
+      "originalUrl": "https://science.nasa.gov/wp-content/uploads/2023/11/dinkinesh-family-portrait-2.png",
       "license": "기관 미디어 이용 지침에 따른 교육용 이용 · 지정 크레딧 표시",
       "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-      "changes": "NASA 공식 관측 이미지의 위키미디어 보존 사본 사용.",
-      "checkedAt": "2026-12-01",
+      "changes": "NASA가 제공한 L’LORRI 공식 관측 PNG 사용. 별도 편집 없음.",
+      "checkedAt": "2026-12-03",
       "alt": "왼쪽의 큰 딘키네시와 오른쪽의 두 덩어리가 붙은 셀람"
     }
   ],
@@ -3969,6 +4814,19 @@
       "changes": "기관 제공 2012년 8월 내비게이션 카메라 20회 노출 모자이크 사용",
       "checkedAt": "2026-11-22",
       "alt": "화성의 바위 땅 위에서 보이는 큐리오시티의 몸체와 바퀴"
+    },
+    {
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia24/pia24173/PIA24173.jpg?fit=clip&h=1280&w=1075",
+      "kind": "processed",
+      "caption": "큐리오시티가 화성의 ‘메리 애닝’ 지점에서 로봇 팔 카메라로 찍어 만든 셀카예요. 여기에서 바위 시료 세 개를 모았어요.",
+      "credit": "NASA/JPL-Caltech/MSSS",
+      "sourceUrl": "https://science.nasa.gov/photojournal/curiositys-selfie-at-the-mary-anning-location-on-mars/",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia24/pia24173/PIA24173.jpg?fit=clip&h=1280&w=1075",
+      "license": "NASA/JPL 이미지 이용 지침 적용",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관이 제공한 파일 사용. 별도 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "황갈색 화성 바닥 위의 큐리오시티가 바퀴와 카메라를 드러내고 있다."
     }
   ],
   "danuri": [
@@ -4025,6 +4883,19 @@
       "changes": "기관 제공 로켓 발사 촬영본 사용",
       "checkedAt": "2026-11-22",
       "alt": "밝은 불꽃과 연기를 내며 밤하늘로 올라가는 스피처 발사 로켓"
+    },
+    {
+      "file": "https://www.spitzer.caltech.edu/system/avm_images/binaries/30/larger/M31_IRAC-MIPS.jpg?1715280207=",
+      "kind": "processed",
+      "caption": "스피처가 적외선으로 살펴본 안드로메다 은하예요. 별이 모인 원반과 먼지 띠를 색으로 구분했어요.",
+      "credit": "NASA/JPL-Caltech",
+      "sourceUrl": "https://www.spitzer.caltech.edu/image/ssc2024-02a-the-infrared-face-of-the-andromeda-galaxy",
+      "originalUrl": "https://www.spitzer.caltech.edu/system/avm_images/binaries/30/larger/M31_IRAC-MIPS.jpg?1715280207=",
+      "license": "NASA/JPL 이미지 이용 지침 적용",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관 제공 1024px JPEG 사용. 별도 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "가운데가 밝고 길쭉한 은하 원반에 붉은 먼지 띠가 휘어 있다."
     }
   ],
   "rosetta": [
@@ -4575,17 +5446,17 @@
   ],
   "kepler-10-b": [
     {
-      "file": "https://upload.wikimedia.org/wikipedia/commons/c/c1/View_from_Planet_Kepler-10b.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+      "file": "https://sos.noaa.gov/ftp_mirror/astronomy/kepler/kepler10b/media/thumbnail_big.jpg",
       "kind": "illustration",
-      "caption": "케플러-10 b의 뜨거운 땅과 가까운 별을 상상한 그림이에요. 실제로 내려가서 찍은 사진은 아니에요.",
-      "credit": "NASA/Kepler Mission/Dana Berry",
-      "sourceUrl": "https://commons.wikimedia.org/wiki/File:View_from_Planet_Kepler-10b.jpg",
-      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/View_from_Planet_Kepler-10b.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
-      "license": "NASA 교육·정보 목적 미디어 이용 지침 적용. 크레딧 표시.",
-      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-      "changes": "NASA 원작을 보존한 Commons의 JPEG 사용. 별도 편집 없음.",
-      "checkedAt": "2026-11-28",
-      "alt": "뜨겁고 울퉁불퉁한 땅에서 밝은 별을 바라보는 케플러-10 b의 상상도"
+      "caption": "케플러-10 b의 별을 향한 쪽은 뜨겁게 빛나고 반대쪽은 어두울 거라고 상상했어요.",
+      "credit": "NASA Kepler Mission Education and Public Outreach",
+      "sourceUrl": "https://sos.noaa.gov/catalog/datasets/exoplanet-kepler-10b/",
+      "originalUrl": "https://sos.noaa.gov/ftp_mirror/astronomy/kepler/kepler10b/media/thumbnail_big.jpg",
+      "license": "NOAA Science On a Sphere 및 NASA 미디어 이용 지침에 따른 교육용 이용. 크레딧 표시.",
+      "licenseUrl": "https://sos.noaa.gov/copyright/",
+      "changes": "NOAA Science On a Sphere에서 제공한 상상도 JPEG 사용. 별도 편집 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "케플러-10 b의 밝은 쪽과 어두운 쪽을 비교한 상상도"
     },
     {
       "file": "https://d2pn8kiwq2w21t.cloudfront.net/original_images/jpegPIA11733.jpg",
@@ -4655,6 +5526,19 @@
       "changes": "기관 제공 상상도·설명 그림 사용. 별도 편집 없음.",
       "checkedAt": "2026-11-28",
       "alt": "밝고 뜨거운 쪽과 어두운 쪽이 함께 보이는 게자리 55 e의 용암 가능성 상상도"
+    },
+    {
+      "file": "https://cdn.esawebb.org/archives/images/screen/weic2412b.jpg",
+      "kind": "diagram",
+      "caption": "행성이 별의 뒤로 숨자 망원경에 들어오는 빛이 조금 줄었어요. 웹 망원경은 그 차이로 행성에서 나오는 열을 알아보았어요.",
+      "credit": "NASA, ESA, CSA, J. Olmsted (STScI), A. Bello-Arufe (JPL)",
+      "sourceUrl": "https://esawebb.org/images/weic2412b/",
+      "originalUrl": "https://cdn.esawebb.org/archives/images/screen/weic2412b.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "기관 제공 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "별 뒤에 행성이 숨는 그림과 그때 적외선 밝기가 낮아지는 관측 그래프다."
     }
   ],
   "hd-189733-b": [
@@ -4711,6 +5595,32 @@
       "changes": "기관 제공 상상도·설명 그림 사용. 별도 편집 없음.",
       "checkedAt": "2026-11-28",
       "alt": "상상한 가까운 천체의 땅 위에서 바라본 꼬리 달린 거대 행성"
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/opo0033d.jpg",
+      "kind": "diagram",
+      "caption": "행성이 별 앞을 지나는 동안 별빛이 조금 어두워졌어요. 관측 그래프 가운데에서 빛이 줄어든 구간을 찾아봐요.",
+      "credit": "NASA/ESA, T.M. Brown, D. Charbonneau, R.L. Gilliland, R.W. Noyes, & A. Burrows.",
+      "sourceUrl": "https://esahubble.org/images/opo0033d/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/opo0033d.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "기관 제공 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "HD 209458 b가 별 앞을 지날 때 밝기가 내려갔다 돌아오는 그래프다."
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/heic0303c.jpg",
+      "kind": "processed",
+      "caption": "페가수스자리에서 HD 209458 b가 도는 별을 찍은 하늘 사진이에요. 이 사진에선 별 곁의 작은 행성을 구분하기 어려워요.",
+      "credit": "European Space Agency, NASA and the Digitized Sky Survey",
+      "sourceUrl": "https://esahubble.org/images/heic0303c/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/heic0303c.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "기관 제공 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "HD 209458이 있는 하늘을 가시광선과 적외선 자료로 합성한 사진이다."
     }
   ],
   "wasp-39-b": [
@@ -4739,20 +5649,33 @@
       "changes": "기관이 공개한 관측 자료 그래프 JPEG 사용. 함께 그린 행성은 상상도",
       "checkedAt": "2026-11-28",
       "alt": "하얀 관측 점과 빨간 모형 선이 언덕처럼 솟은 대기 관측 그래프"
+    },
+    {
+      "file": "https://cdn.esawebb.org/archives/images/screen/weic2221b.jpg",
+      "kind": "diagram",
+      "caption": "웹 망원경의 여러 장비가 행성의 공기를 지나온 별빛을 살폈어요. 네 그래프의 봉우리에서 물과 여러 기체의 단서를 찾았어요.",
+      "credit": "NASA, ESA, CSA, J. Olmsted (STScI)",
+      "sourceUrl": "https://esawebb.org/images/weic2221b/",
+      "originalUrl": "https://cdn.esawebb.org/archives/images/screen/weic2221b.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "기관 제공 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "행성의 공기가 흡수한 빛의 종류를 장비별로 비교한 네 그래프다."
     }
   ],
   "wasp-18-b": [
     {
-      "file": "https://upload.wikimedia.org/wikipedia/commons/2/22/WASP18b_Spectrum_screens.jpg",
-      "kind": "processed",
+      "file": "https://assets.science.nasa.gov/content/dam/science/astro/exo-explore/2023/09/w/WASP18b_Spectrum_screens.jpg",
+      "kind": "diagram",
       "caption": "웹이 WASP-18 b에서 온 빛을 나누어 살펴본 그래프예요. 물이 기체로 된 수증기의 흔적을 알아냈어요.",
       "credit": "NASA/JPL-Caltech (R. Hurt/IPAC)",
       "sourceUrl": "https://science.nasa.gov/resource/wasp-18-b-atmospheric-spectrum-from-james-webb-space-telescope/",
-      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/WASP18b_Spectrum_screens.jpg",
+      "originalUrl": "https://assets.science.nasa.gov/content/dam/science/astro/exo-explore/2023/09/w/WASP18b_Spectrum_screens.jpg",
       "license": "NASA/JPL 이미지 이용 지침에 따른 교육용 사용. 크레딧 표시.",
       "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
-      "changes": "NASA 공개 원본을 보존한 Wikimedia Commons JPEG 사용. 기관 상상도와 관측 자료 해설 그래프 사용",
-      "checkedAt": "2026-11-28",
+      "changes": "NASA가 제공한 화면용 스펙트럼 그래프 JPEG 사용. 별도 편집 없음.",
+      "checkedAt": "2026-12-03",
       "alt": "관측 점과 굽이치는 선으로 행성 대기의 빛을 표시한 그래프"
     },
     {
@@ -4851,6 +5774,19 @@
       "changes": "기관이 공개한 화면용 JPEG 상상도 사용. 색과 겉모습은 관측을 참고해 그린이의 상상으로 표현",
       "checkedAt": "2026-11-28",
       "alt": "커다란 별 가까이의 뜨거운 행성에서 가스가 흘러나가는 상상도"
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/opo1731b.jpg",
+      "kind": "diagram",
+      "caption": "허블이 관측한 빛을 다른 천체와 비교했어요. 그래프에서 물이 내는 빛의 무늬가 위쪽 공기가 더 뜨거울 수 있다는 단서를 줘요.",
+      "credit": "NASA, ESA, and A. Feild (STScI)",
+      "sourceUrl": "https://esahubble.org/images/opo1731b/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/opo1731b.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "기관 제공 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "WASP-121 b와 갈색왜성에서 물이 내거나 흡수하는 빛의 무늬를 비교한다."
     }
   ],
   "k2-18-b": [
@@ -5842,6 +6778,19 @@
       "changes": "허블 관측의 기관 화면용 색상 합성 JPEG 사용",
       "checkedAt": "2026-12-01",
       "alt": "밝은 중심과 푸르스름한 바깥 고리가 있는 은하와 옆의 작은 은하들"
+    },
+    {
+      "file": "https://chandra.harvard.edu/photo/2006/cartwheel/cartwheel_xray.jpg",
+      "kind": "processed",
+      "caption": "찬드라가 엑스선으로 찍은 수레바퀴은하예요. 바깥 고리 쪽에서 밝게 빛나는 자리들을 찾아봐요.",
+      "credit": "NASA/CXC/A.Wolter & G.Trinchieri et al.",
+      "sourceUrl": "https://chandra.harvard.edu/photo/2006/cartwheel/",
+      "originalUrl": "https://chandra.harvard.edu/photo/2006/cartwheel/cartwheel_xray.jpg",
+      "license": "Chandra public permissions",
+      "licenseUrl": "https://chandra.harvard.edu/photo/image_use.html",
+      "changes": "공식 배포 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "검은 배경에 수레바퀴은하의 고리를 따라 작은 엑스선 빛들이 늘어서 있다."
     }
   ],
   "antennae-galaxies": [
@@ -6196,6 +7145,19 @@
       "changes": "APEX 전파 관측의 속도 정보를 색으로 표시하고 비스타 적외선 배경 위에 겹친 기관 합성 화면용 JPEG 사용.",
       "checkedAt": "2026-12-01",
       "alt": "별이 많은 배경 위 노랑과 빨강으로 표시한 구름의 관측 영역"
+    },
+    {
+      "file": "https://www.spitzer.caltech.edu/system/avm_images/binaries/6025/larger/sig14-031a.jpg?1603803505=",
+      "kind": "processed",
+      "caption": "스피처의 적외선 사진이에요. 불꽃 성운의 밝은 가스와 근처의 별이 한 화면에 들어 있어요.",
+      "credit": "NASA/JPL-Caltech",
+      "sourceUrl": "https://www.spitzer.caltech.edu/image/sig14-031a-the-flame-nebula",
+      "originalUrl": "https://www.spitzer.caltech.edu/system/avm_images/binaries/6025/larger/sig14-031a.jpg?1603803505=",
+      "license": "Spitzer image use policy",
+      "licenseUrl": "https://www.spitzer.caltech.edu/page/image-use-policy",
+      "changes": "공식 배포 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "밝게 빛나는 불꽃 성운 주변으로 여러 별과 가스 구름이 펼쳐져 있다."
     }
   ],
   "trifid-nebula": [
@@ -6319,6 +7281,19 @@
       "changes": "북유럽광학망원경의 산소·질소 협대역 관측 합성 화면용 JPEG 사용.",
       "checkedAt": "2026-12-01",
       "alt": "작고 밝은 중심에서 멀리 퍼진 붉고 푸른 가스 조각의 고리"
+    },
+    {
+      "file": "https://chandra.harvard.edu/photo/2008/catseye/catseye_xray.jpg",
+      "kind": "processed",
+      "caption": "찬드라가 엑스선으로 중심을 찍었어요. 별 주변의 아주 뜨거운 가스가 보여요.",
+      "credit": "NASA/CXC/SAO",
+      "sourceUrl": "https://chandra.harvard.edu/photo/2008/catseye/more.html",
+      "originalUrl": "https://chandra.harvard.edu/photo/2008/catseye/catseye_xray.jpg",
+      "license": "Chandra public permissions",
+      "licenseUrl": "https://chandra.harvard.edu/photo/image_use.html",
+      "changes": "공식 배포 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "어두운 배경에 성운 중심 부근의 작고 밝은 가스가 보인다."
     }
   ],
   "butterfly-nebula": [
@@ -6744,6 +7719,32 @@
       "changes": "1995년 지상 망원경 CCD 관측을 합성한 기관 제공 화면용 JPEG 사용. 앱에서 추가 편집 없음.",
       "checkedAt": "2026-12-01",
       "alt": "주변의 별밭과 메시에 22의 둥근 전체 모습"
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/heic0107d.jpg",
+      "kind": "diagram",
+      "caption": "궁수자리의 넓은 하늘 사진에 M22의 위치를 표시했어요. 찻주전자처럼 이은 별들 근처예요.",
+      "credit": "ESA, NASA & Akira Fujii",
+      "sourceUrl": "https://esahubble.org/images/heic0107d/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/heic0107d.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "공식 배포 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "별자리 선과 함께 M22의 위치를 표시한 하늘 사진이다."
+    },
+    {
+      "file": "https://cdn.eso.org/images/screen/eso2413d.jpg",
+      "kind": "processed",
+      "caption": "비스타 망원경이 적외선으로 찍은 M22예요. 오래된 별들이 모여 둥근 무리를 만들어요.",
+      "credit": "ESO/VVVX survey",
+      "sourceUrl": "https://www.eso.org/public/images/eso2413d/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso2413d.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "공식 배포 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "수많은 별이 가운데로 모여 밝고 둥근 성단을 이룬다."
     }
   ],
   "47-tucanae": [
@@ -7264,6 +8265,19 @@
       "changes": "기관이 제공한 화면용 JPEG 사용. 원본 비율 유지, 앱에서 추가 편집 없음.",
       "checkedAt": "2026-12-01",
       "alt": "HR 8799 별과 b, c, d, e의 궤도, 비교를 위한 태양계 해왕성 궤도를 그린 모식도"
+    },
+    {
+      "file": "https://cdn.eso.org/images/screen/eso1002a.jpg",
+      "kind": "processed",
+      "caption": "칠레의 초대형망원경으로 행성 c의 작은 빛을 잡았어요. 오른쪽에는 빛을 종류별로 나누어 살펴본 관측이 있어요.",
+      "credit": "ESO/M. Janson",
+      "sourceUrl": "https://www.eso.org/public/images/eso1002a/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso1002a.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "기관 제공 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "왼쪽은 HR 8799 c가 표시된 관측 사진이고 오른쪽은 별과 행성의 빛을 나눈 관측이다."
     }
   ],
   "hr-8799-d": [
@@ -7486,6 +8500,19 @@
       "changes": "공식 공개 영상의 색 표현과 구성을 유지하며 별도 편집하지 않음.",
       "checkedAt": "2026-12-01",
       "alt": "오른쪽의 밝은 미라 A와 왼쪽의 작은 동반별"
+    },
+    {
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia09/pia09958/PIA09958.jpg?fit=clip&h=1500&w=1536",
+      "kind": "processed",
+      "caption": "가렉스 망원경이 자외선으로 본 미라의 꼬리예요. 별이 움직이며 흘린 물질이 혜성 꼬리처럼 길게 이어져요.",
+      "credit": "NASA/JPL-Caltech",
+      "sourceUrl": "https://science.nasa.gov/photojournal/mira-soars-through-the-sky/",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia09/pia09958/PIA09958.jpg?fit=clip&h=1500&w=1536",
+      "license": "JPL image use policy",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관 제공 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "미라가 지나간 자리 뒤로 길게 이어지는 자외선 관측 꼬리다."
     }
   ],
   "r-aquarii": [
@@ -7581,6 +8608,19 @@
       "changes": "공식 공개 영상의 색 표현과 구성을 유지하며 별도 편집하지 않음.",
       "checkedAt": "2026-12-01",
       "alt": "밝은 별 주변에 여러 방향으로 뻗은 가스와 먼지"
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/opo0703c.jpg",
+      "kind": "processed",
+      "caption": "허블은 한 방향으로 흔들리는 빛을 골라 별 주변을 관측했어요. 먼지에 반사된 빛 덕분에 별 가까이에서 뻗어나간 구조를 살펴볼 수 있어요.",
+      "credit": "NASA/ESA and R. Humphreys (University of Minnesota)",
+      "sourceUrl": "https://esahubble.org/images/opo0703c/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/opo0703c.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "기관 제공 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "큰개자리 VY 주변으로 먼지와 가스가 펼쳐진 편광 관측 사진이다."
     }
   ],
   "r-sculptoris": [
@@ -7650,6 +8690,19 @@
       "changes": "별 위치와 확대 관측을 연결한 기관 합성 안내판 사용",
       "checkedAt": "2026-12-01",
       "alt": "망원경 뒤 대마젤란은하에서 별 위치를 확대해 연결한 그림"
+    },
+    {
+      "file": "https://cdn.eso.org/images/screen/eso0815a.jpg",
+      "kind": "processed",
+      "caption": "왼쪽 스피처 사진에는 WOH G64가 있는 자리가 표시되어 있어요. 오른쪽은 별을 둘러싼 두꺼운 먼지를 관측에 맞춰 그린 상상도예요.",
+      "credit": "ESO",
+      "sourceUrl": "https://www.eso.org/public/images/eso0815a/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso0815a.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "기관 제공 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "왼쪽은 대마젤란은하의 관측 사진, 오른쪽은 먼지로 둘러싸인 WOH G64의 상상도다."
     }
   ],
   "hl-tauri": [
@@ -7814,6 +8867,19 @@
       "changes": "공식 공개 영상의 색 표현과 구성을 유지하며 별도 편집하지 않음.",
       "checkedAt": "2026-12-01",
       "alt": "어린 별 주위의 원반과 후보 위치를 비교한 허블 관측"
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/opo9921c.jpg",
+      "kind": "processed",
+      "caption": "하와이의 지상 망원경으로 별빛을 가리고 마차부자리 AB 주변의 먼지 구름을 보았어요. 왼쪽의 반원 같은 먼지를 찾아봐요.",
+      "credit": "P. Kalas (Space Telescope Science Institute)",
+      "sourceUrl": "https://esahubble.org/images/opo9921c/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/opo9921c.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "기관 제공 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "별빛을 가린 어두운 자리 왼쪽으로 반원 모양의 먼지 구름이 보인다."
     }
   ],
   "gaspra": [
@@ -8101,6 +9167,19 @@
       "changes": "기관의 궤도 변경 설명 그림 사용. 크기와 간격은 설명용.",
       "checkedAt": "2026-12-01",
       "alt": "큰 디디모스 둘레를 도는 작은 디모르포스와 다트 탐사선의 길을 나타낸 그림"
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/opo22056a.jpg",
+      "kind": "processed",
+      "caption": "다트가 작은 디모르포스에 부딪친 뒤 허블이 본 두 소행성의 자리예요. 가운데에서 먼지 꼬리가 두 갈래로 뻗어요.",
+      "credit": "NASA, ESA, Jian-Yang Li (PSI), Joe Depasquale (STScI)",
+      "sourceUrl": "https://esahubble.org/images/opo22056a/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/opo22056a.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "기관에서 제공한 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "디디모스와 디모르포스가 가운데 작은 점처럼 겹쳐 보이고 먼지 꼬리가 두 갈래로 뻗는다."
     }
   ],
   "dimorphos": [
@@ -8129,49 +9208,62 @@
       "changes": "기관의 궤도 변경 설명 그림 사용. 크기와 간격은 설명용.",
       "checkedAt": "2026-12-01",
       "alt": "큰 디디모스 둘레를 도는 작은 디모르포스와 다트 탐사선의 길을 나타낸 그림"
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/heic2307b.jpg",
+      "kind": "processed",
+      "caption": "허블이 다트 충돌 석 달 뒤에 찍었어요. 디모르포스 주변에서 반짝이는 작은 점들은 날아 나온 돌 조각이에요.",
+      "credit": "NASA, ESA, D. Jewitt (UCLA)",
+      "sourceUrl": "https://esahubble.org/images/heic2307b/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/heic2307b.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "기관에서 제공한 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "왼쪽 아래의 디모르포스와 오른쪽 위로 뻗은 먼지, 돌 조각 위치를 표시한 사진이다."
     }
   ],
   "dinkinesh": [
     {
-      "file": "https://upload.wikimedia.org/wikipedia/commons/0/02/Dinkinesh-family-portrait-2.png",
+      "file": "https://science.nasa.gov/wp-content/uploads/2023/11/dinkinesh-family-portrait-2.png",
       "kind": "processed",
       "caption": "루시가 멀어지며 본 딘키네시와 셀람이에요. 오른쪽 셀람은 작은 두 덩어리가 맞닿아 있어요.",
       "credit": "NASA/Goddard/SwRI/Johns Hopkins APL",
       "sourceUrl": "https://science.nasa.gov/missions/lucy/nasas-lucy-surprises-again-observes-1st-ever-contact-binary-orbiting-asteroid/",
-      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Dinkinesh-family-portrait-2.png",
+      "originalUrl": "https://science.nasa.gov/wp-content/uploads/2023/11/dinkinesh-family-portrait-2.png",
       "license": "기관 미디어 이용 지침에 따른 교육용 이용 · 지정 크레딧 표시",
       "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-      "changes": "NASA 공식 관측 이미지의 위키미디어 보존 사본 사용.",
-      "checkedAt": "2026-12-01",
+      "changes": "NASA가 제공한 L’LORRI 공식 관측 PNG 사용. 별도 편집 없음.",
+      "checkedAt": "2026-12-03",
       "alt": "왼쪽의 큰 딘키네시와 오른쪽의 두 덩어리가 붙은 셀람"
     },
     {
-      "file": "https://upload.wikimedia.org/wikipedia/commons/8/84/MVIC_Selam.jpg",
+      "file": "https://svs.gsfc.nasa.gov/vis/a010000/a014500/a014596/dinkystereo_redblue_preview.png",
       "kind": "processed",
-      "caption": "루시의 여러 색 필터 관측을 다른 색으로 표현했어요. 큰 딘키네시는 오른쪽, 작은 셀람은 왼쪽이에요.",
-      "credit": "NASA/Goddard/SwRI",
-      "sourceUrl": "https://science.nasa.gov/blogs/lucy/2023/11/29/satellite-discovered-by-nasas-lucy-mission-gets-name/",
-      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/MVIC_Selam.jpg",
-      "license": "기관 미디어 이용 지침에 따른 교육용 이용 · 지정 크레딧 표시",
+      "caption": "루시가 서로 다른 각도에서 찍은 딘키네시 사진을 겹쳤어요. 빨강과 파랑은 입체로 보기 위해 입힌 색이에요.",
+      "credit": "NASA/Goddard/SwRI/Johns Hopkins APL/NOIRLab/Brian May/Claudia Manzoni",
+      "sourceUrl": "https://svs.gsfc.nasa.gov/14596",
+      "originalUrl": "https://svs.gsfc.nasa.gov/vis/a010000/a014500/a014596/dinkystereo_redblue_preview.png",
+      "license": "NASA 미디어 이용 지침에 따른 교육용 이용. 지정 크레딧 표시.",
       "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-      "changes": "NASA MVIC 관측의 위색 합성본을 위키미디어 보존 사본으로 사용. 오렌지·초록·보라 필터를 빨강·초록·파랑 채널에 배정.",
-      "checkedAt": "2026-12-01",
-      "alt": "오른쪽 큰 천체와 왼쪽 작은 천체를 갈색 계열로 표현한 관측 합성"
+      "changes": "NASA SVS가 제공한 빨강·파랑 입체 관측 PNG 사용. 별도 편집 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "딘키네시를 찍은 두 관측을 빨강과 파랑으로 겹친 입체 영상"
     }
   ],
   "selam": [
     {
-      "file": "https://upload.wikimedia.org/wikipedia/commons/8/84/MVIC_Selam.jpg",
+      "file": "https://svs.gsfc.nasa.gov/vis/a010000/a014500/a014596/selamstereo_redblue_preview.png",
       "kind": "processed",
-      "caption": "루시의 여러 색 필터 관측을 다른 색으로 표현했어요. 큰 딘키네시는 오른쪽, 작은 셀람은 왼쪽이에요.",
-      "credit": "NASA/Goddard/SwRI",
-      "sourceUrl": "https://science.nasa.gov/blogs/lucy/2023/11/29/satellite-discovered-by-nasas-lucy-mission-gets-name/",
-      "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/MVIC_Selam.jpg",
-      "license": "기관 미디어 이용 지침에 따른 교육용 이용 · 지정 크레딧 표시",
+      "caption": "루시가 셀람을 가까이 지나기 전에 서로 다른 각도에서 찍었어요. 두 사진을 빨강과 파랑으로 겹쳐 입체로 볼 수 있게 했어요.",
+      "credit": "NASA/Goddard/SwRI/Johns Hopkins APL/NOIRLab/Brian May/Claudia Manzoni",
+      "sourceUrl": "https://svs.gsfc.nasa.gov/14596",
+      "originalUrl": "https://svs.gsfc.nasa.gov/vis/a010000/a014500/a014596/selamstereo_redblue_preview.png",
+      "license": "NASA 미디어 이용 지침에 따른 교육용 이용. 지정 크레딧 표시.",
       "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
-      "changes": "NASA MVIC 관측의 위색 합성본을 위키미디어 보존 사본으로 사용. 오렌지·초록·보라 필터를 빨강·초록·파랑 채널에 배정.",
-      "checkedAt": "2026-12-01",
-      "alt": "오른쪽 큰 천체와 왼쪽 작은 천체를 갈색 계열로 표현한 관측 합성"
+      "changes": "NASA SVS가 제공한 빨강·파랑 입체 관측 PNG 사용. 별도 편집 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "셀람을 찍은 두 관측을 빨강과 파랑으로 겹친 입체 영상"
     },
     {
       "file": "https://www.nasa.gov/wp-content/uploads/2023/11/dinkinesh-firstlook-llorri.png",
@@ -8213,6 +9305,19 @@
       "changes": "기관의 긴 노출 관측본 사용. 핵의 과노출로 실제 외곽 모양이 달라 보임.",
       "checkedAt": "2026-12-01",
       "alt": "밝은 혜성핵에서 오른쪽 아래로 뻗는 먼지 분출"
+    },
+    {
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia03/pia03501/PIA03501.jpg?crop=faces%2Cfocalpoint&fit=clip&h=500&w=500",
+      "kind": "processed",
+      "caption": "딥 스페이스 1이 보렐리의 먼지줄기를 찍었어요. 가느다란 분출이 잘 보이도록 밝기를 조절했어요.",
+      "credit": "NASA/JPL",
+      "sourceUrl": "https://science.nasa.gov/photojournal/several-jets-and-a-crater-on-comet-borrelly/",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia03/pia03501/PIA03501.jpg?crop=faces%2Cfocalpoint&fit=clip&h=500&w=500",
+      "license": "JPL image use policy",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관에서 제공한 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "밝게 보이는 보렐리의 핵에서 먼지줄기가 여러 방향으로 뻗어 있다."
     }
   ],
   "comet-hartley-2": [
@@ -8254,6 +9359,19 @@
       "changes": "기관 공개 파일 사용. 앱에서 추가 편집 없음.",
       "checkedAt": "2026-12-01",
       "alt": "하틀리 2의 거친 핵 주위로 밝은 얼음 입자가 흩어진 관측 사진"
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/opo1035b.jpg",
+      "kind": "processed",
+      "caption": "허블이 하틀리 2 혜성에 다가갈 탐사선을 돕기 위해 미리 찍었어요. 사진 옆 눈금과 방향 표시는 혜성 주변을 살펴보는 데 쓰여요.",
+      "credit": "Illustration Credit: NASA, ESA, and Z. Levay (STScI). Science Credit: NASA, ESA, and H. Weaver (The Johns Hopkins University/Applied Physics Lab, USA)",
+      "sourceUrl": "https://esahubble.org/images/opo1035b/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/opo1035b.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "기관에서 제공한 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "하틀리 2 혜성 머리 주변의 흐릿한 빛과 사진 위의 길이·방향 표시가 보인다."
     }
   ],
   "galileo": [
@@ -8580,6 +9698,32 @@
       "changes": "기관이 공개한 JPEG 사용. 앱에서 추가 편집 없음.",
       "checkedAt": "2026-12-01",
       "alt": "조립·시험 중인 사이키 탐사선의 카메라"
+    },
+    {
+      "file": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25135/PIA25135.jpg",
+      "kind": "photo",
+      "caption": "출발하기 전, 프시케 탐사선의 태양전지판 하나를 펼쳐 보는 시험이에요. 이 판은 햇빛으로 전기를 만들어요.",
+      "credit": "NASA/JPL-Caltech",
+      "sourceUrl": "https://science.nasa.gov/photojournal/one-of-psyches-solar-array-successfully-deployed/",
+      "originalUrl": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia25/pia25135/PIA25135.jpg",
+      "license": "NASA/JPL 이미지 이용 지침 적용",
+      "licenseUrl": "https://www.jpl.nasa.gov/jpl-image-use-policy/",
+      "changes": "기관이 제공한 파일 사용. 별도 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "탐사선 옆으로 여러 장이 연결된 긴 태양전지판이 펼쳐져 있다."
+    },
+    {
+      "file": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia25/pia25954/PIA25954.jpg?fit=clip&h=1536&w=1536",
+      "kind": "photo",
+      "caption": "2023년 발사를 앞두고 기술자들이 프시케의 태양전지판을 접고 있어요.",
+      "credit": "NASA/Kim Shiflett",
+      "sourceUrl": "https://science.nasa.gov/photojournal/nasas-psyche-solar-arrays-stowed-for-launch/",
+      "originalUrl": "https://assets.science.nasa.gov/dynamicimage/assets/science/psd/photojournal/pia/pia25/pia25954/PIA25954.jpg?fit=clip&h=1536&w=1536",
+      "license": "NASA 미디어 이용 지침 적용",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "changes": "기관이 제공한 파일 사용. 별도 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "기술자들이 탐사선에 달린 태양전지판 옆에서 작업한다."
     }
   ],
   "sn-1987a-remnant": [
@@ -8608,6 +9752,19 @@
       "changes": "기관이 공개한 관측 이미지 파일 그대로 사용. 별도 편집 없음.",
       "checkedAt": "2026-12-01",
       "alt": "가운데에 밝은 고리가 있고 주변에 희미한 가스가 펼쳐진 모습"
+    },
+    {
+      "file": "https://cdn.esawebb.org/archives/images/screen/weic2404a.jpg",
+      "kind": "processed",
+      "caption": "왼쪽은 별이 터지고 남은 밝은 고리예요. 오른쪽은 웹이 아르곤이라는 기체의 빛을 찾아낸 자리예요.",
+      "credit": "NASA, ESA, CSA, STScI, and C. Fransson (Stockholm University), M. Matsuura (Cardiff University), M. J. Barlow (University College London), P. J. Kavanagh (Maynooth University), J. Larsson (KTH Royal Institute of Technology)",
+      "sourceUrl": "https://esawebb.org/images/weic2404a/",
+      "originalUrl": "https://cdn.esawebb.org/archives/images/screen/weic2404a.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "공식 배포 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "왼쪽에 밝은 고리, 오른쪽 두 사진에 안쪽 가스 빛이 보인다."
     }
   ],
   "tycho-remnant": [
@@ -8759,6 +9916,19 @@
       "changes": "기관이 공개한 관측 이미지 파일 그대로 사용. 별도 편집 없음.",
       "checkedAt": "2026-12-01",
       "alt": "별들 사이로 여러 가닥의 밝은 실처럼 펼쳐진 가스"
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/potw2248a.jpg",
+      "kind": "processed",
+      "caption": "허블이 여러 번 찍은 빛을 합쳤어요. 별이 터지고 남은 가스가 불꽃처럼 보여요.",
+      "credit": "ESA/Hubble & NASA, S. Kulkarni, Y. Chu",
+      "sourceUrl": "https://esahubble.org/images/potw2248a/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/potw2248a.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "공식 배포 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "주황색과 푸른색의 가는 가스 줄기가 불꽃 같은 모양을 만든다."
     }
   ],
   "snr-0509-675": [
@@ -8787,6 +9957,19 @@
       "changes": "기관 화면용 허블 관측 합성 JPEG 사용.",
       "checkedAt": "2026-12-01",
       "alt": "여러 별들 가운데 떠 있는 얇은 분홍빛 가스 껍질"
+    },
+    {
+      "file": "https://cdn.eso.org/images/screen/eso2511a.jpg",
+      "kind": "processed",
+      "caption": "별이 터지고 남은 물질을 색으로 나눠 보여 줘요. 푸른빛은 칼슘이 모인 곳이에요.",
+      "credit": "ESO/P. Das et al. Background stars (Hubble): K. Noll et al.",
+      "sourceUrl": "https://www.eso.org/public/images/eso2511a/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso2511a.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "공식 배포 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "별이 많은 하늘 앞에 푸르고 주황색인 둥근 가스 껍질이 있다."
     }
   ],
   "v404-cygni": [
@@ -8843,6 +10026,19 @@
       "changes": "기관 제공 전파·엑스선·가시광선 관측 합성 JPEG 사용.",
       "checkedAt": "2026-12-01",
       "alt": "붉은 전파 고리와 푸른 엑스선 구름, 얇은 노란 빛을 겹친 둥근 잔해"
+    },
+    {
+      "file": "https://www.chandra.harvard.edu/photo/2023/sn1006/sn1006.jpg",
+      "kind": "processed",
+      "caption": "세 우주망원경의 관측을 합친 사진이에요. 새 엑스선 관측을 보라색으로 나타냈어요.",
+      "credit": "X-ray: NASA/CXC/SAO (Chandra); NASA/MSFC/Nanjing Univ./P. Zhou et al. (IXPE); IR: NASA/JPL/CalTech/Spitzer; Image Processing: NASA/CXC/SAO/J.Schmidt",
+      "sourceUrl": "https://www.chandra.harvard.edu/photo/2023/sn1006/index.html",
+      "originalUrl": "https://www.chandra.harvard.edu/photo/2023/sn1006/sn1006.jpg",
+      "license": "Chandra public permissions",
+      "licenseUrl": "https://chandra.harvard.edu/photo/image_use.html",
+      "changes": "공식 배포 파일 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "둥근 별 폭발 자국 바깥쪽에는 자주색, 가운데에는 푸른색과 붉은색이 섞여 있다."
     }
   ],
   "g292-01-18": [
@@ -8899,6 +10095,32 @@
       "changes": "원본에서 제공한 화면용 파일 사용. 별도 내용 변경 없음.",
       "checkedAt": "2026-12-02",
       "alt": "색을 입힌 혜성 머리에서 한쪽으로 휘는 밝은 먼지 무늬가 보인다."
+    },
+    {
+      "file": "https://cdn.esahubble.org/archives/images/screen/opo9541a.jpg",
+      "kind": "processed",
+      "caption": "허블이 본 헤일–밥의 머리 둘레예요. 바람개비처럼 감기는 먼지 무늬와 그 위의 밝은 덩어리를 찾아봐요.",
+      "credit": "H.A. Weaver (Applied Research Corp.), P.D. Feldman (The Johns Hopkins University), and NASA/ESA",
+      "sourceUrl": "https://esahubble.org/images/opo9541a/",
+      "originalUrl": "https://cdn.esahubble.org/archives/images/screen/opo9541a.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "기관에서 제공한 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "헤일–밥 혜성의 중심 주변에 나선처럼 휘어진 밝은 무늬가 보인다."
+    },
+    {
+      "file": "https://cdn.eso.org/images/screen/eso9643d.jpg",
+      "kind": "processed",
+      "caption": "1996년 11월 땅 위 망원경으로 본 헤일–밥이에요. 머리 가까이의 무늬를 알아보기 쉽게 처리했어요.",
+      "credit": "ESO",
+      "sourceUrl": "https://www.eso.org/public/images/eso9643d/",
+      "originalUrl": "https://cdn.eso.org/images/screen/eso9643d.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+      "changes": "기관에서 제공한 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "헤일–밥 중심의 밝은 빛 둘레에 가공으로 드러낸 결이 보인다."
     }
   ],
   "hyakutake": [
@@ -8955,6 +10177,19 @@
       "changes": "NASA가 제공한 관측 사진 사용. 별도 내용 변경 없음.",
       "checkedAt": "2026-12-02",
       "alt": "둥글게 휜 지구의 밝은 가장자리 위로 작은 혜성과 꼬리가 보이고 오른쪽에는 밝은 금성이 빛난다."
+    },
+    {
+      "file": "https://svs.gsfc.nasa.gov/vis/a010000/a013600/a013661/20200705T020949BW_print.jpg",
+      "kind": "processed",
+      "caption": "파커 태양 탐사선이 본 니오와이즈예요. 아래쪽 넓은 꼬리는 먼지, 위쪽 가는 꼬리는 전기를 띤 기체예요.",
+      "credit": "NASA/Johns Hopkins APL/Naval Research Lab/Parker Solar Probe/Guillermo Stenborg",
+      "sourceUrl": "https://svs.gsfc.nasa.gov/13661",
+      "originalUrl": "https://svs.gsfc.nasa.gov/vis/a010000/a013600/a013661/20200705T020949BW_print.jpg",
+      "license": "NASA media usage guidelines",
+      "licenseUrl": "https://www.nasa.gov/nasa-brand-center/images-and-media/",
+      "changes": "기관에서 제공한 이미지 사용. 별도 내용 변경 없음.",
+      "checkedAt": "2026-12-03",
+      "alt": "가공한 흑백 관측에서 니오와이즈의 넓은 먼지 꼬리와 가는 이온 꼬리가 보인다."
     }
   ],
   "siding-spring": [
